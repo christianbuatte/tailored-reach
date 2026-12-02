@@ -1,0 +1,109 @@
+channels 366 videos 11286
+
+=== CLUSTERS
+ cluster                                                                                        terms  channels  big  medViews  smallChMedViews  hitRate  smallHitRate                                                                                                                                          examples
+      11                                        trump, ukraine, economy, war, china, crisis, ai, iran        18    8     97241            15099      6.0           9.0                                                                 Bloomberg Originals, The Economist, CNBC, Predictive History, Economics Explained
+       5     documentary, history, history documentary, free documentary, disaster, space, short, war        30   13     32433             7637     10.3          12.1                                                    DW Documentary, Free Documentary - Nature, History Matters, The Great War, The People Profiles
+      12            history, podcast, sleep, history sleep, boring history, boring, ancient, medieval        32    9     15115             5315      8.2           9.3                                                                  Bailey Sarian, Emergency Awesome, Weird History, New Rockstars, Absolute History
+       7                                          car, cars, ford, bought, rise, rise fall, time, gta        23    7     62950             5023      5.3           9.2                                                                       SpeirsTheAmazingHD, Engineering Explained, Yiannimize, VINwiki, Company Man
+      13                         case, cold case, cold, solved, case solved, true crime, crime, years        10    1      7542             4882     10.2          12.5                                    JCS - Criminal Psychology, Merc True Crime, Tony's Cold Case Project, Cold Case Redemption, Cold Case Unmasked
+       6                                     killer, idea, police, cops, mom, year old, realizes, old        16    3     74431             3783     15.4          25.0                                                 EXPLORE WITH US, Dr Insanity, Stranger Stories, Red Thread Interrogations, Law&Crime Investigates
+      14                                      money, pov, 10, market, wealth, 100k, australia, people        18    6     19507             2322      8.2          11.7                                       Rclbeauty101, Imbrandonfarris, Krishna Sahay, SCP Explained - Story & Animation, Marko - WhiteBoard Finance
+      15                   explained, art, explained like, review, analysis, creative, animated, like        23    5     10430             2273      7.0           9.8                                                     creative explained, Casually Explained, Great Art Explained, Parker Burton, Primate Economics
+       3                               business, ep, billion, empire, world, examples, company, study        25    8     11031             2113      7.6          10.5                                                                  Business Insider, Internet Historian, Practical Psychology, Spark, MagnatesMedia
+       8                                   inside, ancient, history, lost, war, secrets, world, egypt        67   31     26897             1499      8.1          12.3                                 SpaceX, Russell Brand, Timeline - World History Documentaries, BuzzFeed Unsolved Network, Professor Dave Explains
+      10                                           ev, 2027, car, toyota, automotive, suv, 2026, cars        18    2      2178             1352     12.0          15.2                                                                     The Car Care Nut, Auto Focus, US Auto Industry, Auto Expert, Automotive Fever
+       1                             realizes, thinks, killer, concrete, suspect, going, channel, gun        11    5     27441              840     12.9          19.4                                                            Science Channel, Brandon Herrera, The Behavior Panel, Red Tree Crime, Red Tree Stories
+      17                           billionaire, wife, pregnant, mistress, unaware, poor, husband, ceo        16    0       791              791      9.8           9.8 Billionaire ceo story, Billionaire Storyverse, Azariah's Billionaire Romance stories, MR.T REX Billionaire Stories, Billionaire African Folktales
+       9                             universe, space, physics, black, holes, 4k, black holes, science        13   10    395947              515      3.9          10.0                                                                  Science and fun, StarTalk Podcast, PBS Space Time, Astrum, Unexplained Mysteries
+       4 psychology, people, psychology people, psychology explained, ap, topic, smart people, habits         9    0      2101              503     10.6           7.8                                                      PsychToons, Psych Explained, Koo Psychology, Psychology Insight, Simple Psychology Explained
+       2                  american, titans, wheels, hot, american history, documentary, depth, friday         3    0       225              225      7.8           7.8                                                                   Daily Dose Documentary, Business Documentaries, Automotive history thru diecast
+       0             episode, flight, air, oversimplified, disaster, mongols, battle, podcast episode        12    6    174123              102      5.6           5.3                                                        OverSimplified, Geography Now, Epic History, You Should Know Podcast, Mayday: Air Disaster
+      16                     bbc, service, science, earth, world, podcast, astonishing, alice roberts         3    3    104521                0     14.3           NaN                                                                                                   Asia Specific, BBC Earth Science, BBC Timestamp
+
+=== TOP OUTLIERS (>=5x channel median, sorted by views, subs<1M)
+                       channelTitle   subs                                                                                               title  viewCount     outlier  daysSincePublished  cluster
+                   Red File Podcast 126000                            “Friendly” Cop Has No Idea Police Already Matched Her DNA After 23 Years 16349264.0   23.722950                 111        6
+                      BBC Timestamp 969000             Breathtaking WW1 battlefield uncovers a soldier untouched since the war | BBC Timestamp 11594632.0   71.198887                  53       16
+             Law&Crime Investigates 316000                                                                 High School Prank Kills Mom of Four 10790521.0   30.858538                 311        6
+   Clueless Criminal Interrogations 105000                                       Cops Hunt Down 5 Teens After They Attack Pregnant Mom For Fun  9456063.0  169.242085                  55        6
+                   Red Tree Stories 705000                                                      Alexandra Thinks She Can Manipulate The Police  9422981.0    9.619900                 681        1
+                            Empires 809000                                      Empire of Shadows: True Story of the Richest Family in History  9340884.0   12.210689                1109        5
+                   Red Tree Stories 705000                                                     Entitled Killer Realizes She's Never Going Home  7820656.0    7.984090                 671        1
+                       Dark Records 657000                                                                         7 Giant Explosion Disasters  4925909.0    9.245134                 615        8
+             Law&Crime Investigates 316000                                         Mom Finds Cheerleader Daughter Murdered In Her Own Bathroom  4434784.0   12.682516                 304        6
+                     Crayon Capital 331000                                                The Wolf of Wall Street Scam Explained Like You're 5  4318521.0    9.040047                 424       15
+                            Empires 809000                                      The Secret History of The Vatican's Wealth |  2025 Documentary  3843764.0    5.024686                 892        5
+                      Truth Finance  40900               TVS Family War : Father vs Daughter Over ₹1 8 Lakh Crore Empire | Business Case Study  3768229.0  676.400826                  22        3
+                     Red Tree Crime 797000                                             Sunday School Teacher Realizes She’s Going To Death Row  3763981.0   10.062587                 324        1
+                     Paper Billions  31100                                                                 How a Chinese Spy Got Inside Nvidia  3322112.0   15.324985                  21       11
+                     Crayon Capital 331000                                                        The Great Depression Explained Like You’re 5  3073243.0    6.433282                 473       15
+                      BBC Timestamp 969000                                Debunking the biggest myths history made you believe | BBC Timestamp  3067076.0   18.833922                  67       16
+                       Dark Records 657000                                                          Why Did This Brand New Water Park Explode?  2988076.0    5.608135                 577        8
+                     Red Tree Crime 797000                                                 Pregnant Woman Realizes Her Boyfriend Killed 2 Boys  2929023.0    7.830419                  93        1
+                         TRACEFRAME  14400                                           Killer Husband Doesn't Realize His 911 Call Never Hung Up  2788124.0  977.431727                  24        6
+                         Psychopoly 776000                                                            Places You Can’t Go Iceberg (Full Video)  2760271.0    6.596221                  24        8
+                     MonkeyExplains 265000                                                              Why Hasn't The AI Bubble Popped (Yet)?  2720049.0    6.526969                  31       11
+          Red Thread Interrogations 450000                            20-Year-Old Killer Thinks She Got Away - Doesn’t Realize CCTV Caught Her  2567638.0    9.888462                  79        6
+          Red Thread Interrogations 450000                                         Killer Husband Realizes His Victim Survived & Turned Him In  2558287.0    9.852449                  32        6
+Couch Detectives - Crime Psychology 307000                                                   CORRUPT Sheriff Jamey Noel Gets What He Deserves!  2526241.0  103.939148                 963        1
+                       Actual Space  58400                                       An Epic Journey Around The Milky Way | Space Documentary 2024  2486943.0   15.574787                 949        5
+                     Crayon Capital 331000                                                   The 2008 Financial Crisis Explained Like You’re 5  2394806.0    5.013096                 535       15
+                         Modern MBA 857000                                                                    Why Crumbl Cookies Can't Survive  2307725.0    6.147065                 731       14
+          Red Thread Interrogations 450000                                      20-Year-Old Has No Idea She’s About To Get Arrested For MURDER  2294693.0    8.837299                  25        6
+                         Psychopoly 776000                                                                               Weird Animals Iceberg  2266470.0    5.416184                 360        8
+             Law&Crime Investigates 316000                                                 Girlfriend Realizes She Just Murdered Her Boyfriend  2260461.0    6.464426                  59        6
+                     Red Tree Crime 797000                                                       Cop’s Wife Realizes He Knows About Her Affair  2209264.0    5.906223                 338        1
+                         Psychopoly 776000                                                                      Animals Only Seen Once Iceberg  2109150.0    5.040237                  52        8
+                      Truth Finance  40900                                                 DMart Is in Trouble: What Went Wrong?  2D Animation  1981426.0  355.667923                 105        3
+                  Bodycam Breakdown  44700                                   Rapper Jim Jones Caught in Airport Brawl After Mid-Flight Dispute  1901393.0  179.275222                 446        8
+                      BBC Timestamp 969000                                What You Weren't Taught About The American Civil War | BBC Timestamp  1893169.0   11.625339                  32       16
+   Clueless Criminal Interrogations 105000                                              Killer Husband Has No Idea His Wife Is Still Breathing  1890337.0   33.832746                  88        6
+                      The Bible Map  46100                                                         Noah's Three Sons: The First Map of Nations  1749349.0   17.185357                 372        8
+                         TRACEFRAME  14400                                            Border Patrol Killer, 35, Has No Idea One Woman Got Away  1705127.0  597.765819                  25        6
+                         PsychToons 242000                            Psychology of Mechanical Intelligence (Why Some People Can Fix Anything)  1699750.0   57.130613                  43        4
+           Free Documentary - Space  55400                             Are We Alone? The Mystery of the Fermi Paradox | Free Documentary Space  1691989.0   58.218976                  94        5
+                   Ancient Americas 310000                                                                    Ancient Life on the Great Plains  1639116.0    6.108036                 909       12
+   Clueless Criminal Interrogations 105000                                                     Cops Discover Their Own Colleague Is The KILLER  1610292.0   28.820575                  72        6
+                     Geography Geek 372000                                       Geography & Culture Facts to learn in the middle of the night  1516575.0   20.098533                 975        8
+                  PBS Documentaries 457000                  Visit the Gas Stations That Fuel the South | Fueling the South | Short Documentary  1500527.0   23.342880                 166        5
+                        Parke Jones  10500                                             The Turkey Leg Hut: The Rise & Fall of a Houston Empire  1497879.0  558.805820                  47       13
+              Rise and Fall America  24500 Harbor Freight's Dirty Little Secret - How Their Tools are so Cheap and Which Ones You Should Avoid  1484937.0   57.312453                 364        7
+                           DocuReal 222000                                                    Columbine Shooting: Minute by Minute | Full Film  1480189.0    7.465446                 260        8
+                           DocuReal 222000                                                     Capturing Gaddafi: Minute by Minute | Full Film  1476169.0    7.445171                  50        8
+                    Money Explained  23100                                                             Why Is The Netherlands So Insanely Rich  1428933.0  399.589765                 988       10
+                     Geography Geek 372000                                                                       What is Tartaria on Old Maps?  1413803.0   18.736539                 776        8
+              Look Closer Mysteries   1200                                                  The Overlooked Photo of Neil Armstrong on the Moon  1384731.0 6889.208955                  14        8
+                 FD Ancient History  84800                                       Tarbosaurus: The Mightiest Ever | Part 2 | FD Ancient History  1378803.0   46.647371                 626       12
+                     Paper Billions  31100                                                          Why Nvidia Would Fail Without Jensen Huang  1378578.0    6.359415                  19       11
+                      BBC Timestamp 969000                        Remarkable rare look at a perfectly preserved woolly mammoth | BBC Timestamp  1349887.0    8.289220                  62       16
+                       Actual Space  58400                  The true Scale of the Universe – How Big is the Universe? | Space Documentary 2026  1312962.0    8.222586                 184        5
+                 FD Ancient History  84800          Legends of the Pharaohs | Episode 1: Birth of the Tutankhamun Dynasty | FD Ancient History  1259036.0   42.595439                 528       12
+                           DocuReal 222000                                                    OceanGate Disaster: Minute by Minute | Full Film  1243224.0    6.270295                 218        8
+                     Geography Geek 372000                           Geography of Papua New Guinea: The Most Interesting Country in the World?  1241486.0   16.452894                 984        8
+                      BBC Timestamp 969000                 Prof Alice Roberts uncovers how ancient humans survived the Ice Age | BBC Timestamp  1232213.0    7.566622                  82       16
+                     Paper Billions  31100                                                                   Why the Stock Market Just Crashed  1214659.0    5.603252                  23       11
+
+=== TITLE FEATURES (share of titles): outliers vs normal
+isOutlier  False  True 
+number      0.33   0.34
+money       0.06   0.08
+question    0.05   0.04
+colon       0.42   0.43
+howwhy      0.12   0.12
+fall        0.04   0.05
+scandal     0.08   0.09
+caps        0.24   0.21
+words      10.15  10.87
+
+=== YOUNG BREAKOUTS (<400 days of uploads, <=80 videos, median >= 20k)
+                                           name    subs  totalUploads  oldestDays    median        best  cluster                                                                                             topTitle
+channelId                                                                                                                                                                                                            
+UCNpjH9MosivtBOa45Hbu39g       Red File Podcast  126000            49         186  689175.0  16349264.0        6                             “Friendly” Cop Has No Idea Police Already Matched Her DNA After 23 Years
+UCuj73bVyIxIZHuIaMz2jgug                  gassy  282000            59         290  605429.0   1697961.0        7                                                                              The 5 Stages of Car Guy
+UCMQDlRCUK5Lh7kxp_fqFK3w         Paper Billions   31100            10          25  216777.5   3322112.0       11                                                                  How a Chinese Spy Got Inside Nvidia
+UC1I3jchpTW8mvQkzV-fmFoQ  Art History Explained   26800            10         288  208613.5    426094.0       15                                             The Life and Art of Henri Matisse: Art History Explained
+UC4hdPC_A64Xv70zUwiOykFw          The Bible Map   46100            22         372  101793.0   1749349.0        8                                                          Noah's Three Sons: The First Map of Nations
+UCYjRQ6T2BxBnJtPytI9OnNg     History in Minutes   24800            17          81   37033.0    662943.0       12                                    The ENTIRE History of India, From Harappa to Today, in 16 Minutes
+UC_wyNo6o3iSaEh4Etp_irFw         Dead End Files   95100            71         100   31519.0   1153153.0        6                                       This Cop Has No Idea Police Are About To Arrest Him For MURDER
+UCKz7EF79whNGRwuu-wj7Uvg  Rise and Fall America   24500            63         381   25909.5   1484937.0        7  Harbor Freight's Dirty Little Secret - How Their Tools are so Cheap and Which Ones You Should Avoid
