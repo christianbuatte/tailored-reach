@@ -33,12 +33,11 @@ export const Episode = ({captions = !VOICED}) => (
   <AbsoluteFill style={{background: C.paper}}>
     {TIMED.map((b, i) => (
       <Sequence key={i} from={Math.round(b.start * FPS)} durationInFrames={Math.round(b.dur * FPS)}>
-        <Scene v={b.v} dur={b.dur} />
+        <Scene v={b.v} dur={b.dur} i={i} />
         {captions && <Caption text={b.text} />}
         {b.audio && <Audio src={staticFile(b.audio)} volume={1} />}
         <Sfx type={b.v.type} i={i} dur={b.dur} />
       </Sequence>
     ))}
-    <div style={{position: 'absolute', left: 40, top: 30, fontFamily: 'PatrickHand', fontSize: 24, color: '#8a7f72', letterSpacing: 3}}>THE REAL ODDS</div>
   </AbsoluteFill>
 );

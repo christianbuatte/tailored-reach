@@ -10,6 +10,7 @@ const fh = delayRender('fonts');
 Promise.all([
   new FontFace('Caveat', `url(${staticFile('caveat.woff2')})`).load(),
   new FontFace('PatrickHand', `url(${staticFile('patrick.woff2')})`).load(),
+  new FontFace('Archivo', `url(${staticFile('archivo.woff2')})`).load(),
 ]).then((fs) => { fs.forEach((f) => document.fonts.add(f)); continueRender(fh); });
 
 export const useSeed = (salt = 0) => Math.floor(useCurrentFrame() / 4) + 1 + salt * 97;

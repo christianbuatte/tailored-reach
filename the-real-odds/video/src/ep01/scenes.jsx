@@ -3,6 +3,8 @@ import {useCurrentFrame, interpolate} from 'remotion';
 import {W, H, FPS, C, gen, opt, R, useSeed, Hand, Paper, Cam, useIn, usePop} from './lib';
 import {Stick, House, Bank, Car, Badge, Laptop, Phone, Fire, Bike, Box, Desk} from './props';
 import {DotGrid, Bars, LineChart, RankList, Counter, Doc} from './charts';
+import {ART} from './art';
+import {Painting, Callout, BigCounter, PaperPanel, TierBoard} from './painted';
 
 const Svg = ({children}) => <svg width={W} height={H} style={{position: 'absolute'}}>{children}</svg>;
 const Police = () => {
@@ -28,7 +30,23 @@ const Rule = ({crossed}) => {
   </>);
 };
 
-export const Scene = ({v, dur}) => {
+export const Scene = ({v, dur, i}) => {
+  const a = ART[i] || {};
+  const t0 = v.type;
+  // 1) narrative beats: full painting + bold callout
+  if (a.img) return (<><Painting img={a.img} dur={dur} i={i} /><Callout text={a.call} sub={a.sub} color={a.color} /></>);
+  // 2) ranking beats: tier board over the briefing room
+  if (t0 === 'rank' || t0 === 'rankEmpty') return (<><Painting img="bg_briefing" dur={dur} i={i} /><TierBoard filled={v.filled || []} current={v.current} /></>);
+  // 3) money counters: big outlined number over a dimmed painting
+  if (t0 === 'counter' && a.bg) return (<><Painting img={a.bg} dur={dur} i={i} dim={0.45} /><BigCounter to={v.to} prefix={v.prefix ?? '$'} sub={v.sub} /></>);
+  // 4) documents float over their painting
+  if (t0 === 'doc' && a.bg) return (<><Painting img={a.bg} dur={dur} i={i} dim={0.25} /><Doc title={v.title} line={v.line} source={v.source} /></>);
+  // 5) charts/rule/endcard: pinned paper over the painting
+  if (a.bg) return (<><Painting img={a.bg} dur={dur} i={i} dim={0.15} /><PaperPanel><LegacyScene v={v} dur={dur} bare /></PaperPanel></>);
+  return <LegacyScene v={v} dur={dur} />;
+};
+
+const LegacyScene = ({v, dur, bare}) => {
   const seed = useSeed();
   const t = v.type;
   const dark = t.startsWith('night');
@@ -67,6 +85,7 @@ export const Scene = ({v, dur}) => {
     case 'endcard': body = (<><Svg><House x={360} y={460} s={0.9} seed={seed} /><R d={gen.rectangle(1040, 300, 640, 380, opt(seed + 9, {stroke: C.red, strokeWidth: 5}))} /></Svg><Hand at={0.3} x={1360} y={400} size={90} width={600}>next:</Hand><Hand at={0.6} x={1360} y={500} size={80} width={600} color={C.red}>the burglary math</Hand></>); break;
     default: body = <Hand y={400}>{t}</Hand>;
   }
+  if (bare) return body;
   return (<>
     {!dark && t !== 'street' && <Paper />}
     {dark && <Paper dark />}
