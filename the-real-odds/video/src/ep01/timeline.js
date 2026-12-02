@@ -120,7 +120,16 @@ export const BEATS = [
 ];
 
 const WPS = 160 / 60;
-export const withTiming = (beats) => {
+// Uses real voiceover durations when public/audio/manifest.json has them,
+// otherwise estimates from word count (silent draft).
+export const withTiming = (beats, manifest = {}) => {
   let t = 0;
-  return beats.map((b) => { const words = b.text.split(/\s+/).length; const d = Math.max(2.2, words / WPS + 0.45); const o = {...b, start: t, dur: d}; t += d; return o; });
+  return beats.map((b, i) => {
+    const m = manifest[String(i)];
+    const words = b.text.split(/\s+/).length;
+    const gap = b.v.type === 'rank' ? 0.55 : 0.3;
+    const d = m ? m.dur + gap : Math.max(2.2, words / WPS + 0.45);
+    const o = {...b, start: t, dur: d, audio: m ? m.file : null};
+    t += d; return o;
+  });
 };
