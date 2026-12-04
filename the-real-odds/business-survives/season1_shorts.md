@@ -51,38 +51,66 @@ Base it on Beanie Survives, plus What If Animator's HUD:
 
 ---
 
-## PART 1: "You Start a Hot Dog Stand With $500" (~75s)
-[HUD: $500 · DAY 1. A cramped apartment, you on the floor counting bills.]
+## Why hot dog (checked against the alternatives)
+- **$500 is believable.** A hot dog cart is the cheapest real food business. A food truck or restaurant can't start at $500, so the premise would break in Part 1.
+- **It has the best supply of real facts for the "one true fact per part" rule.** Nathan's 1916 nickel war, New York's permit black market, the hot dog spot outside the Met that costs hundreds of thousands a year, Costco's $1.50 hot dog, and the Walmart pickle jar all connect to it.
+- **It has a natural ladder:** cart → spot → truck → restaurant → chain. That's a whole season.
+- **The research backs it.** Hot dog stand videos hit 2.5M in the earlier research, and nobody does it as a choose-your-path series.
+- **Car wash stays as Season 2.** Bakery tested weak, at about 0.3M top views.
 
-You have five hundred dollars, and you're going to sell hot dogs.
+## The family (constant across the season)
+- **"You":** the orange-hoodie character, about 30.
+- **Your partner, Dana:** works double shifts at a hospital and is supportive but tired. Her line, used about once a season: "Is this a business or a hobby?"
+- **Your daughter, Lily, 7:** draws the stand's signs in crayon. She's the emotional stake whenever money runs short.
+- **Rent:** $1,450, and the due date is on the HUD next to the cash counter. Every few parts the countdown comes back.
 
-[Cut: a shiny steel cart in a showroom. Price tag flips over.]
+## Season 1 arc: every part is one real business crossroads
+Each part is anchored to something that actually happened, or a choice that real owners face.
 
-A new hot dog cart costs about four thousand. A used one, maybe two.
+| Part | Crossroads | The real thing it's built on |
+|---|---|---|
+| 1 | $500 and rent due in 12 days. Legal and slow, or fast and illegal? | Carts cost $2–7k, and most cities require a permit and a commissary |
+| 2 | Price war: undercut the rival, or go premium? | Nathan's, 1916: about $300 in savings, a nickel against Feltman's dime |
+| 3 | A guy offers you a city permit for $20,000 cash | NYC caps vendor permits. A permit that costs the city about $200 rents underground for $20–30k (IBO, Marketplace, Street Vendor Project) |
+| 4 | **The sketchy investor vs. the "easy money" text** | Merchant cash advances: effective rates often run into triple digits, and some contracts make you sign a "confession of judgment" (Bloomberg, 2018) |
+| 5 | A grocery chain wants your chili sauce in 300 stores, at their price | Vlasic's gallon jar at Walmart for $2.97, a penny or two of profit per jar. Sales soared and profits dropped (Fast Company, 2003) |
+| 6 | The city auctions the best spot in town | Hot dog spots by the Met and Central Park have gone for $280k to $640k+ a year |
+| 7 | Dana gets offered a stable job two states away | Fiction. It's the family stake, and the hardest vote of the season |
+| 8 | Costs go up. Do you raise your price? | Costco's hot dog has been $1.50 since the 1980s. The co-founder reportedly told the CEO, "If you raise the effing hot dog, I will kill you." |
+| 9 | Finale: a chain offers to buy you out | Fiction, built on everything before it. Sell, or bet the family on it? |
+
+Branches converge. Each vote changes the next 1–2 parts and the HUD money, but every road reaches the same crossroads list. That keeps writing manageable: about 2 versions per part, not an exploding tree.
+
+## PART 1: "You Start a Hot Dog Stand With $500" (~80s)
+[HUD: $500 · RENT DUE: 12 DAYS. A small kitchen at night. Dana asleep at the table in scrubs. Lily's crayon drawing of a hot dog on the fridge.]
+
+You have five hundred dollars. Rent is fourteen-fifty, and it's due in twelve days.
+
+[Dana's paycheck stub. It doesn't cover it.]
+
+Dana's already working doubles. So you're going to sell hot dogs.
+
+[Cut: a shiny steel cart in a showroom. The price tag flips over.]
+
+A new cart costs a few thousand dollars. A used one, at least fifteen hundred.
 
 [HUD shakes. $500 turns red.]
 
-So that's problem one.
+That's problem one. Problem two: most cities won't let you sell food without a permit, and a lot of them won't give you one unless you've rented space in a commercial kitchen.
 
 [A clipboard with stamps piling on.]
 
-Problem two: most cities won't let you sell food from a cart without a health permit, and a lot of them won't even give you the permit unless you've rented space in a commercial kitchen to clean and stock it every night.
-
-[Pan: a city street at night.]
-
-But here's the thing working for you. A hot dog, bun and mustard costs you somewhere around fifty cents to make. People will pay three or four dollars for it.
+Here's what's working for you. A hot dog, bun and mustard costs you around fifty cents. People pay three or four dollars.
 
 [ON SCREEN: "≈ 50¢ → $3.50"]
 
-You just need a way to start.
-
 [Split panel.]
 
-Option A. An old vendor named Sal is retiring. He'll rent you his cart and his permit on weekends for a cut of what you sell. It's legal, it's slow, and Sal takes forty percent.
+Option A. An old vendor named Sal is retiring. He'll rent you his cart and permit on weekends, but he takes forty percent. It's legal and slow, and rent might not make it.
 
-Option B. You buy a forty-dollar grill and a folding table and set up outside the bars at 2 a.m., when there isn't a hot dog in sight. No permit. All cash.
+Option B. A forty-dollar grill and a folding table outside the bars at 2 a.m. No permit, all cash, rent covered by Friday, if nothing goes wrong.
 
-[Both options sit on screen. HUD ticks: $500.]
+[Lily's drawing on the fridge. HUD: RENT DUE: 12 DAYS.]
 
 Comment A or B. The next part follows the comments.
 
@@ -152,6 +180,51 @@ Comment A or B.
 
 ---
 
+## PART 4: "The Money Guy" (~90s)
+(Placed after the permit part. It works from either branch; only the HUD numbers change.)
+
+[HUD: $3,900 · RENT DUE: 4 DAYS. Your cart in the rain. Nobody's buying.]
+
+It's rained for nine days. Rent's due in four. And the second-hand cart you've been paying off just broke a wheel.
+
+[Lily holding an umbrella over the crayon sign.]
+
+Then two offers show up in the same afternoon.
+
+[A long black car pulls up. A man in a very nice coat, two gold rings, gets out and buys every hot dog you have.]
+
+The first one is Vic. Vic owns three laundromats, a nightclub and a car wash, and as far as anybody can tell, he pays for everything in cash.
+
+He's been watching your line, he says. He'll give you twenty thousand dollars, tonight, for forty percent of the business. No bank, no paperwork, a handshake.
+
+[Vic smiles. Too many teeth.]
+
+Nobody you ask knows exactly what Vic does.
+
+[Your phone buzzes. A cheerful text with a money emoji.]
+
+The second offer is a text. "Pre-approved! Up to $20,000 by tomorrow. No credit check." It's called a merchant cash advance. They hand you the money, and take a slice of your sales every single day until you've paid back twenty-eight.
+
+[ON SCREEN: "$20,000 → pay back $28,000"]
+
+That sounds better than Vic. It's legal and it's fast. But spread over a few months, deals like this can work out to interest rates in the triple digits. And some of these contracts have a page buried in the back where you agree, in advance, that if you fall behind, they can win in court without you ever getting to argue.
+
+[A thick contract. One page glows.]
+
+Option A. Shake Vic's hand.
+
+Option B. Sign the contract.
+
+[Both offers on screen. Dana, in scrubs, watching you from the doorway.]
+
+Comment A or B.
+
+**Next-part openings:**
+- **A (Vic):** The money's real, and Vic never asks for receipts. He just asks how many dogs you sold. Then one Thursday he asks you to keep a gym bag in the cart overnight. Don't open it. → Vote: hold the bag, or give back his 40%.
+- **B (the advance):** The money lands in four hours. The payments come out every day, rain or not. Week three it rains again, the account comes up short, and a letter arrives about page nine. → Vote: take a second advance to cover the first (the trap real owners fall into), or call Vic.
+
+---
+
 ## CAR WASH SERIES, PART 1 (pilot): "You Inherit a Dying Car Wash" (~70s)
 [HUD: $0 · DAY 1. A faded car wash, half the brushes stopped, a "FOR SALE" sign leaning on the wall.]
 
@@ -186,3 +259,12 @@ Comment A or B.
 - **Cost per dog:** about 40–80¢ dressed, and street prices run about $2–4. Source: Chron/Bizfluent and vendor guides. The script says "around fifty cents," which is within range.
 - **Nathan's, 1916:** about $300 in savings, 5¢ against Feltman's 10¢, and he had sliced rolls at Feltman's. Sources: Wikipedia, JTA, Smithsonian. The "doctors in white coats" story is NOT verified, so it's left out.
 - **Sal, the 40% cut, sales counts, the car wash debt and the developer offer** are all fiction, set at plausible scale. The car wash pilot keeps its numbers vague on purpose.
+- **NYC permit black market:** Permits that cost about $200 rent for $17k+ a year (NYC IBO). Two-year permits run $20–30k (Street Vendor Project, via Marketplace). The cap was first raised by Local Law 18 of 2021.
+- **Merchant cash advances:**
+  - Effective rates sometimes exceed 400%/yr (Bloomberg, 2018, "Sign Here to Lose Everything").
+  - A Maryland exhibit shows a sample contract at 127% APR. The script says "triple digits" to stay inside that range.
+  - Confessions of judgment are documented by Bloomberg and in congressional testimony.
+  - The $20k → $28k figure is fictional, at about 1.4x, a typical "factor rate."
+- **Vlasic and Walmart:** gallon jar for $2.97 in about 3,000 stores, a penny or two per jar (Charles Fishman, Fast Company, Dec 2003).
+- **Met and Central Park spots:** reported annual fees of $280,500 and $362,201 (Slate). Another vendor faced about $643k/yr (Fox). Exact figures vary by year, so the script says "hundreds of thousands."
+- **Costco:** $1.50 since 1985. The "I will kill you" quote is Jelinek's account of Sinegal, and the profanity varies by outlet.

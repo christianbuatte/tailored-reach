@@ -8,8 +8,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VOICE = sys.argv[1] if len(sys.argv) > 1 else 'iP95p4xoKVk53GoZ742B'  # Chris
 MODEL = sys.argv[2] if len(sys.argv) > 2 else 'eleven_v4'
 KEY = open('/root/.secrets/eleven').read().strip()
-beats = json.load(open(os.path.join(ROOT, 'tools/beats.json')))
-out = os.path.join(ROOT, 'public/audio'); os.makedirs(out, exist_ok=True)
+beats = json.load(open(os.path.join(ROOT, os.environ.get('BEATS', 'tools/beats.json'))))
+AUD = os.environ.get('AUDIO_DIR', 'audio'); out = os.path.join(ROOT, 'public', AUD); os.makedirs(out, exist_ok=True)
 mpath = os.path.join(out, 'manifest.json')
 man = json.load(open(mpath)) if os.path.exists(mpath) else {}
 for i, text in enumerate(beats):
@@ -28,7 +28,7 @@ for i, text in enumerate(beats):
         sys.exit(f'failed on beat {i}')
     open(os.path.join(out, f), 'wb').write(base64.b64decode(d['audio_base64']))
     dur = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', os.path.join(out, f)]))
-    man[str(i)] = {'file': f'audio/{f}', 'dur': round(dur, 3), 'chars': len(text)}
+    man[str(i)] = {'file': f'{AUD}/{f}', 'dur': round(dur, 3), 'chars': len(text)}
     json.dump(man, open(mpath, 'w'), indent=0)
     print(i, round(dur, 2), text[:60])
 print('total', round(sum(v['dur'] for v in man.values()) / 60, 2), 'min')
