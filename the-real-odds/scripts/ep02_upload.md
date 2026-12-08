@@ -1,7 +1,10 @@
 # Ep 02: upload kit
 
-**Title (pick one):**
-1. The Math That Catches Almost Every Burglar (my pick)
+**Title:** Why Almost Every Burglar Gets Caught Anyway
+**Thumbnail:** ep02_thumb_D.jpg ("97% GET AWAY"). Test it against ep02_thumb_B.jpg in Test & Compare.
+
+**Backup titles:**
+1. The Math That Catches Almost Every Burglar
 2. Why Hasn't This Burglar Been Caught (Yet)?
 3. Burglars Almost Never Get Caught. Then They Do.
 

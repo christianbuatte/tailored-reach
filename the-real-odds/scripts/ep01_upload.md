@@ -1,7 +1,7 @@
 # Ep 01: upload kit
 
 **File:** ep01_v2.mp4 (10:25)
-**Thumbnail:** ep01_thumbnail.jpg
+**Thumbnail:** ep01_thumb_B.jpg (shrugging cop, "11% SOLVED"). Test it against ep01_thumbnail.jpg in Test & Compare.
 
 **Title:** Crimes Police Almost Never Solve (Ranked)
 
