@@ -1,6 +1,6 @@
 # Season 1: "30 Days. $100K. Or Prison."
 
-Comment-vote Shorts, 60–90s each. Every vote has both outcomes written, and the branches converge by the next part's midpoint so production stays at one track.
+Comment-vote YouTube Shorts, 60–90s each (vertical 9:16 with a 16:9 panel in the middle, Beanie-style). Once the season is done, the parts get stitched into one long-form video. Every vote has both outcomes written, and the branches converge by the next part's midpoint so production stays at one track.
 
 ## Premise (locked)
 
@@ -38,52 +38,70 @@ Cash and revenue are tracked separately on purpose: it's the lesson of the whole
 
 ---
 
-## PART 1: "The Deal" (Day 1)
+## Narration style (Beanie-style)
 
-**[0:00]** Black screen. A crash. You hit the floor. A plate shatters next to your head.
-VO: You wake up on your kitchen floor.
+- Calm, flat, second person, present tense. No hype. The narrator never sounds scared, which makes it scarier.
+- Procedural: the story is a list of practical moves with exact numbers, the way Beanie fills the bathtub and counts the water. Here it's cash, burn and what each day has to bring in.
+- Very little dialogue. Nico gets one or two lines per part, at most.
+- Every few seconds a number changes on the HUD. That's the payoff.
+- Dry jokes land as plain statements ("They break your TV. To make the point.").
+- Each part ends on the vote, said flat: "Comment A or B. Day 2 starts at 8 AM."
 
-**[0:03]** Two men in your apartment. Moose holds your TV over his head. Nico sits at your table, eating your cereal.
-VO: There are two men in your apartment. One of them is eating your cereal.
+## PART 1: "The Deal" (Day 1) — ~85s, ~220 words
 
-**[0:08]** Moose drops the TV. SFX: crunch.
-VO: The other one is breaking everything you own.
+**[0:00]** Black. A crash. You hit the kitchen floor.
+VO: At 2:14 AM, two men break into your apartment.
 
-**[0:11]** Nico slides his phone across the table. On it: grainy parking-lot footage, you behind the wheel.
-VO: Two years ago you drove a car for these guys. You didn't ask what was in the trunk. They kept the video.
+**[0:04]** Nico at your table, calm. Moose behind him, filling the doorway.
+VO: You know them. Two years ago you drove a car for them. You didn't ask what was in the trunk.
 
-**[0:19]** Close on Nico. Calm.
-NICO: "We need a business. A real one. Real customers, real books, a real bank account."
+**[0:11]** Nico turns his phone around: grainy parking-lot footage, you behind the wheel.
+VO: They didn't come for money. They came to show you a video.
 
-**[0:24]** Nico holds up three fingers, then a zero.
-NICO: "One hundred thousand in revenue. Thirty days. Clean."
+**[0:16]** Close on Nico.
+NICO: "One hundred thousand dollars. From a real business, with real books. Thirty days."
+VO: If not, the video goes to a detective.
 
-**[0:28]** He taps the phone.
-NICO: "Or this goes to a detective I know."
+**[0:24]** Moose lifts your TV and drops it.
+VO: Then the big one breaks your TV. To make the point.
 
-**[0:31]** They leave. The door doesn't close because Moose broke it.
-VO: They leave. The door doesn't close.
+**[0:28]** The door swings, hanging off one hinge.
+VO: They leave at 2:31. Your door doesn't close anymore.
 
-**[0:35]** SCOREBOARD slams in: `DAY 1/30 · CASH $15,000 · REVENUE $0 / $100,000`. SFX: bass hit.
-VO: You have fifteen thousand dollars in savings.
+**[0:32]** BLACK CARD: **DAY 1**. SFX: bass hit.
 
-**[0:39]** You sit in the wreckage, laptop open.
-VO: You can't go to the cops. You're the one on the video. And you can't rob a bank. You've seen the odds.
+**[0:34]** You at the kitchen table among the broken plates, notepad and laptop.
+VO: You don't sleep. You count what you have.
 
-**[0:45]** Laptop screen: an AI tool you built for fun that answers phone calls.
-VO: But you are very good with AI. And every business in this city is missing phone calls right now.
+**[0:37]** HUD: `CASH $15,000`
+VO: Savings: fifteen thousand dollars.
 
-**[0:52]** Split screen. Left: a dozen tiny shops (plumber, dentist, gym). Right: one glass tower.
-VO: So who do you sell to first?
+**[0:41]** HUD: `BURN -$100/day`
+VO: Rent, food and phone cost about a hundred dollars a day. That's three thousand of it gone before you sell anything.
 
-**[0:55]** CARD **A**: "Lots of small businesses. Easy yes. Small checks."
-VO: A: small local businesses. They say yes fast, but they pay small.
+**[0:48]** HUD: `NEED $3,333/day`
+VO: A hundred thousand in thirty days is three thousand three hundred and thirty-three dollars. Every day.
 
-**[1:00]** CARD **B**: "One big company. Slow yes. Huge check."
-VO: B: one big company. One deal could cover a third of what you owe. If they ever say yes.
+**[0:54]** CARD: **RULE 1: KNOW YOUR NUMBER.**
+VO: Every day you miss it, tomorrow's number goes up.
 
-**[1:06]** CARD: `COMMENT A OR B`
-VO: You have twenty-nine days left. Comment A or B.
+**[0:58]** Top-down street at dawn: a plumber's van, a dentist, a gym.
+VO: You can't afford a store. Inventory takes weeks. But you're good with AI. And every small business in this city misses phone calls.
+
+**[1:06]** Laptop: a simple phone-bot setup screen.
+VO: Every missed call is a job that goes to someone else. You can build a bot that answers them. Tonight.
+
+**[1:12]** Split: a row of small shops on the left, one glass tower on the right.
+VO: The question is who you sell it to first.
+
+**[1:15]** CARD **A**: "SMALL SHOPS"
+VO: A: small local businesses. They say yes fast. They pay small.
+
+**[1:19]** CARD **B**: "ONE BIG COMPANY"
+VO: B: one big company. One deal could cover a third of what you owe. If they ever answer.
+
+**[1:24]** CARD: `COMMENT A OR B`
+VO: Comment A or B. Day 2 starts at 8 AM.
 
 ---
 
