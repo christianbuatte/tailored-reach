@@ -25,3 +25,7 @@ Kallaway structure: hook with a "but" turn, proof, rehook + villain, one real jo
 ## Rebuild
     python3 -c "s=open('scene.html').read().replace('DATA_JSON',open('data.json').read());open('scene_built.html','w').write(s)"
     node render.js "$PWD/scene_built.html" austin_office_fitout.mp4 43.5 30
+
+## Voiced version
+
+`austin_office_fitout_vo.mp4` (52.4s): ElevenLabs voice "Chris - Charming, Down-to-Earth" (iP95p4xoKVk53GoZ742B), model eleven_v4, one clip per line in `vo/` (not committed), sped up 1.1x. `vo_sync.py` stretches each scene to its line and muxes the audio. ElevenLabs flow: "Austin Office Floors voiceover".
