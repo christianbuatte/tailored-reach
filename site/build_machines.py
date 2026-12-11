@@ -98,7 +98,8 @@ def page(m, video, poster):
 <meta name="description" content="{e(m["headline"])}. {e(m["trigger"])}">
 <meta property="og:title" content="{e(m["name"])} | Tailored Reach">
 <meta property="og:description" content="{e(m["headline"])}.">
-{f'<meta property="og:image" content="/machines/{e(slug)}/{e(poster)}">' if poster else ""}
+{f'<meta property="og:image" content="https://tailoredreach.com/machines/{e(slug)}/{e(poster)}">' if poster else '<meta property="og:image" content="https://tailoredreach.com/og.png">'}
+<link rel="canonical" href="https://tailoredreach.com/machines/{e(slug)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -181,6 +182,10 @@ def main():
     cards = "".join(card(m) for m in sorted(cat, key=lambda m: not is_live(m)))
     s = re.sub(r"(<!-- MACHINES:START -->\n).*?(\s*<!-- MACHINES:END -->)", lambda x: x.group(1) + cards + x.group(2).lstrip("\n").rjust(0), s, flags=re.S)
     open(idx, "w").write(s)
+    urls = ["/"] + [f"/machines/{m['slug']}" for m in cat]
+    open(os.path.join(SITE, "sitemap.xml"), "w").write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"  <url><loc>https://tailoredreach.com{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     print(len(cat), "machines")
 
 
