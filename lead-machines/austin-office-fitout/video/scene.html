@@ -2,77 +2,88 @@
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1920px;background:#0b0f14;overflow:hidden;font-family:"DejaVu Sans",Arial,sans-serif;color:#e8edf2}
 #map{position:absolute;inset:0}
-.grid{position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:60px 60px}
-.top{position:absolute;top:110px;left:70px;right:70px;font-size:30px;letter-spacing:6px;color:#f5a524;font-family:"DejaVu Sans Mono",monospace}
-.hook{position:absolute;left:70px;right:70px;top:200px;font-size:84px;font-weight:800;line-height:1.05}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#ffffff07 1px,transparent 1px),linear-gradient(90deg,#ffffff07 1px,transparent 1px);background-size:60px 60px}
+.top{position:absolute;top:100px;left:70px;right:70px;font-size:28px;letter-spacing:6px;color:#f5a524;font-family:"DejaVu Sans Mono",monospace}
+.hook{position:absolute;left:70px;right:70px;top:190px;font-size:92px;font-weight:800;line-height:1.02}
 .hook em{font-style:normal;color:#f5a524}
+.sub{font-size:46px;font-weight:400;margin-top:36px;color:#9aa6b2;line-height:1.25}
 .card{position:absolute;left:60px;right:60px;bottom:330px;background:#f4f1ea;color:#111;padding:44px 48px;border-left:14px solid #f5a524;font-family:"DejaVu Sans Mono",monospace}
 .card .k{font-size:24px;color:#666;letter-spacing:3px;margin-top:18px}
 .card .v{font-size:44px;font-weight:700;margin-top:4px}
 .card .big{font-size:58px;font-weight:800;font-family:"DejaVu Sans",Arial}
 .cap{position:absolute;left:0;right:0;bottom:170px;text-align:center}
 .cap span{display:inline-block;background:#f5a524;color:#0b0f14;font-size:50px;font-weight:800;padding:12px 26px}
-.funnel{position:absolute;left:70px;right:70px;top:520px;font-family:"DejaVu Sans Mono",monospace}
-.row{display:flex;justify-content:space-between;font-size:46px;padding:26px 0;border-bottom:2px solid #ffffff22}
-.row b{color:#f5a524}
-.row s{color:#8a96a3}
-.label{position:absolute;font-size:26px;color:#8a96a3;font-family:"DejaVu Sans Mono",monospace;letter-spacing:3px}
+.funnel{position:absolute;left:70px;right:70px;top:470px;font-family:"DejaVu Sans Mono",monospace}
+.row{display:flex;justify-content:space-between;font-size:48px;padding:28px 0;border-bottom:2px solid #ffffff22}
+.row b{color:#f5a524}.row s{color:#8a96a3}
+.shot{position:absolute;left:30px;right:30px;top:420px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 30px 80px #000c}
+.shot .bar{background:#e9edf1;color:#333;font:26px "DejaVu Sans Mono";padding:16px 24px}
+.shot .img{position:relative;width:1020px;height:1150px;overflow:hidden}
+.shot img{position:absolute;left:0;top:0;width:2400px;transform-origin:0 0}
+.hl{position:absolute;border:6px solid #f5a524;border-radius:6px;background:#f5a52422}
+.blur{position:absolute;backdrop-filter:blur(14px);background:#ffffff55}
+.phone{position:absolute;left:150px;right:150px;top:380px;height:1180px;background:#f7f7f5;border-radius:60px;border:14px solid #222;color:#111;padding:60px 40px;font-family:"DejaVu Sans",Arial}
+.phone h3{font-size:40px;margin-bottom:6px}.phone .from{font-size:24px;color:#777;margin-bottom:26px}
+.li{border-top:2px solid #ddd;padding:20px 0;font-size:28px}.li b{display:block;font-size:31px}.li span{color:#555}
 .mask{background:#111;color:#111;border-radius:4px}
 </style></head><body>
-<canvas id="map" width="1080" height="1920"></canvas><div class="grid"></div>
-<div id="ui"></div>
+<canvas id="map" width="1080" height="1920"></canvas><div class="grid"></div><div id="ui"></div>
 <script>
 const D = DATA_JSON;
-const fix = {"1103 W 24TH ST":[30.2879,-97.7477],"601 W 2ND ST":[30.2655,-97.7493],"7051 BURLESON RD":[30.2093,-97.6812]};
-D.top.forEach(t=>{ if(!t.lat){const f=fix[t.addr]; if(f){t.lat=f[0];t.lon=f[1];}} t.lat=+t.lat;t.lon=+t.lon; D.points.push([t.lat,t.lon,t.sqft]);});
-const hero1 = D.top.find(t=>t.addr.startsWith("1103")), hero2 = D.top.find(t=>t.addr.startsWith("601"));
-const S = D.summary;
-const fmt = n => n.toLocaleString("en-US");
-const ease = x => x<0?0:x>1?1:1-Math.pow(1-x,3);
-const seg = (t,a,b) => ease((t-a)/(b-a));
-const lerp=(a,b,k)=>a+(b-a)*k;
-const short = n => { const p=n.split(" "); return p[0]+" "+(p[1]?p[1][0]+".":""); };
-const maskPhone = p => (p||"").replace(/\) (\d{3})-(\d{4})/, ') <span class="mask">000-0000</span>');
-const ctx = document.getElementById("map").getContext("2d");
-const zones = [["DOWNTOWN",30.2672,-97.7431],["THE DOMAIN",30.4020,-97.7253],["WEST CAMPUS",30.2880,-97.7480],["SOUTHWEST",30.2300,-97.8300],["NORTHEAST",30.3900,-97.6600]];
-function project(lat,lon,cam){ const sc=cam.z*4200; const cy=lerp(1000,640,Math.min(1,Math.max(0,(cam.z-1)/5))); return [540+(lon-cam.lon)*sc*Math.cos(30.3*Math.PI/180), cy-(lat-cam.lat)*sc]; }
-function cardHTML(h,o){ return `<div class="card" style="opacity:${o};transform:translateY(${(1-o)*60}px)">
- <div class="big">${h.addr.replace(/\b(\w)(\w*)/g,(m,a,b)=>a+b.toLowerCase())}</div>
- <div class="k">FLOORS</div><div class="v">${h.floors.length>2?h.floors[0]+"–"+h.floors[h.floors.length-1]:h.floors.join(" & ")} &nbsp;·&nbsp; ${fmt(h.sqft)} sq ft</div>
- <div class="k">GENERAL CONTRACTOR</div><div class="v">${h.gc.replace(/ Inc\.?$/,"")}</div>
- <div class="k">CONTACT</div><div class="v">${short(h.contact)} &nbsp; ${maskPhone(h.phone)}</div>
- <div class="k">PERMIT ISSUED</div><div class="v">${new Date(h.issued+"T12:00").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})}</div></div>`; }
-const CAPS = [[0.2,4.6,"97 OFFICE FLOORS"],[4.8,8.8,"EVERY PERMIT SINCE AUGUST"],[9,14.8,"1.4 MILLION SQ FT LEFT"],[15,22.8,"7 FLOORS · FIRST FINISH-OUT"],[23,28.8,"FLOORS 17 & 18"],[29,36.8,"NAME + NUMBER FOR ALL 97"],[37,41,"COMMENT \"AUSTIN\""]];
-window.render = function(t){
-  // camera
+const fix = {"1103 W 24TH ST":[30.2879,-97.7477],"601 W 2ND ST":[30.2655,-97.7493]};
+D.top.forEach(t=>{ if(!t.lat){const f=fix[t.addr]; if(f){t.lat=f[0];t.lon=f[1];}} t.lat=+t.lat;t.lon=+t.lon; if(t.lat) D.points.push([t.lat,t.lon,t.sqft]);});
+const hero = D.top.find(t=>t.addr.startsWith("1103")); const S = D.summary, C = D.counts;
+const fmt=n=>n.toLocaleString("en-US"), ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3), seg=(t,a,b)=>ease((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const inout=(t,a,b,f=0.5)=>seg(t,a,a+f)*(t>b-f?1-seg(t,b-f,b):1);
+// stylized base layer (approximate, not survey-accurate)
+const I35=[[30.15,-97.79],[30.20,-97.768],[30.235,-97.752],[30.255,-97.739],[30.27,-97.735],[30.29,-97.722],[30.33,-97.705],[30.37,-97.692],[30.42,-97.672],[30.46,-97.66]];
+const MOPAC=[[30.15,-97.86],[30.20,-97.83],[30.235,-97.805],[30.26,-97.775],[30.29,-97.765],[30.33,-97.756],[30.37,-97.745],[30.40,-97.735],[30.45,-97.715]];
+const RIVER=[[30.33,-97.83],[30.30,-97.80],[30.285,-97.79],[30.272,-97.772],[30.266,-97.752],[30.262,-97.735],[30.258,-97.72],[30.252,-97.70],[30.245,-97.68],[30.23,-97.65]];
+const ctx=document.getElementById("map").getContext("2d");
+function project(lat,lon,cam){const sc=cam.z*4200, cy=lerp(1050,660,Math.min(1,Math.max(0,(cam.z-1)/5))); return [540+(lon-cam.lon)*sc*0.864, cy-(lat-cam.lat)*sc];}
+function line(pts,cam,color,w){ctx.beginPath();pts.forEach(([a,b],i)=>{const[x,y]=project(a,b,cam);i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.strokeStyle=color;ctx.lineWidth=w;ctx.lineJoin="round";ctx.stroke();}
+let CAM;function label(txt,lat,lon,dx=12,dy=0){const[x,y]=project(lat,lon,CAM);ctx.fillText(txt,x+dx,y+dy);}
+function cardHTML(h,o){return `<div class="card" style="opacity:${o};transform:translateY(${(1-o)*60}px)"><div class="big">1103 W 24th St</div>
+ <div class="k">FLOORS</div><div class="v">1–7 · ${fmt(h.sqft)} sq ft</div><div class="k">STATUS</div><div class="v">New building · first finish-out</div>
+ <div class="k">GENERAL CONTRACTOR</div><div class="v">${h.gc}</div><div class="k">PERMITS ISSUED</div><div class="v">Sep 28, 2026</div></div>`;}
+const CAPS=[[0,3,"FURNITURE DEALERS: 97 FLOORS"],[3,6.2,"NAME + NUMBER. PUBLIC."],[6.2,14,"909 READ → 97 KEPT"],[14,18,"THE PERMIT TELLS YOU FIRST"],[18,26,"7 FLOORS · ONE CONTRACTOR"],[26,33,"THE FLOOR LIST, EVERY MORNING"],[33,38,"SOMEBODY'S GOING TO SELL IT"],[38,43.5,"COMMENT \"FLOOR\""]];
+window.render=function(t){
   let cam={lat:30.31,lon:-97.745,z:1};
-  if(t>=15&&t<23){ const k=seg(t,15,17); cam={lat:lerp(30.31,hero1.lat,k),lon:lerp(-97.745,hero1.lon,k),z:lerp(1,6,k)}; }
-  if(t>=23&&t<29){ const k=seg(t,23,25); cam={lat:lerp(hero1.lat,hero2.lat,k),lon:lerp(hero1.lon,hero2.lon,k),z:6}; }
-  if(t>=29){ const k=seg(t,29,31); cam={lat:lerp(hero2.lat,30.31,k),lon:lerp(hero2.lon,-97.745,k),z:lerp(6,1,k)}; }
-  ctx.clearRect(0,0,1080,1920);
-  const dim = (t<4.5||(t>=4.8&&t<15)||t>=31) ? 0.35 : 1; ctx.globalAlpha = dim;
-  // zone labels
-  ctx.font="26px DejaVu Sans Mono"; ctx.fillStyle="#5d6b78";
-  zones.forEach(([n,la,lo])=>{const [x,y]=project(la,lo,cam); if(cam.z<2) ctx.fillText(n,x-60,y+70);});
-  // dots
-  const shown = t<9 ? Math.floor(D.points.length*seg(t,0.3,4)) : D.points.length;
-  D.points.slice(0,shown).forEach(([la,lo,sf],i)=>{ const [x,y]=project(la,lo,cam); const r=Math.max(7,Math.sqrt(sf)/14)*(cam.z>2?1.6:1);
-    const isHero=(Math.abs(la-hero1.lat)<1e-4&&Math.abs(lo-hero1.lon)<1e-4&&t>=15&&t<23)||(Math.abs(la-hero2.lat)<1e-4&&Math.abs(lo-hero2.lon)<1e-4&&t>=23&&t<29);
-    ctx.beginPath(); ctx.arc(x,y,isHero?r*1.4+8*Math.abs(Math.sin(t*4)):r,0,7); ctx.fillStyle=isHero?"#f5a524":"rgba(245,165,36,0.55)"; ctx.fill();
-    if(isHero){ctx.lineWidth=4;ctx.strokeStyle="#fff";ctx.stroke();} });
-  // ui
-  let h = `<div class="top">AUSTIN · OFFICE FIT-OUTS · LIVE PERMITS</div>`;
-  if(t<9) h+=`<div class="hook" style="opacity:${seg(t,0,0.6)}">97 office floors in Austin are being <em>built out right now.</em></div>`;
-  if(t>=4.8&&t<15){ const o=seg(t,4.8,5.4)*(t>14.4?1-seg(t,14.4,15):1);
-    const r1=t>=5?fmt(Math.round(S.read*seg(t,5,7))):"0", r2=t>=9?fmt(S.read-S.kept):"", r3=t>=10.5?fmt(Math.round(S.kept*seg(t,10.5,11.5))):"", r4=t>=12?fmt(Math.round(S.total_sqft*seg(t,12,13.5))):"";
+  if(t>=18&&t<22.5){const k=seg(t,18,19.6);cam={lat:lerp(30.31,hero.lat,k),lon:lerp(-97.745,hero.lon,k),z:lerp(1,6,k)};}
+  if(t>=22.5&&t<26) cam={lat:hero.lat,lon:hero.lon,z:6};
+  CAM=cam; ctx.clearRect(0,0,1080,1920);
+  const dim=(t<3||(t>=3&&t<18)||t>=26)?0.4:1; ctx.globalAlpha=dim;
+  // base layer
+  line(RIVER,cam,"#1f5f8b",cam.z>2?26:14); line(I35,cam,"#3a4654",cam.z>2?14:8); line(MOPAC,cam,"#3a4654",cam.z>2?14:8);
+  ctx.font="bold 26px DejaVu Sans Mono"; ctx.fillStyle="#6b7a88";
+  if(cam.z<2){label("I-35",30.40,-97.676);label("MOPAC",30.36,-97.747,-120);label("LADY BIRD LAKE",30.248,-97.735,-80,46);label("DOWNTOWN",30.272,-97.743,-70,-24);label("THE DOMAIN",30.402,-97.725,14,8);}
+  else {label("I-35",30.30,-97.718);label("MOPAC",30.295,-97.764,-120);label("LADY BIRD LAKE",30.262,-97.752,-60,50);label("UT CAMPUS",30.285,-97.735,10);}
+  const shown=t<6?Math.floor(D.points.length*seg(t,0.1,2.2)):D.points.length;
+  D.points.slice(0,shown).forEach(([la,lo,sf])=>{const[x,y]=project(la,lo,cam);const r=Math.max(8,Math.sqrt(sf)/13)*(cam.z>2?1.5:1);
+    const isHero=Math.abs(la-hero.lat)<1e-4&&Math.abs(lo-hero.lon)<1e-4&&t>=18&&t<26;
+    ctx.beginPath();ctx.arc(x,y,isHero?r*1.3+8*Math.abs(Math.sin(t*4)):r,0,7);ctx.fillStyle=isHero?"#f5a524":"rgba(245,165,36,0.6)";ctx.fill();if(isHero){ctx.lineWidth=5;ctx.strokeStyle="#fff";ctx.stroke();}});
+  ctx.globalAlpha=1;
+  let h=`<div class="top">AUSTIN · OFFICE FLOORS · CITY PERMITS</div>`;
+  if(t<3) h+=`<div class="hook" style="opacity:${seg(t,0,0.3)}">Furniture dealers in Austin:<br><em>97 office floors</em> are being built out.</div>`;
+  if(t>=3&&t<6.2) h+=`<div class="hook" style="opacity:${inout(t,3,6.2,0.3)}">But the contractor on every one is <em>public.</em><div class="sub">Name. Phone. In the city's own file.</div></div>`;
+  if(t>=6.2&&t<14){const o=inout(t,6.2,14,0.4);
+    const r1=fmt(Math.round(S.read*seg(t,6.4,8))), show=x=>t>=x?1:0;
     h+=`<div class="funnel" style="opacity:${o}"><div class="row"><span>Permits read</span><b>${r1}</b></div>
-      <div class="row" style="opacity:${t>=9?1:0}"><span><s>Roofs, signs, warehouses</s></span><s>−${r2}</s></div>
-      <div class="row" style="opacity:${t>=10.5?1:0}"><span>Office floors kept</span><b>${r3}</b></div>
-      <div class="row" style="opacity:${t>=12?1:0}"><span>Square feet</span><b>${r4}</b></div></div>`; }
-  if(t>=16.5&&t<23) h+=cardHTML(hero1, seg(t,16.5,17.3)*(t>22.4?1-seg(t,22.4,23):1));
-  if(t>=24.5&&t<29) h+=cardHTML(hero2, seg(t,24.5,25.3)*(t>28.4?1-seg(t,28.4,29):1));
-  if(t>=31&&t<37) h+=`<div class="hook" style="top:300px;opacity:${seg(t,31,31.6)}">Every lead comes with the <em>contractor's name and number.</em><div style="font-size:44px;font-weight:400;margin-top:40px;color:#8a96a3">Straight from the city's permit file. Updated daily.</div></div>`;
-  if(t>=37) h+=`<div class="hook" style="top:420px;opacity:${seg(t,37,37.6)}">Sell office furniture, AV or moving in Austin?<div style="margin-top:50px;color:#f5a524">Comment "AUSTIN"</div></div>`;
+     <div class="row" style="opacity:${show(8.5)}"><span><s>Roofs, signs, warehouses</s></span><s>−${fmt(S.read-S.kept)}</s></div>
+     <div class="row" style="opacity:${show(10)}"><span>Office floors</span><b>${S.kept}</b></div>
+     <div class="row" style="opacity:${show(11)}"><span>Buildings</span><b>${C.buildings}</b></div>
+     <div class="row" style="opacity:${show(12)}"><span>Contractors to call</span><b>${C.gcs}</b></div></div>`;}
+  if(t>=14&&t<18){const o=inout(t,14,18,0.4), z=1020/1544;
+    h+=`<div class="hook" style="top:180px;font-size:68px;opacity:${o}">Nobody announces a floor build-out. <em>The permit does.</em></div>
+     <div class="shot" style="opacity:${o};top:560px"><div class="bar">datahub.austintexas.gov · Issued Construction Permits</div>
+     <div class="img" style="height:${859*z}px"><img src="city_permit_1103.png" style="width:1544px;transform:scale(${z})">
+     <div class="hl" style="left:0;top:${363*z}px;width:1020px;height:${436*z}px;opacity:${seg(t,15.2,15.8)}"></div></div></div>`;}
+  if(t>=19.6&&t<26) h+=cardHTML(hero,inout(t,19.6,26,0.5));
+  if(t>=26&&t<33){const o=inout(t,26,33,0.5);
+    h+=`<div class="phone" style="opacity:${o};transform:translateY(${(1-seg(t,26,26.8))*80}px)"><h3>The Floor List · Austin</h3><div class="from">Mon 7:00 AM · 97 floors · 51 contractors</div>
+     ${D.list.map((l,i)=>`<div class="li" style="opacity:${seg(t,26.6+i*0.4,27+i*0.4)}"><b>${l.addr} · Floor ${l.floor}</b><span>${fmt(l.sqft)} sq ft · ${l.gc} · phone on file</span></div>`).join("")}</div>`;}
+  if(t>=33&&t<38) h+=`<div class="hook" style="top:520px;opacity:${inout(t,33,38,0.4)}">Every office floor in Austin gets furniture.<div style="margin-top:40px;color:#f5a524">Somebody's going to sell it.</div></div>`;
+  if(t>=38) h+=`<div class="hook" style="top:520px;opacity:${seg(t,38,38.5)}">Furniture dealers in Austin:<div style="margin-top:50px;color:#f5a524">Comment "FLOOR"</div><div class="sub">I'll send you this week's list.</div></div>`;
   const c=CAPS.find(([a,b])=>t>=a&&t<b); if(c) h+=`<div class="cap"><span>${c[2]}</span></div>`;
   document.getElementById("ui").innerHTML=h;
 };

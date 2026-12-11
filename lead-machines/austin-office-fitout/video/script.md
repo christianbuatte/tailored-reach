@@ -1,23 +1,27 @@
-# Austin office fit-outs: voiceover script (41s)
+# Austin office floors: voiceover script (v2, ~43s)
 
-Timed to the rendered video. Record it in your own voice; read it plain, not salesy.
+Kallaway structure: hook with a "but" turn, proof, rehook + villain, one real job, rehook + deliverable, a last line that loops, one CTA. Record it in your own voice, plain and fast. About 125 words.
 
 | Time | Voiceover | On screen |
 |---|---|---|
-| 0:00 | 97 office floors in Austin are being built out right now. Here's who's building every one of them. | Hook + dots appearing |
-| 0:05 | I pulled every commercial permit the city has issued since August. 909 of them. | Permits read: 909 |
-| 0:09 | Threw out the roofs, signs and warehouses. 97 office floors left. 1.4 million square feet. | Funnel counts down |
-| 0:15 | Like this one. 1103 West 24th. Seven floors, first-time finish-out, 113,000 square feet. OGH Development is the builder. | Zoom + card |
-| 0:23 | Or floors 17 and 18 at 601 West 2nd. 66,000 square feet. Swinerton has it. | Card |
-| 0:29 | Every lead comes with the contractor's name and number, straight from the city. If you sell office furniture, AV or moving in Austin, that's your call list for the quarter. | Name + number |
-| 0:37 | Comment "Austin" and I'll send it over. | CTA |
+| 0:00 | Furniture dealers in Austin: 97 office floors are being built out right now. | Hook text, permit dots on the map |
+| 0:03 | But the contractor's name and number for every one is sitting in a public city file. | "Public." |
+| 0:06 | I built a machine that reads every permit Austin issues. 909 since August. It throws out roofs, signs and warehouses. 97 office floors left. 51 contractors to call. | Funnel: 909 → 97 floors → 71 buildings → 51 contractors |
+| 0:14 | Here's the thing though. Nobody announces a floor build-out. The permit does. | City of Austin data portal, floors 1–7 highlighted |
+| 0:18 | Take 1103 West 24th. Brand-new building. Seven floors, 113,000 square feet. OGH Development is building all of it. | Map zoom + card |
+| 0:26 | And it runs every morning, so you hear about the next floor the day the city signs off. | The Floor List on a phone |
+| 0:33 | Every office floor in Austin gets furniture. Somebody's going to sell it. | Last line (loops to the hook) |
+| 0:38 | Furniture dealers in Austin, comment FLOOR and I'll send you this week's list. | Comment "FLOOR" |
 
-**Caption:** 97 office floors being built out in Austin right now. Every one has the GC's name and number. #austin #commercialrealestate #officefurniture
+**Post caption:** Furniture dealers in Austin: 97 office floors are being built out right now. #austin #officefurniture #commercialrealestate
 
-**Pinned comment idea:** "People ask if vendors are already locked in by permit time. Furniture, AV and moving get picked during the build, not before the permit. That's the window."
+**Pinned comment:** "Furniture, AV and moving get picked during the build-out, not before the permit. That's the window this catches."
 
-## Rebuild the video
-    python3 -c "s=open('scene.html').read().replace('DATA_JSON',open('data.json').read());open('/tmp/scene_built.html','w').write(s)"
-    node render.js /tmp/scene_built.html austin_office_fitout.mp4 41 30
+## Sources on screen
+- Counts, addresses, floors, square feet and contractors: City of Austin Issued Construction Permits (datahub.austintexas.gov), run on 2026-12-11.
+- `city_permit_1103.png`: screenshot of that portal filtered to 1103 W 24th St.
+- Map roads and river are a stylized approximation, not survey-accurate.
 
-`data.json` comes from the machine's latest run (points, summary, top buildings).
+## Rebuild
+    python3 -c "s=open('scene.html').read().replace('DATA_JSON',open('data.json').read());open('scene_built.html','w').write(s)"
+    node render.js "$PWD/scene_built.html" austin_office_fitout.mp4 43.5 30
