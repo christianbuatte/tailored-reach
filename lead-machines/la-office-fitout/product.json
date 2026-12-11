@@ -1,0 +1,36 @@
+{
+  "slug": "la-office-floors",
+  "name": "LA Office Floors",
+  "city": "Los Angeles, CA",
+  "status": "built, no video yet",
+  "sells_to": [
+    "Office furniture dealers",
+    "Cabling and AV installers",
+    "Commercial movers",
+    "Signage",
+    "Commercial cleaning",
+    "Interior subcontractors"
+  ],
+  "trigger": "An LADBS permit for an office tenant improvement of $250k+, most still in plan check.",
+  "source": {
+    "name": "LADBS Building Permits Submitted (2020 to present)",
+    "url": "https://data.lacity.org/d/gwh9-jnip",
+    "refresh": "weekly"
+  },
+  "what_you_get": [
+    "Address, floor and suite",
+    "Permit value",
+    "Plan check or issued",
+    "Likely tenant (when matched)",
+    "A/B/C grade",
+    "Estimated move-in date"
+  ],
+  "headline": "45 LA office floors in plan check or just permitted",
+  "video": null,
+  "poster": null,
+  "keyword": "LA",
+  "limits": [
+    "City of LA only.",
+    "LA's permit file has no contractor names; contacts come from enrichment."
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "slug": "austin-office-floors",
+  "name": "Austin Office Floors",
+  "city": "Austin, TX",
+  "status": "running",
+  "sells_to": [
+    "Office furniture dealers",
+    "Cabling and AV installers",
+    "Commercial movers",
+    "Signage",
+    "Commercial cleaning",
+    "Interior subcontractors"
+  ],
+  "trigger": "A City of Austin permit to finish out or remodel an office floor (3,000+ sq ft).",
+  "source": {
+    "name": "City of Austin Issued Construction Permits",
+    "url": "https://datahub.austintexas.gov/d/3syk-w9eu",
+    "refresh": "daily"
+  },
+  "what_you_get": [
+    "Address and floor",
+    "Square feet",
+    "Permit status and issue date",
+    "General contractor company, contact and phone",
+    "A/B/C grade",
+    "Estimated move-in date"
+  ],
+  "last_run": {
+    "date": "2026-12-11",
+    "permits_read": 909,
+    "floors_kept": 97,
+    "total_sqft": 1425997,
+    "contractors": 51
+  },
+  "headline": "97 office floors being built out in Austin right now",
+  "video": "video/austin_office_fitout.mp4",
+  "poster": "video/poster.jpg",
+  "keyword": "FLOOR",
+  "sample_leads": [
+    {
+      "address": "13929 CENTER LAKE DR BLDG 4.1 UNIT 300",
+      "floor": "3",
+      "sqft": 65468,
+      "status": "Active",
+      "issued": "2026-10-22",
+      "gc_company": "Austin Commercial, LP",
+      "contact": "on file",
+      "grade": "A"
+    },
+    {
+      "address": "5700 S MOPAC EXPY SB BLDG A UNIT 100",
+      "floor": "1",
+      "sqft": 51096,
+      "status": "Active",
+      "issued": "2026-10-30",
+      "gc_company": "Maloba Builders and Services",
+      "contact": "on file",
+      "grade": "A"
+    },
+    {
+      "address": "601 W 2ND ST BLDG FLR17",
+      "floor": "17",
+      "sqft": 33669,
+      "status": "Active",
+      "issued": "2026-10-22",
+      "gc_company": "Swinerton Builders Inc.",
+      "contact": "on file",
+      "grade": "A"
+    },
+    {
+      "address": "601 W 2ND ST BLDG FLR18",
+      "floor": "18",
+      "sqft": 32719,
+      "status": "Active",
+      "issued": "2026-10-22",
+      "gc_company": "Swinerton Builders Inc.",
+      "contact": "on file",
+      "grade": "A"
+    },
+    {
+      "address": "12357 RIATA TRACE PKWY BLDG 6",
+      "floor": "2",
+      "sqft": 31960,
+      "status": "Active",
+      "issued": "2026-08-17",
+      "gc_company": "Level 10 Construction LP",
+      "contact": "on file",
+      "grade": "A"
+    }
+  ],
+  "limits": [
+    "Austin records remodel values as placeholders, so leads are ranked by size, not dollars.",
+    "Issued permits only; contact emails come from enrichment."
+  ]
+}
