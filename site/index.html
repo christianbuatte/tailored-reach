@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tailored Reach | Lead machines built on public records</title>
+<meta name="description" content="Lead machines that read city permits and public filings every morning, drop the junk, grade what's left and hand you the contractor before your competitors hear about the job.">
+<meta property="og:title" content="Tailored Reach | Lead machines built on public records">
+<meta property="og:description" content="97 office floors being built out in Austin right now. The contractor for every one is in a public file. We read it first.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d0f0e'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23ff6a1f'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0b0d0c; --bg2:#111412; --panel:#151917; --line:#232a26; --line2:#2e3732;
+  --text:#ecefe9; --muted:#8c958f; --dim:#5d6661;
+  --sig:#ff6a1f; --sig2:#ffb347; --ok:#7ee0a1;
+  --r:14px; --max:1180px;
+  --sans:"Inter Tight",system-ui,-apple-system,Segoe UI,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--sig2);border:1px solid #3a2a1c;background:#1a130d;padding:6px 11px;border-radius:999px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--sig);box-shadow:0 0 0 0 rgba(255,106,31,.6);animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(255,106,31,.55)}80%,100%{box-shadow:0 0 0 9px rgba(255,106,31,0)}}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15.5px;padding:14px 22px;border-radius:10px;border:1px solid transparent;transition:transform .15s,background .2s,border-color .2s;cursor:pointer;font-family:var(--sans)}
+.btn:hover{transform:translateY(-1px)}
+.btn-p{background:var(--sig);color:#140803}
+.btn-p:hover{background:#ff7d3a}
+.btn-g{border-color:var(--line2);color:var(--text);background:transparent}
+.btn-g:hover{border-color:#4a554f;background:#141816}
+h1,h2,h3{letter-spacing:-.025em;line-height:1.05;font-weight:700}
+h2{font-size:clamp(32px,4.4vw,52px)}
+.lede{color:var(--muted);font-size:clamp(17px,1.5vw,19.5px);max-width:620px}
+section{padding:110px 0;position:relative}
+.sec-head{display:flex;flex-direction:column;gap:18px;margin-bottom:56px}
+.sec-head .mono{color:var(--sig)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(11,13,12,.72);border-bottom:1px solid transparent;transition:border-color .3s}
+nav.scrolled{border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;letter-spacing:-.02em}
+.logo i{width:22px;height:22px;border-radius:6px;background:var(--panel);border:1px solid var(--line2);display:grid;place-items:center}
+.logo i:after{content:"";width:8px;height:8px;border-radius:50%;background:var(--sig)}
+.nav-links{display:flex;gap:30px;font-size:15px;color:var(--muted)}
+.nav-links a:hover{color:var(--text)}
+nav .btn{padding:10px 16px;font-size:14.5px}
+
+/* hero */
+.hero{padding:70px 0 40px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(44px,6.4vw,82px);margin:24px 0 24px;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--sig)}
+.hero .cta{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
+.hero-note{margin-top:22px;color:var(--dim);font-size:14px}
+.map-card{position:relative;border:1px solid var(--line);border-radius:20px;background:radial-gradient(120% 90% at 70% 20%,#18201b 0%,#0e1110 60%);aspect-ratio:1/1.02;overflow:hidden}
+.map-card svg{position:absolute;inset:0;width:100%;height:100%}
+.map-top{position:absolute;left:18px;right:18px;top:16px;display:flex;justify-content:space-between;align-items:center;z-index:2}
+.live{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11.5px;color:var(--ok);letter-spacing:.06em}
+.live .dot{background:var(--ok);animation:none;box-shadow:0 0 10px var(--ok)}
+.feed{position:absolute;left:16px;right:16px;bottom:16px;z-index:2;background:rgba(14,17,15,.86);backdrop-filter:blur(8px);border:1px solid var(--line2);border-radius:12px;padding:14px 16px}
+.feed-row{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:14px}
+.feed-row b{font-weight:600}
+.feed-row span{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+.feed .mono{font-size:11px;margin-bottom:6px;display:block}
+.feed-item{transition:opacity .35s,transform .35s}
+.feed-item.out{opacity:0;transform:translateY(6px)}
+.grade{display:inline-block;font-family:var(--mono);font-size:11px;font-weight:500;padding:2px 7px;border-radius:5px;margin-left:8px;background:#2a1a0f;color:var(--sig2);border:1px solid #4a2e17}
+
+/* funnel */
+.funnel{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2);padding:0}
+.funnel .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.f-step{padding:44px 26px;border-right:1px solid var(--line);position:relative}
+.f-step:first-child{padding-left:0}
+.f-step:last-child{border-right:0}
+.f-num{font-size:clamp(44px,5.6vw,72px);font-weight:800;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.f-step:last-child .f-num{color:var(--sig)}
+.f-lab{margin-top:10px;color:var(--muted);font-size:15px;max-width:220px}
+.f-step:not(:last-child):after{content:"→";position:absolute;right:-11px;top:50%;transform:translateY(-50%);width:22px;height:22px;border-radius:50%;background:var(--bg);border:1px solid var(--line2);display:grid;place-items:center;font-size:12px;color:var(--muted);z-index:1}
+.funnel .wrap.funnel-cap{display:block}
+.funnel-cap{padding:16px 0 22px;font-family:var(--mono);font-size:11.5px;color:var(--dim);letter-spacing:.04em;border-top:1px solid var(--line)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:30px 28px 32px;position:relative;overflow:hidden}
+.step .n{font-family:var(--mono);font-size:12px;color:var(--sig)}
+.step h3{font-size:24px;margin:16px 0 10px}
+.step p{color:var(--muted);font-size:16px}
+.step .viz{height:120px;margin:0 -28px 22px;border-bottom:1px solid var(--line);position:relative;overflow:hidden;background:linear-gradient(180deg,#121614,#151917)}
+.doc-lines{position:absolute;inset:20px 28px;display:flex;flex-direction:column;gap:9px}
+.doc-lines i{display:block;height:7px;border-radius:4px;background:#232a26}
+.doc-lines i.hit{background:var(--sig);box-shadow:0 0 12px rgba(255,106,31,.5);animation:scan 3.2s infinite}
+@keyframes scan{0%,100%{opacity:.35}50%{opacity:1}}
+.sieve{position:absolute;inset:18px 28px;display:grid;grid-template-columns:repeat(12,1fr);gap:6px;align-content:center}
+.sieve i{aspect-ratio:1;border-radius:3px;background:#232a26}
+.sieve i.k{background:var(--sig2)}
+.sieve i.a{background:var(--sig)}
+.phone-mini{position:absolute;left:50%;top:16px;transform:translateX(-50%);width:150px;border:1px solid var(--line2);border-radius:14px 14px 0 0;border-bottom:0;background:#0f1211;padding:12px 12px 0;height:110px}
+.phone-mini div{height:16px;border-radius:5px;background:#1d2320;margin-bottom:7px;display:flex;align-items:center;padding:0 7px}
+.phone-mini div:first-child{background:#2a1a0f}
+.phone-mini div:first-child:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sig)}
+
+/* sample list */
+.list-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.list-wrap .lede{margin-top:6px}
+.checks{list-style:none;margin-top:28px;display:flex;flex-direction:column;gap:14px}
+.checks li{display:flex;gap:12px;color:var(--muted);font-size:16px}
+.checks li:before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:5px;background:#1b2a20;border:1px solid #2c4a35;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%237ee0a1' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-size:14px;background-position:center;background-repeat:no-repeat}
+.checks b{color:var(--text);font-weight:600}
+.table{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel)}
+.t-head{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line);background:#121614}
+.t-head b{font-size:16px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{text-align:left;font-family:var(--mono);font-weight:400;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);padding:12px 20px;border-bottom:1px solid var(--line)}
+td{padding:14px 20px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+tbody tr{transition:background .15s}
+tbody tr:hover{background:#1a1f1c}
+td .sub{display:block;color:var(--dim);font-size:12.5px;margin-top:2px}
+td.num{font-family:var(--mono);font-size:13px;white-space:nowrap}
+.masked{font-family:var(--mono);font-size:12.5px;color:var(--ok);white-space:nowrap}
+.t-foot{padding:14px 20px;font-family:var(--mono);font-size:11.5px;color:var(--dim);border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* machines */
+.machines{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.m{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s,transform .2s}
+.m:hover{border-color:#3a443e;transform:translateY(-2px)}
+.m-top{display:flex;justify-content:space-between;align-items:center}
+.st{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+.st.live{color:var(--ok);background:#13241a;border:1px solid #234a31}
+.st.bench{color:var(--muted);background:#1a1f1c;border:1px solid var(--line2)}
+.m .city{font-family:var(--mono);font-size:12px;color:var(--dim)}
+.m h3{font-size:22px}
+.m p{color:var(--muted);font-size:15.5px;flex:1}
+.m .who{font-size:13.5px;color:var(--text);border-top:1px solid var(--line);padding-top:14px}
+.m .who span{color:var(--dim)}
+.m.custom{background:linear-gradient(160deg,#1f140c,#151917 60%);border-color:#3a2a1c}
+.m.custom h3{color:var(--sig2)}
+
+/* pricing */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.p{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:32px 28px;display:flex;flex-direction:column}
+.p.feat{border-color:var(--sig);background:linear-gradient(180deg,#1c130c 0%,#151917 45%);position:relative}
+.p.feat:before{content:"Most picked";position:absolute;top:-12px;left:28px;background:var(--sig);color:#140803;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.p h3{font-size:22px}
+.p .for{color:var(--muted);font-size:15px;margin-top:8px;min-height:48px}
+.amt{margin:26px 0 4px;font-size:44px;font-weight:800;letter-spacing:-.04em}
+.amt small{font-size:16px;font-weight:500;color:var(--muted);letter-spacing:0}
+.amt-sub{font-family:var(--mono);font-size:12px;color:var(--dim)}
+.p ul{list-style:none;margin:26px 0 30px;display:flex;flex-direction:column;gap:11px;flex:1}
+.p li{font-size:15px;color:var(--muted);padding-left:22px;position:relative}
+.p li:before{content:"";position:absolute;left:0;top:9px;width:10px;height:2px;background:var(--sig)}
+.p .btn{justify-content:center}
+.price-note{margin-top:24px;color:var(--dim);font-size:14px;text-align:center}
+
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+details:first-child{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;font-size:19px;font-weight:600;display:flex;justify-content:space-between;gap:20px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-family:var(--mono);font-weight:400;color:var(--sig);font-size:22px;transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:12px;max-width:640px}
+
+/* cta */
+.final{padding:0 0 110px}
+.final-box{border:1px solid var(--line);border-radius:24px;background:radial-gradient(80% 120% at 100% 0%,#2a170a 0%,#151917 55%);padding:60px;display:grid;grid-template-columns:1fr 1fr;gap:56px;overflow:hidden;position:relative}
+.final-box h2{font-size:clamp(34px,4.2vw,54px)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form .full{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:6px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+input,select,textarea{font-family:var(--sans);font-size:15.5px;color:var(--text);background:#0e1110;border:1px solid var(--line2);border-radius:10px;padding:13px 14px;outline:none;transition:border-color .2s;text-transform:none;letter-spacing:0}
+input:focus,select:focus,textarea:focus{border-color:var(--sig)}
+textarea{resize:vertical;min-height:84px}
+form .btn{justify-content:center;width:100%}
+.form-note{font-size:13px;color:var(--dim);margin-top:4px}
+.signup{display:flex;gap:10px;margin-top:30px;max-width:440px}
+.signup input{flex:1}
+.signup .btn{padding:13px 18px;font-size:14.5px}
+
+footer{border-top:1px solid var(--line);padding:40px 0 50px;color:var(--dim);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer a:hover{color:var(--text)}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .hero .wrap,.list-wrap,.faq,.final-box{grid-template-columns:1fr}
+  .steps,.machines,.price-grid{grid-template-columns:1fr}
+  .funnel .wrap{grid-template-columns:1fr 1fr}
+  .f-step{border-bottom:1px solid var(--line);padding-left:0}
+  .f-step:nth-child(2){border-right:0}
+  .f-step:after{display:none}
+  .nav-links{display:none}
+  .final-box{padding:34px 24px}
+  section{padding:80px 0}
+  .map-card{max-width:520px}
+  td,th{padding:12px 14px}
+  .hide-sm{display:none}
+}
+@media (max-width:560px){form{grid-template-columns:1fr}.signup{flex-direction:column}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap">
+    <a href="#" class="logo"><i></i>Tailored Reach</a>
+    <div class="nav-links">
+      <a href="#how">How it works</a>
+      <a href="#sample">Sample list</a>
+      <a href="#machines">Machines</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a href="#start" class="btn btn-p">Get a machine</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="tag"><span class="dot"></span>Lead machines on public records</span>
+      <h1>The job is public <em>before</em> anyone calls you.</h1>
+      <p class="lede">Every office build-out, retrofit and new license starts as a city record. Our machines read those records every morning, throw out the junk and hand you the contractor's name and number while your competitors are still waiting on referrals.</p>
+      <div class="cta">
+        <a href="#start" class="btn btn-p">Build one for my trade →</a>
+        <a href="#sample" class="btn btn-g">See a real pull</a>
+      </div>
+      <p class="hero-note">Built from public data. No scraped personal profiles and no made-up numbers.</p>
+    </div>
+
+    <div class="map-card reveal" aria-label="Map of office floors being built out in Austin">
+      <div class="map-top">
+        <span class="mono">Austin, TX · office fit-outs</span>
+        <span class="live"><span class="dot"></span>RAN THIS MORNING</span>
+      </div>
+      <svg id="map" viewBox="0 0 500 510" preserveAspectRatio="xMidYMid slice"></svg>
+      <div class="feed">
+        <span class="mono">Newest in the feed</span>
+        <div class="feed-item" id="feed">
+          <div class="feed-row"><b>1103 W 24th St · floors 1–7</b><span>113,387 sq ft</span></div>
+          <div class="feed-row" style="margin-top:4px"><span style="text-transform:none;font-family:var(--sans);font-size:13.5px">GC: OGH Development · phone on file</span><span class="grade">A</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="funnel" aria-label="This week's Austin pull">
+  <div class="wrap">
+    <div class="f-step"><div class="f-num" data-count="909">0</div><div class="f-lab">commercial permits Austin issued since August, all read</div></div>
+    <div class="f-step"><div class="f-num" data-count="97">0</div><div class="f-lab">office floors being built out, after junk is dropped</div></div>
+    <div class="f-step"><div class="f-num" data-count="71">0</div><div class="f-lab">buildings, with multi-floor jobs flagged</div></div>
+    <div class="f-step"><div class="f-num" data-count="51">0</div><div class="f-lab">contractors to call, every one with a phone on file</div></div>
+  </div>
+  <div class="wrap funnel-cap">Source: City of Austin Issued Construction Permits, run Dec 11, 2026. Roofs, signs, telecom, warehouses, public owners and finished jobs removed.</div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="mono">How it works</span>
+      <h2>Three steps, every morning,<br>without you touching it.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="viz"><div class="doc-lines"><i style="width:92%"></i><i style="width:70%"></i><i class="hit" style="width:84%"></i><i style="width:60%"></i><i style="width:78%"></i><i class="hit" style="width:52%;animation-delay:1.2s"></i></div></div>
+        <span class="n">01 / Watch</span>
+        <h3>Read the record</h3>
+        <p>The machine pulls straight from city permit files, license boards and public filings the day they update. No cold lists bought from somebody else.</p>
+      </div>
+      <div class="step reveal">
+        <div class="viz"><div class="sieve" id="sieve"></div></div>
+        <span class="n">02 / Filter</span>
+        <h3>Drop the junk, grade the rest</h3>
+        <p>Roof patches, sign permits and finished jobs get thrown out. What's left is graded A, B or C on size, stage, freshness and whether there's a real contact.</p>
+      </div>
+      <div class="step reveal">
+        <div class="viz"><div class="phone-mini"><div></div><div></div><div></div><div></div></div></div>
+        <span class="n">03 / Deliver</span>
+        <h3>Land in your inbox</h3>
+        <p>You get a ranked list each morning with the company, contact and phone. If you want it, we run the outreach from your own inboxes too.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sample" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap list-wrap">
+    <div class="reveal">
+      <span class="mono" style="color:var(--sig)">The Floor List · Austin</span>
+      <h2 style="margin-top:18px">This is what lands in your inbox.</h2>
+      <p class="lede">A live pull for office furniture dealers. Nobody announces a floor build-out. The permit does, and it names who's building it.</p>
+      <ul class="checks">
+        <li><span><b>Real records only.</b> Every row ties back to a city permit number.</span></li>
+        <li><span><b>Ranked by what matters.</b> Square feet, floors under way, how fresh it is.</span></li>
+        <li><span><b>A person to call.</b> GC company, contact name and phone, straight from the file.</span></li>
+        <li><span><b>Maintained.</b> City data sources change format. Keeping it running is our job.</span></li>
+      </ul>
+    </div>
+    <div class="table reveal">
+      <div class="t-head"><b>Top floors this week</b><span class="mono">97 total</span></div>
+      <table>
+        <thead><tr><th>Address</th><th class="hide-sm">Size</th><th>Contractor</th><th>Contact</th></tr></thead>
+        <tbody id="rows">
+          <tr><td>1103 W 24th St<span class="sub">Floors 1–7 · new building</span></td><td class="num hide-sm">113,387</td><td>OGH Development<span class="grade" style="margin:4px 0 0">A</span></td><td class="masked">on file</td></tr>
+        </tbody>
+      </table>
+      <div class="t-foot"><span>Contacts masked on the public site</span><span>Source: datahub.austintexas.gov</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="machines">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="mono">Machines</span>
+      <h2>Each machine is one trade<br>in one city.</h2>
+      <p class="lede">Two are live now and more are being built. Tell us what you sell and where, and yours goes next.</p>
+    </div>
+    <div class="machines">
+      <div class="m reveal">
+        <div class="m-top"><span class="st live">Live</span><span class="city">Austin, TX</span></div>
+        <h3>Office floor fit-outs</h3>
+        <p>Office floors of 3,000 sq ft and up, issued this season, with the general contractor's name and phone from the city file.</p>
+        <div class="who"><span>For:</span> furniture dealers, AV and cabling, movers, signage, cleaning</div>
+      </div>
+      <div class="m reveal">
+        <div class="m-top"><span class="st live">Live</span><span class="city">Los Angeles, CA</span></div>
+        <h3>Tenant improvements in plan check</h3>
+        <p>Office alterations worth $250k or more, caught while they're still in plan check, before the furniture, cabling and move are picked.</p>
+        <div class="who"><span>For:</span> furniture, low voltage, movers, interior subs</div>
+      </div>
+      <div class="m reveal">
+        <div class="m-top"><span class="st bench">On the bench</span><span class="city">Los Angeles, CA</span></div>
+        <h3>Fire sprinkler gaps</h3>
+        <p>Buildings pulling work that triggers sprinkler requirements, matched against what's already been permitted.</p>
+        <div class="who"><span>For:</span> fire protection contractors</div>
+      </div>
+      <div class="m reveal">
+        <div class="m-top"><span class="st bench">On the bench</span><span class="city">California</span></div>
+        <h3>Seismic retrofits</h3>
+        <p>Soft-story buildings on the city's mandate lists, tracked by compliance status and deadline.</p>
+        <div class="who"><span>For:</span> structural contractors, engineers</div>
+      </div>
+      <div class="m reveal">
+        <div class="m-top"><span class="st bench">On the bench</span><span class="city">California</span></div>
+        <h3>New liquor licenses</h3>
+        <p>Bars and restaurants filing to open, weeks before the doors do.</p>
+        <div class="who"><span>For:</span> distributors, POS, kitchen equipment, staffing</div>
+      </div>
+      <a href="#start" class="m custom reveal">
+        <div class="m-top"><span class="st bench" style="color:var(--sig2);border-color:#4a2e17;background:#2a1a0f">Yours</span><span class="city">Any city</span></div>
+        <h3>Your trade, your city →</h3>
+        <p>Low voltage, stucco, insulation, gutters, painting. If it starts with a permit or a filing, it can be a machine.</p>
+        <div class="who"><span>Takes:</span> about a week to build</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head reveal" style="align-items:center;text-align:center">
+      <span class="mono">Pricing</span>
+      <h2>Priced to pay for itself<br>on the first job.</h2>
+    </div>
+    <div class="price-grid">
+      <div class="p reveal">
+        <h3>The List</h3>
+        <p class="for">One trade, one city, one dealer per trade. Ranked leads every week.</p>
+        <div class="amt">$300<small>/mo</small></div>
+        <div class="amt-sub">Starting price</div>
+        <ul><li>Weekly ranked list (CSV or sheet)</li><li>Company, contact and phone per lead</li><li>Exclusive in your trade and city</li><li>Cancel anytime</li></ul>
+        <a href="#start" class="btn btn-g">Claim my city</a>
+      </div>
+      <div class="p feat reveal">
+        <h3>The Machine</h3>
+        <p class="for">Built for your trade and run for you, with outreach included.</p>
+        <div class="amt">$1,500<small> setup</small></div>
+        <div class="amt-sub">then from $500/mo</div>
+        <ul><li>Custom machine for your trade and territory</li><li>Daily leads, graded A/B/C</li><li>Emails found and verified</li><li>Outreach sent from your own inboxes</li><li>We fix it when the city changes its data</li></ul>
+        <a href="#start" class="btn btn-p">Build mine</a>
+      </div>
+      <div class="p reveal">
+        <h3>Own It</h3>
+        <p class="for">We build it, hand it over and train your team to run it.</p>
+        <div class="amt" style="font-size:36px;margin-top:32px">Let's talk</div>
+        <div class="amt-sub">One-time build</div>
+        <ul><li>Full source and setup on your accounts</li><li>Several cities or trades</li><li>Handoff and training</li><li>Optional support plan</li></ul>
+        <a href="#start" class="btn btn-g">Get a quote</a>
+      </div>
+    </div>
+    <p class="price-note reveal">Not sure which fits? Tell us your trade and city and we'll run a sample pull first.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap faq">
+    <div class="sec-head reveal">
+      <span class="mono">FAQ</span>
+      <h2>Questions people ask on the first call.</h2>
+    </div>
+    <div class="reveal">
+      <details open><summary>Where does the data come from?</summary><p>City and county permit files, state license boards and other public filings, pulled straight from the official open-data portals. Every lead can be traced back to the record it came from.</p></details>
+      <details><summary>Is this legal?</summary><p>Yes. These are public records the city publishes on purpose. We don't scrape private profiles or buy lists. Contact details come from the record itself or from standard business enrichment.</p></details>
+      <details><summary>How is this different from a lead list I can buy?</summary><p>A bought list shows who exists. A machine shows who just pulled a permit for work you sell, and it does that the morning it happens. Timing is the whole point.</p></details>
+      <details><summary>What if my city or trade isn't listed?</summary><p>Most of what we build is custom. If the work starts with a permit, license or filing, we can usually build a machine for it. Send us your trade and city and we'll check what the data looks like.</p></details>
+      <details><summary>Do my competitors get the same list?</summary><p>On The List and The Machine, we take one company per trade per city. Once your territory is claimed, it's yours.</p></details>
+      <details><summary>How fast can I start?</summary><p>If the machine for your city and trade already exists, it can start this week. A new build usually takes about a week.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="start">
+  <div class="wrap">
+    <div class="final-box reveal">
+      <div>
+        <span class="mono" style="color:var(--sig)">Get started</span>
+        <h2 style="margin-top:18px">Tell us what you sell and where.</h2>
+        <p class="lede" style="margin-top:18px">We'll run a sample pull for your trade and city and send you what the machine finds. You owe us nothing for that.</p>
+        <p class="mono" style="margin-top:34px;text-transform:none;font-size:13px">Or just get this week's free list:</p>
+        <form class="signup" id="signup" onsubmit="return sendSignup(event)" style="display:flex">
+          <input type="email" name="email" placeholder="you@company.com" required aria-label="Email">
+          <button class="btn btn-p" type="submit">Send it</button>
+        </form>
+        <p class="form-note" style="margin-top:28px">Questions? <a href="mailto:support@tailoredreach.com" style="color:var(--text);border-bottom:1px solid var(--line2)">support@tailoredreach.com</a></p>
+      </div>
+      <form id="apply" onsubmit="return sendApply(event)">
+        <label>Name<input name="name" required autocomplete="name"></label>
+        <label>Company<input name="company" required autocomplete="organization"></label>
+        <label>What do you sell?<input name="trade" placeholder="Office furniture, low voltage…" required></label>
+        <label>City or territory<input name="city" placeholder="Austin, TX" required></label>
+        <label class="full">Work email<input type="email" name="email" required autocomplete="email"></label>
+        <label class="full">Anything else?<textarea name="notes" placeholder="Jobs you want more of, job sizes, how you sell today…"></textarea></label>
+        <div class="full"><button class="btn btn-p" type="submit">Run my sample pull →</button><p class="form-note">Opens an email to support@tailoredreach.com with your answers filled in.</p></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="#" class="logo" style="font-size:16px"><i></i>Tailored Reach</a>
+    <span>Lead machines built on public records.</span>
+    <a href="mailto:support@tailoredreach.com">support@tailoredreach.com</a>
+    <span>© 2026 Tailored Reach</span>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script>
+const SUPPORT="support@tailoredreach.com";
+function mail(subject,body){location.href="mailto:"+SUPPORT+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body)}
+function sendApply(e){e.preventDefault();const f=new FormData(e.target);
+  mail("Sample pull: "+f.get("trade")+" in "+f.get("city"),
+  "Name: "+f.get("name")+"\nCompany: "+f.get("company")+"\nWhat we sell: "+f.get("trade")+"\nCity: "+f.get("city")+"\nEmail: "+f.get("email")+"\n\n"+(f.get("notes")||""));return false}
+function sendSignup(e){e.preventDefault();const f=new FormData(e.target);
+  mail("Send me this week's free list","Email: "+f.get("email"));return false}
+
+// nav border
+const nav=document.getElementById("nav");
+addEventListener("scroll",()=>nav.classList.toggle("scrolled",scrollY>10),{passive:true});
+
+const D=window.TR_DATA||{points:[],rows:[]};
+const fmt=n=>n.toLocaleString("en-US");
+
+// map
+(function(){
+  const svg=document.getElementById("map"),NS="http://www.w3.org/2000/svg";
+  const W=500,H=510,lat0=30.19,lat1=30.46,lon0=-97.87,lon1=-97.63;
+  const X=lon=>(lon-lon0)/(lon1-lon0)*W, Y=lat=>H-(lat-lat0)/(lat1-lat0)*H;
+  const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+  const g=el("g",{});svg.appendChild(g);
+  for(let i=0;i<=W;i+=25)g.appendChild(el("line",{x1:i,y1:0,x2:i,y2:H,stroke:"#1a201c","stroke-width":1}));
+  for(let i=0;i<=H;i+=25)g.appendChild(el("line",{x1:0,y1:i,x2:W,y2:i,stroke:"#1a201c","stroke-width":1}));
+  // stylized river, I-35, MoPac (approximate)
+  const path=(pts,attrs)=>svg.appendChild(el("path",Object.assign({d:"M"+pts.map(p=>X(p[1]).toFixed(1)+" "+Y(p[0]).toFixed(1)).join(" L"),fill:"none"},attrs)));
+  path([[30.305,-97.87],[30.29,-97.80],[30.275,-97.785],[30.27,-97.77],[30.262,-97.75],[30.258,-97.73],[30.25,-97.71],[30.24,-97.68],[30.225,-97.63]],{stroke:"#1f3b47","stroke-width":5,"stroke-linecap":"round",opacity:.9});
+  path([[30.46,-97.665],[30.40,-97.68],[30.33,-97.705],[30.28,-97.735],[30.24,-97.745],[30.19,-97.77]],{stroke:"#2b332e","stroke-width":3});
+  path([[30.46,-97.73],[30.40,-97.745],[30.34,-97.765],[30.28,-97.78],[30.23,-97.80],[30.19,-97.83]],{stroke:"#2b332e","stroke-width":3});
+  const lab=(t,lat,lon)=>{const e=el("text",{x:X(lon),y:Y(lat),fill:"#46504a","font-family":"JetBrains Mono, monospace","font-size":10,"letter-spacing":".08em"});e.textContent=t;svg.appendChild(e)};
+  lab("I-35",30.37,-97.688);lab("MOPAC",30.37,-97.785);lab("LADY BIRD LAKE",30.244,-97.79);
+  const max=Math.max(...D.points.map(p=>p[2]));
+  const dots=[];
+  D.points.forEach((p,i)=>{
+    const r=3+Math.sqrt(p[2]/max)*13,cx=X(p[1]),cy=Y(p[0]);
+    const halo=el("circle",{cx,cy,r:r*1.9,fill:"#ff6a1f",opacity:0});
+    const c=el("circle",{cx,cy,r:0,fill:p[2]>25000?"#ff6a1f":"#ffb347","fill-opacity":.85,stroke:"#0b0d0c","stroke-width":1.2});
+    svg.appendChild(halo);svg.appendChild(c);dots.push({c,halo,r,i});
+  });
+  // drop-in animation
+  dots.sort(()=>Math.random()-.5).forEach((d,k)=>{
+    setTimeout(()=>{d.c.style.transition="r .5s cubic-bezier(.3,1.6,.5,1)";d.c.setAttribute("r",d.r)},300+k*45);
+  });
+  // ping random dots
+  setInterval(()=>{const d=dots[Math.floor(Math.random()*dots.length)];
+    d.halo.animate([{opacity:.45,r:d.r},{opacity:0,r:d.r*3}],{duration:1600,easing:"ease-out"})},700);
+})();
+
+// feed rotation
+(function(){
+  const feed=document.getElementById("feed");
+  const items=[["1103 W 24th St · floors 1–7","113,387","OGH Development","A"]].concat(
+    D.rows.map(r=>[r.addr+" · floor "+r.floor,fmt(r.sqft),r.gc,r.sqft>40000?"A":"B"]));
+  let i=0;
+  setInterval(()=>{i=(i+1)%items.length;const it=items[i];feed.classList.add("out");
+    setTimeout(()=>{feed.innerHTML='<div class="feed-row"><b>'+it[0]+'</b><span>'+it[1]+' sq ft</span></div><div class="feed-row" style="margin-top:4px"><span style="text-transform:none;font-family:var(--sans);font-size:13.5px">GC: '+it[2]+' · phone on file</span><span class="grade">'+it[3]+'</span></div>';feed.classList.remove("out")},350)},3200);
+})();
+
+// table rows
+(function(){
+  const tb=document.getElementById("rows");
+  D.rows.forEach(r=>{const tr=document.createElement("tr");
+    const g=r.sqft>40000?"A":"B";
+    tr.innerHTML='<td>'+r.addr+'<span class="sub">Floor '+r.floor+'</span></td><td class="num hide-sm">'+fmt(r.sqft)+'</td><td>'+r.gc+'<span class="grade" style="margin:4px 0 0">'+g+'</span></td><td class="masked">on file</td>';
+    tb.appendChild(tr)});
+})();
+
+// sieve
+(function(){
+  const s=document.getElementById("sieve");
+  for(let i=0;i<48;i++){const e=document.createElement("i");s.appendChild(e)}
+  const cells=[...s.children];
+  setInterval(()=>{cells.forEach(c=>c.className="");
+    cells.forEach(c=>{const r=Math.random();if(r<.06)c.className="a";else if(r<.14)c.className="k"})},1400);
+})();
+
+// reveal + counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("in");io.unobserve(e.target)}),{threshold:.15});
+document.querySelectorAll(".reveal").forEach(e=>io.observe(e));
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);
+  const n=+e.target.dataset.count,t0=performance.now(),dur=1400;
+  (function tick(t){const p=Math.min(1,(t-t0)/dur),v=Math.round(n*(1-Math.pow(1-p,3)));e.target.textContent=fmt(v);if(p<1)requestAnimationFrame(tick)})(t0)}),{threshold:.4});
+document.querySelectorAll("[data-count]").forEach(e=>co.observe(e));
+</script>
+</body>
+</html>
