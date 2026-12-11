@@ -14,7 +14,7 @@ Machines come from `lead-machines/catalog.json` (built by `lead-machines/build_c
 That copies each machine's video and poster, writes its page, and refreshes the machine cards on the homepage.
 
 ## Contact
-All contact goes to support@tailoredreach.com. The forms open a pre-filled email; `/?k=FLOOR#start` fills the keyword field.
+All contact goes to christian@tailoredreach.com. The forms open a pre-filled email; `/?k=FLOOR#start` fills the keyword field.
 
 ## Preview locally
     cd site && python3 -m http.server 8000

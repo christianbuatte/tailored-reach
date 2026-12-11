@@ -239,7 +239,7 @@
           <input type="email" name="email" placeholder="you@company.com" required aria-label="Email">
           <button class="btn btn-p" type="submit">Send it</button>
         </form>
-        <p class="form-note" style="margin-top:28px">Questions? <a href="mailto:support@tailoredreach.com" style="color:var(--text);border-bottom:1px solid var(--line2)">support@tailoredreach.com</a></p>
+        <p class="form-note" style="margin-top:28px">Questions? <a href="mailto:christian@tailoredreach.com" style="color:var(--text);border-bottom:1px solid var(--line2)">christian@tailoredreach.com</a></p>
       </div>
       <form id="apply" onsubmit="return sendApply(event)">
         <label>Name<input name="name" required autocomplete="name"></label>
@@ -249,7 +249,7 @@
         <label>Work email<input type="email" name="email" required autocomplete="email"></label>
         <label>Video keyword <span style="color:var(--dim)">(optional)</span><input name="keyword" id="kw" placeholder="FLOOR"></label>
         <label class="full">Anything else?<textarea name="notes" placeholder="Jobs you want more of, job sizes, how you sell today…"></textarea></label>
-        <div class="full"><button class="btn btn-p" type="submit">Run my sample pull →</button><p class="form-note">Opens an email to support@tailoredreach.com with your answers filled in.</p></div>
+        <div class="full"><button class="btn btn-p" type="submit">Run my sample pull →</button><p class="form-note">Opens an email to christian@tailoredreach.com with your answers filled in.</p></div>
       </form>
     </div>
   </div>
@@ -259,14 +259,14 @@
   <div class="wrap">
     <a href="#" class="logo" style="font-size:16px"><i></i>Tailored Reach</a>
     <span>Lead machines built on public records.</span>
-    <a href="mailto:support@tailoredreach.com">support@tailoredreach.com</a>
+    <a href="mailto:christian@tailoredreach.com">christian@tailoredreach.com</a>
     <span>© 2026 Tailored Reach</span>
   </div>
 </footer>
 
 <script src="/data.js"></script>
 <script>
-const SUPPORT="support@tailoredreach.com";
+const SUPPORT="christian@tailoredreach.com";
 function mail(subject,body){location.href="mailto:"+SUPPORT+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body)}
 function sendApply(e){e.preventDefault();const f=new FormData(e.target);
   mail("Sample pull: "+f.get("trade")+" in "+f.get("city"),
