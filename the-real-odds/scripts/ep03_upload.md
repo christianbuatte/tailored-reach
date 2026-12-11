@@ -56,3 +56,7 @@ What did you guess for #1? And what should I run the odds on next?
 - ISAF 2024: 47 unprovoked bites worldwide, one U.S. fatality (Oahu).
 - Overdose deaths 2024 ≈ 79,000 (Triple-I citing CDC); 2023 > 100,000.
 - Still worth a second look: "riders 20x+ per mile" (NHTSA figure varies by year, ~22–28x), "speeding ~3 in 10" (NHTSA ~29%), "about half of people killed weren't belted" (NHTSA, unrestrained share ~50%).
+
+## Uploaded (Dec 11)
+- Ep3: https://youtu.be/q_mOO3kJtzM, scheduled Fri Dec 18 2:00 PM ET, thumbnail A set. B and C in thumbnails/ for the A/B test.
+- Shorts scheduled (noon ET): Dec 14 burglary math (8G6w303hld8), Dec 15 cops vs TV (IB3S3xrvUiM), Dec 19 sharks vs stairs (o3MAXn9YTn4), Dec 20 fear of flying (tQIy7EO0dzY), Dec 21 ladder vs plane (2y_AAxbY_lc).

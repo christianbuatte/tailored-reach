@@ -97,8 +97,8 @@ export const BEATS = [
   // 1 HEART
   {text: 'And number one.', v: {a: {img: 'e3_heart_tease', call: '#1', color: '#ff4d4d'}, type: 'art'}},
   {text: 'Your own heart.', v: {a: {img: 'e3_heart', call: 'HEART DISEASE', color: '#ff4d4d'}, type: 'art'}},
-  {text: 'Do the math on that and it’s one American about every forty-six seconds. Someone has died of it since this video started.', v: {a: {img: 'e3_clock', call: 'ONE EVERY 46 SECONDS', color: '#ff4d4d'}, type: 'art'}},
   {text: 'Six hundred and eighty-three thousand Americans died of heart disease in 2024. Lifetime odds of about one in six.', v: {a: {bg: 'bg_whiteboard'}, type: 'dots', from: 100, to: 17, red: true, label: '1 in 6', sub: 'die of heart disease'}},
+  {text: 'Do the math on that and it’s one American about every forty-six seconds. Someone has died of it since this video started.', v: {a: {img: 'e3_clock', call: 'ONE EVERY 46 SECONDS', color: '#ff4d4d'}, type: 'art'}},
   {text: 'Cancer is right behind it at one in seven. Then stroke, at about one in twenty-six.', v: {a: {bg: 'bg_whiteboard'}, type: 'bars', items: [{name: 'heart disease', v: 683491, label: '1 in 6', color: '#c8372d'}, {name: 'cancer', v: 619876, label: '1 in 7', color: '#e8a33d'}, {name: 'stroke', v: 166852, label: '1 in 26', color: '#4caf6e'}]}},
   {text: 'Every single thing on this list combined doesn’t come close.', v: {a: {img: 'e3_scale', call: 'NOTHING ELSE IS CLOSE'}, type: 'art'}},
   {text: 'The difference is how slowly it builds. Blood pressure, cholesterol, smoking, not moving much. None of it hurts until the day it does.', v: {a: {img: 'e3_slow', call: 'IT DOESN’T HURT UNTIL IT DOES'}, type: 'art'}},
