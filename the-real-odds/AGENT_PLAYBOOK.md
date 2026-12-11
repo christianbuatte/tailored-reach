@@ -59,6 +59,18 @@ How to cut Shorts:
 - Use a 2-line title on top, in plain words.
 - Put the full video link in the description.
 
+### Shorts-only rules
+1. **The first second is the whole game.** Studio's "viewed vs. swiped away" number is the Short's real score. Open on the contrast or the number itself, never on setup ("Sharks killed 1. Stairs killed 2,965.").
+2. **One idea per Short.** One stat, one twist, one payoff. If you need "and also," it's two Shorts.
+3. **20–45 seconds.** Shorter is safer until we have data saying otherwise. Our first hit was 34 seconds.
+4. **Text on screen does the hook too.** A 2-line plain-English claim on top, readable with the sound off.
+5. **End on the punchline, not a goodbye.** Cut right after the payoff so it loops cleanly. Replays count as views.
+6. **A new visual every 2–3 seconds.** Faster than long-form.
+7. **Narrator fast.** Speed the voice up (~1.12x or more).
+8. **Titles are the claim**, not a label: "Your Ladder Is Deadlier Than a Plane", not "Ladder Statistics".
+9. **One a day at a fixed time** (noon ET). The full video goes in the description.
+10. **Judge after 48 hours, by swipe-away rate and views.** Make more of what wins, and drop topics that lose twice.
+
 ## 6. Titles and thumbnails
 
 - Title formula: the situation or claim, then the stakes or number.
