@@ -70,7 +70,7 @@ def page(m, video, poster):
     st = '<span class="st live">Live</span>' if live else '<span class="st bench">Built · video soon</span>'
     run = m.get("last_run") or {}
     if video:
-        media = f'''<div class="pv-video"><video src="{e(video)}" {f'poster="{e(poster)}"' if poster else ""} controls playsinline muted loop preload="metadata"></video></div>'''
+        media = f'''<div class="pv-video"><video src="{e(video)}" {f'poster="{e(poster)}"' if poster else ""} controls playsinline preload="metadata"></video></div>'''
     else:
         media = f'''<div class="pv-video pv-empty"><div><span class="mono">Demo video</span><p>Coming soon. The machine is built and running; ask for a sample pull.</p></div></div>'''
     stat_html = "".join(f'<div><b>{a}</b><span>{e(b)}</span></div>' for a, b in stats(m))
