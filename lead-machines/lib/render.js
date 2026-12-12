@@ -2,7 +2,7 @@ const { chromium } = require('playwright'); const { spawn } = require('child_pro
 const [,, html, out, dur='41', fps='30', still=''] = process.argv;
 (async () => {
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
-  await p.goto('file://' + html);
+  await p.goto('file://' + html); await p.evaluate(() => Promise.all(window.BGP || []));
   if (still) { for (const t of still.split(',')) { await p.evaluate(x => render(x), +t); await p.screenshot({ path: `${out}_${t}.png` }); } await b.close(); return; }
   const ff = spawn('ffmpeg', ['-y','-loglevel','error','-f','image2pipe','-framerate',fps,'-i','-','-c:v','libx264','-pix_fmt','yuv420p','-crf','20',out]);
   const n = Math.round(+dur * +fps);

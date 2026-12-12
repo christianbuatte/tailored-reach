@@ -249,5 +249,23 @@
    1658
   ]
  ],
- "heroZoom": 5
+ "heroZoom": 5,
+ "bg": [
+  "bg/a.png",
+  "bg/b.png",
+  "bg/c.png",
+  "bg/d.png",
+  "bg/e.png",
+  "bg/f.png"
+ ],
+ "bgMap": [
+  0,
+  1,
+  2,
+  2,
+  3,
+  5,
+  4,
+  0
+ ]
 }

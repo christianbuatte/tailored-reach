@@ -2,11 +2,15 @@
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1920px;background:#0b0f14;overflow:hidden;font-family:"DejaVu Sans",Arial,sans-serif;color:#e8edf2}
 #map{position:absolute;inset:0}
+#bg{position:absolute;inset:0}
+#scrim{position:absolute;inset:0;background:linear-gradient(180deg,#000a 0%,#0006 30%,#0003 55%,#000c 100%)}
+.hook,.sub,.row{text-shadow:0 4px 24px #000,0 2px 6px #000}
+.funnel{background:#0b0f14d9;padding:10px 40px;border-radius:18px}
 .grid{position:absolute;inset:0;background-image:linear-gradient(#ffffff07 1px,transparent 1px),linear-gradient(90deg,#ffffff07 1px,transparent 1px);background-size:60px 60px}
 .top{position:absolute;top:100px;left:70px;right:70px;font-size:28px;letter-spacing:6px;color:#f5a524;font-family:"DejaVu Sans Mono",monospace}
 .hook{position:absolute;left:70px;right:70px;top:190px;font-size:88px;font-weight:800;line-height:1.04}
 .hook em{font-style:normal;color:#f5a524}
-.sub{font-size:46px;font-weight:400;margin-top:36px;color:#9aa6b2;line-height:1.25}
+.sub{font-size:46px;font-weight:600;margin-top:36px;color:#eef2f5;line-height:1.25}
 .card{position:absolute;left:60px;right:60px;bottom:330px;background:#f4f1ea;color:#111;padding:44px 48px;border-left:14px solid #f5a524;font-family:"DejaVu Sans Mono",monospace}
 .card .k{font-size:24px;color:#666;letter-spacing:3px;margin-top:18px}
 .card .v{font-size:42px;font-weight:700;margin-top:4px}
@@ -26,7 +30,7 @@ html,body{width:1080px;height:1920px;background:#0b0f14;overflow:hidden;font-fam
 .phone h3{font-size:40px;margin-bottom:6px}.phone .from{font-size:24px;color:#777;margin-bottom:26px}
 .li{border-top:2px solid #ddd;padding:20px 0;font-size:27px}.li b{display:block;font-size:31px}.li span{color:#555}
 </style></head><body>
-<canvas id="map" width="1080" height="1920"></canvas><div class="grid"></div><div id="ui"></div>
+<canvas id="bg" width="1080" height="1920"></canvas><div id="scrim"></div><canvas id="map" width="1080" height="1920"></canvas><div class="grid"></div><div id="ui"></div>
 <script>
 const C = CFG_JSON;
 // canonical slots; vo_sync warps real time onto these
@@ -44,12 +48,26 @@ const maxw=Math.max(...P.map(p=>p[2]));const DK=P.length>600?0.3:P.length>250?0.
 const ctx=document.getElementById("map").getContext("2d");
 function project(lat,lon,cam){const sc=cam.z*base, cy=lerp(1080,660,Math.min(1,Math.max(0,(cam.z-1)/5))); return [540+(lon-cam.lon)*sc*kx, cy-(lat-cam.lat)*sc];}
 const cap=t=>{for(let i=0;i<8;i++) if(t>=T[i]&&t<T[i+1]) return C.caps[i]; return C.caps[7];};
-window.render=function(t){
+const BG=(C.bg||[]).map(f=>{const i=new Image();i.src=f;return i;});
+const KB=[[1.0,1.18,0,-3],[1.15,1.0,2,0],[1.05,1.2,-2,2],[1.05,1.2,-2,2],[1.0,1.22,0,-2],[1.12,1.0,-2,0],[1.0,1.2,2,-2],[1.2,1.05,0,2]];
+window.BGP=BG.map(i=>new Promise(r=>{if(i.complete)r();else{i.onload=r;i.onerror=r;}}));
+const bctx=document.getElementById("bg").getContext("2d");
+function paint(img,z,dx,dy,a){if(!img||!img.naturalWidth)return;const W=1080,H=1920,s=Math.max(W/img.naturalWidth,H/img.naturalHeight)*z,w=img.naturalWidth*s,h=img.naturalHeight*s;
+ bctx.globalAlpha=a;bctx.drawImage(img,(W-w)/2+dx*W/100,(H-h)/2+dy*H/100,w,h);bctx.globalAlpha=1;}
+function drawBg(t){bctx.clearRect(0,0,1080,1920);if(!BG.length)return;
+ let i=0;while(i<7&&t>=T[i+1])i++; const map=C.bgMap||[0,1,2,2,3,4,5,0];
+ const k=Math.min(1,Math.max(0,(t-T[i])/(T[i+1]-T[i]))), z=KB[i][0]+(KB[i][1]-KB[i][0])*k;
+ const fade=Math.min(1,(t-T[i])/0.4), pi=i>0?map[i-1]:-1;
+ if(pi>=0&&pi!==map[i]&&fade<1) paint(BG[pi],KB[i-1][1],KB[i-1][2],KB[i-1][3],1);
+ paint(BG[map[i]],z,KB[i][2]*k,KB[i][3]*k,(pi>=0&&pi!==map[i])?fade:1);
+ const dim=(i==4&&!NOPIN&&t<T[4]+1.8)?1:(i==2||i==3||i==5)?0.55:0;
+ document.getElementById("scrim").style.background=`linear-gradient(180deg,#000a 0%,rgba(0,0,0,${0.2+dim*0.55}) 35%,rgba(0,0,0,${0.15+dim*0.55}) 60%,#000d 100%)`;}
+window.render=function(t){ drawBg(t);
   let cam={lat:home.lat,lon:home.lon,z:1};
   if(t>=T[4]&&t<T[5]&&!NOPIN){const k=seg(t,T[4],T[4]+1.6);cam={lat:lerp(home.lat,hero.lat,k),lon:lerp(home.lon,hero.lon,k),z:lerp(1,C.heroZoom||5,k)};}
   ctx.clearRect(0,0,1080,1920);
-  if(!NOMAP){
-  ctx.globalAlpha=(t>=T[4]&&t<T[5])?1:0.42;
+  if(!NOMAP&&(!BG.length||(t>=T[4]&&t<T[4]+1.8))){
+  ctx.globalAlpha=(t>=T[4]&&t<T[5])?(BG.length?Math.max(0,1-seg(t,T[4]+1.2,T[4]+1.8)):1):0.42;
   (C.labels||[]).forEach(([n,la,lo])=>{const[x,y]=project(la,lo,cam);ctx.font="bold 26px DejaVu Sans Mono";ctx.fillStyle="#6b7a88";ctx.fillText(n,x,y);});
   const shown=t<T[2]?Math.floor(P.length*seg(t,0.1,2.2)):P.length;
   P.slice(0,shown).forEach(([la,lo,w])=>{const[x,y]=project(la,lo,cam);const r=Math.max(7,26*Math.sqrt(w/maxw))*DK*(cam.z>2?1.4:1);
