@@ -1,0 +1,93 @@
+{
+ "austin-elevators": {
+  "lines": [
+   "Elevator companies in Austin: thirty-five new towers are going to need elevators, and almost nobody in your industry is looking where they show up first.",
+   "It's not a bid board, and it's not a list you buy. Stick around, because the biggest one is fifty-seven stories.",
+   "It's the city's permit file. I built a machine that reads every new-building permit Austin issues. Over a thousand in the last year. It throws out anything under four stories, the sheds and the public jobs. Thirty-five buildings left, from twenty-nine contractors.",
+   "And every permit lists the floors, and who's building it.",
+   "Here's the fifty-seven-story one. Sixty-two East Avenue. Two hundred fifteen units. Summit Design Build is building it, and their number is right there.",
+   "And it runs every morning, so you see the next tower the day the city signs off.",
+   "Every one of these needs elevators. Somebody's going to install them.",
+   "Elevator companies in Austin, comment elevator and I'll send you this week's list."],
+  "hook": "Elevator companies in Austin:<br><em>35 towers</em> need elevators.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
+  "turn": "Not a bid board.<br>Not a list you buy.", "turnSub": "<em>The biggest one is 57 stories.</em>",
+  "cap0": "35 TOWERS · NOBODY'S LOOKING", "cap1": "BIGGEST ONE: 57 STORIES"},
+ "orlando-sprinklers": {
+  "lines": [
+   "Sprinkler contractors in Orlando: fourteen new buildings are going to need sprinklers, and almost nobody in your industry is looking where they show up first.",
+   "None of them has a sprinkler permit yet, and they're not on a bid board. Stick around, because the biggest one is fifty-five million dollars.",
+   "It's the city's permit file. I built a machine that reads every new building permit Orlando takes in. Seven hundred thirty-six since June. It throws out the ones that already filed sprinklers, the houses, and the small jobs. Fourteen buildings left.",
+   "Every big job shows up in this file before it breaks ground.",
+   "Here's the big one. Nineteen fifty-five Minnesota Avenue. Embrey. Fifty-five point eight million dollars, three hundred twenty-five thousand square feet. In plan review since November eighteenth, and no sprinkler permit.",
+   "And it runs every morning, so you see the next one the day it's filed.",
+   "Buildings this size need sprinklers. Somebody's going to install them.",
+   "Sprinkler contractors in Orlando, comment sprinkler and I'll send you this week's list."],
+  "hook": "Sprinkler contractors in Orlando:<br><em>14 buildings</em> need sprinklers.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
+  "turn": "No sprinkler permit yet.<br>Not on a bid board.", "turnSub": "<em>The biggest one is $55.8M.</em>",
+  "cap0": "14 BUILDINGS · NOBODY'S LOOKING", "cap1": "BIGGEST ONE: $55.8M"},
+ "austin-new-homes": {
+  "lines": [
+   "Cabinet shops in Austin: six hundred eighty-nine new kitchens are about to need cabinets, and almost nobody in your industry is looking where they show up first.",
+   "It's not a bid board, and it's not a list you buy. Stick around, because one builder has ninety homes on it.",
+   "It's the city's permit file. I built a machine that reads every home permit Austin issues. Over a thousand since August. It throws out the pools, the sheds and the garages. Six hundred eighty-nine new homes left, from one hundred seventy-six builders.",
+   "The permit even says how many baths.",
+   "Here's the big one. Mill Creek. Ninety new homes permitted since August, over two hundred thousand square feet. The contact's name and phone are right there on the permit.",
+   "And it runs every morning, so you hear about the next house the day the city signs off.",
+   "Every one of those kitchens gets cabinets. Somebody's going to build them.",
+   "Cabinet and countertop shops in Austin, comment kitchen and I'll send you this week's list."],
+  "hook": "Cabinet shops in Austin:<br><em>689 new kitchens</em> need cabinets.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
+  "turn": "Not a bid board.<br>Not a list you buy.", "turnSub": "<em>One builder has 90 homes on it.</em>",
+  "cap0": "689 KITCHENS · NOBODY'S LOOKING", "cap1": "ONE BUILDER: 90 HOMES"},
+ "mesa-fire-deferred": {
+  "lines": [
+   "Fire sprinkler and alarm companies in Mesa: eighty-nine approved buildings still don't have fire plans, and almost nobody in your industry is looking where they show up first.",
+   "It's not a bid board, and it's not a list you buy. Stick around, because one contractor has nine of them.",
+   "It's the city's permit file. I built a machine that reads every commercial permit Mesa issues. Four hundred seventy-four since August. It throws out everything without deferred fire work, and anything already finished. Eighty-nine jobs left, from seventy-two contractors.",
+   "It's written right in the scope. Deferred fire sprinklers.",
+   "Here's the one. Willmeng Construction. Nine buildings on this list, about fifty-two million dollars, and the fire sprinklers are deferred on every one. Their phone number is on the permit.",
+   "And it runs every morning, so you see the next one the day it's issued.",
+   "Every one of these needs a fire system designed. Somebody's going to draw it.",
+   "Fire sprinkler and alarm companies in Mesa, comment fire and I'll send you this week's list."],
+  "hook": "Fire companies in Mesa:<br><em>89 approved buildings</em> still have no fire plans.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
+  "turn": "Not a bid board.<br>Not a list you buy.", "turnSub": "<em>One contractor has 9 of them.</em>",
+  "cap0": "89 JOBS · NOBODY'S LOOKING", "cap1": "ONE CONTRACTOR: 9 BUILDINGS"},
+ "austin-new-pools": {
+  "lines": [
+   "Pool service companies in Austin: two hundred forty brand-new pools are going to need a pool guy, and almost nobody in your industry is looking where they show up first.",
+   "It's not a lead list you buy. Stick around, because one ZIP code has forty-one of them.",
+   "It's the city's permit file. I built a machine that reads every pool permit Austin issues. Two hundred ninety-five since August. It throws out the repairs, the remodels and the duplicates. Two hundred forty brand new pools left, across thirty-four ZIP codes.",
+   "The permit says new pool, and it gives you the street.",
+   "Here's the one. ZIP code seven eight seven oh four. Forty-one new pools since August, in one part of South Austin. That's a whole service route, before anyone else knocks.",
+   "And it runs every morning, so you see the next pool the day the city signs off.",
+   "Every pool needs a weekly service. Somebody's going to get the route.",
+   "Pool service companies in Austin, comment pool and I'll send you this week's list."],
+  "hook": "Pool service companies in Austin:<br><em>240 new pools</em> need a pool guy.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
+  "turn": "Not a list you buy.", "turnSub": "<em>One ZIP code has 41 of them.</em>",
+  "cap0": "240 POOLS · NOBODY'S LOOKING", "cap1": "ONE ZIP: 41 POOLS"},
+ "la-adu-kitchens": {
+  "lines": [
+   "Cabinet shops in L.A.: almost two thousand backyard homes are going to need kitchens, and almost nobody in your industry is looking where they show up first.",
+   "Nine hundred sixty-one are still waiting on the city. Stick around, because one ZIP code has sixty-two of them.",
+   "It's the city's building file. I built a machine that reads every A.D.U. filing Los Angeles takes in. Fourteen hundred thirty-six since August. It throws out the finished jobs and the duplicates. Twelve hundred ninety-seven properties left, across one hundred two ZIP codes.",
+   "The filing says A.D.U., and it tells you exactly where.",
+   "Here's the one. Reseda. Sixty-two A.D.U. filings since August, in one ZIP code. Thirty-six of them still waiting on the city.",
+   "And it runs every morning, so you see the next one the day it's filed.",
+   "Every A.D.U. has a kitchen. Somebody's going to build it.",
+   "Cabinet and countertop shops in L.A., comment A.D.U. and I'll send you this week's list."],
+  "hook": "Cabinet shops in LA:<br><em>1,914 backyard homes</em> need kitchens.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
+  "turn": "961 still in plan check.", "turnSub": "<em>One ZIP code has 62 of them.</em>",
+  "cap0": "1,914 ADUS · NOBODY'S LOOKING", "cap1": "ONE ZIP: 62 ADUS"},
+ "mesa-warehouse-fitouts": {
+  "lines": [
+   "Forklift and racking dealers in Mesa: forty-eight warehouses are being fitted out right now, and almost nobody in your industry is looking where they show up first.",
+   "It's not a bid board, and it's not a list you buy. Stick around, because the biggest one is almost a million square feet.",
+   "It's the city's permit file. I built a machine that reads every commercial permit Mesa issues. Fourteen hundred forty-six in the last year. It throws out everything that isn't a warehouse, the small jobs, and anything already finished. Forty-eight warehouses left, from thirty-five contractors.",
+   "The permit says warehouse, and it says how big.",
+   "Here's the big one. Ninety-five sixty East Pecos Road. Nine hundred fifty-nine thousand square feet, still under construction. F.C.L. Builders is the contractor, and their number is on the permit.",
+   "And it runs every morning, so you see the next one the day it's issued.",
+   "A new tenant means new racking. Somebody's going to sell it.",
+   "Forklift and racking dealers in Mesa, comment rack and I'll send you this week's list."],
+  "hook": "Forklift and racking dealers in Mesa:<br><em>48 warehouses</em> being fitted out.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
+  "turn": "Not a bid board.<br>Not a list you buy.", "turnSub": "<em>The biggest one is almost 1M sq ft.</em>",
+  "cap0": "48 WAREHOUSES · NOBODY'S LOOKING", "cap1": "BIGGEST: 959,266 SQ FT"}
+}

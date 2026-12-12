@@ -1,8 +1,8 @@
 {
  "top": "MESA, AZ \u00b7 WAREHOUSES \u00b7 CITY PERMITS",
- "hook": "Forklift and racking dealers in Mesa:<br><em>48 warehouses</em> are being fitted out right now.",
- "turn": "<em>Almost 6 million square feet.</em>",
- "turnSub": "New tenants need racking, dock doors, forklifts.",
+ "hook": "Forklift and racking dealers in Mesa:<br><em>48 warehouses</em> being fitted out.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
+ "turn": "Not a bid board.<br>Not a list you buy.",
+ "turnSub": "<em>The biggest one is almost 1M sq ft.</em>",
  "funnel": [
   [
    "Commercial permits read",
@@ -143,8 +143,8 @@
  "ctaWho": "Forklift and racking dealers in Mesa:",
  "keyword": "RACK",
  "caps": [
-  "48 WAREHOUSES",
-  "ALMOST 6M SQ FT",
+  "48 WAREHOUSES \u00b7 NOBODY'S LOOKING",
+  "BIGGEST: 959,266 SQ FT",
   "1,446 READ \u2192 48 KEPT",
   "WAREHOUSE + SIZE",
   "959,266 SQ FT \u00b7 ONE JOB",
@@ -152,5 +152,23 @@
   "SOMEBODY'S SELLING IT",
   "COMMENT \"RACK\""
  ],
- "points": []
+ "points": [],
+ "bg": [
+  "bg/a.png",
+  "bg/b.png",
+  "bg/c.png",
+  "bg/d.png",
+  "bg/e.png",
+  "bg/f.png"
+ ],
+ "bgMap": [
+  0,
+  1,
+  2,
+  2,
+  3,
+  5,
+  4,
+  0
+ ]
 }

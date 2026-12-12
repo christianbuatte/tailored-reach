@@ -1,8 +1,8 @@
 {
  "top": "AUSTIN \u00b7 NEW BUILDINGS \u00b7 4+ STORIES",
- "hook": "Elevator companies in Austin:<br><em>35 new buildings</em>, four stories or taller.",
- "turn": "<em>272 floors.</em> 6,666 units.",
- "turnSub": "Every general contractor's number is on the permit.",
+ "hook": "Elevator companies in Austin:<br><em>35 towers</em> need elevators.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
+ "turn": "Not a bid board.<br>Not a list you buy.",
+ "turnSub": "<em>The biggest one is 57 stories.</em>",
  "funnel": [
   [
    "New-building permits read",
@@ -143,8 +143,8 @@
  "ctaWho": "Elevator companies in Austin:",
  "keyword": "ELEVATOR",
  "caps": [
-  "35 BUILDINGS \u00b7 4+ STORIES",
-  "272 FLOORS",
+  "35 TOWERS \u00b7 NOBODY'S LOOKING",
+  "BIGGEST ONE: 57 STORIES",
   "1061 READ \u2192 35 KEPT",
   "FLOORS + CONTRACTOR",
   "57 STORIES \u00b7 ONE TOWER",

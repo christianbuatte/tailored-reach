@@ -1,8 +1,8 @@
 {
  "top": "AUSTIN \u00b7 NEW POOLS \u00b7 CITY PERMITS",
- "hook": "Pool service companies in Austin:<br><em>240 new backyard pools</em> just got permits.",
- "turn": "<em>53 in the last 30 days.</em>",
- "turnSub": "Every one needs a pool guy.",
+ "hook": "Pool service companies in Austin:<br><em>240 new pools</em> need a pool guy.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
+ "turn": "Not a list you buy.",
+ "turnSub": "<em>One ZIP code has 41 of them.</em>",
  "funnel": [
   [
    "Pool permits read",
@@ -143,8 +143,8 @@
  "ctaWho": "Pool service companies in Austin:",
  "keyword": "POOL",
  "caps": [
-  "240 NEW POOLS",
-  "53 IN 30 DAYS",
+  "240 POOLS \u00b7 NOBODY'S LOOKING",
+  "ONE ZIP: 41 POOLS",
   "295 READ \u2192 240 KEPT",
   "NEW POOL + STREET",
   "41 POOLS \u00b7 ONE ZIP",

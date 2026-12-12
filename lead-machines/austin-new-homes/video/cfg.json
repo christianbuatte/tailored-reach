@@ -1,8 +1,8 @@
 {
  "top": "AUSTIN \u00b7 NEW HOMES \u00b7 CITY PERMITS",
- "hook": "Cabinet shops in Austin:<br><em>689 new homes</em> just got permits.",
- "turn": "That's 689 kitchens and <em>1,852 bathrooms.</em>",
- "turnSub": "Every builder's name and number is in the permit.",
+ "hook": "Cabinet shops in Austin:<br><em>689 new kitchens</em> need cabinets.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
+ "turn": "Not a bid board.<br>Not a list you buy.",
+ "turnSub": "<em>One builder has 90 homes on it.</em>",
  "funnel": [
   [
    "Home permits read",
@@ -147,8 +147,8 @@
  "ctaWho": "Cabinet and countertop shops in Austin:",
  "keyword": "KITCHEN",
  "caps": [
-  "689 NEW HOMES",
-  "1,852 BATHROOMS",
+  "689 KITCHENS \u00b7 NOBODY'S LOOKING",
+  "ONE BUILDER: 90 HOMES",
   "176 BUILDERS TO CALL",
   "BEDS, BATHS, BUILDER",
   "90 HOMES \u00b7 ONE BUILDER",
