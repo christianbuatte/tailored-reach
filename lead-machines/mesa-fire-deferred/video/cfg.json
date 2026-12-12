@@ -1,8 +1,8 @@
 {
  "top": "MESA, AZ \u00b7 COMMERCIAL PERMITS \u00b7 FIRE",
- "hook": "Fire companies in Mesa:<br><em>89 approved buildings</em> still have no fire plans.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
- "turn": "Not a bid board.<br>Not a list you buy.",
- "turnSub": "<em>One contractor has 9 of them.</em>",
+ "hook": "<em>89 BUILDINGS.</em><br>NO FIRE PLANS.",
+ "turn": "Deferred. On purpose.",
+ "turnSub": "<em>One contractor has 9.</em>",
  "funnel": [
   [
    "Commercial permits read",
@@ -35,7 +35,7 @@
    false
   ]
  ],
- "proofLine": "It's written right in the scope. <em>\"Deferred fire sprinklers.\"</em>",
+ "proofLine": "Bid board: plans already done.<br><em>Deferred: nobody's drawn them.</em>",
  "record": {
   "source": "citydata.mesaaz.gov \u00b7 Building Permits",
   "cols": [
@@ -151,19 +151,37 @@
    ]
   ]
  },
- "closer": "Every one of these needs a fire system designed.<div style='margin-top:40px;color:#f5a524'>Somebody's going to draw it.</div>",
+ "closer": "Nobody opens without a fire system.<div style='margin-top:40px;color:#f5a524'>Somebody has to design it.</div>",
  "ctaWho": "Fire sprinkler and alarm companies in Mesa:",
  "keyword": "FIRE",
  "caps": [
-  "89 JOBS \u00b7 NOBODY'S LOOKING",
-  "ONE CONTRACTOR: 9 BUILDINGS",
+  "89 BUILDINGS \u00b7 NO FIRE PLANS",
+  "ONE CONTRACTOR: 9",
   "474 READ \u2192 89 KEPT",
-  "\"DEFERRED FIRE SPRINKLERS\"",
+  "PLANS NOT DRAWN YET",
   "9 BUILDINGS \u00b7 ONE CONTRACTOR",
-  "THE LIST, EVERY MORNING",
-  "SOMEBODY'S DRAWING IT",
+  "NEW ONES EVERY MORNING",
+  "SOMEBODY DESIGNS IT",
   "COMMENT \"FIRE\""
  ],
  "points": [],
- "heroZoom": 5
+ "heroZoom": 5,
+ "bg": [
+  "bg/a.png",
+  "bg/b.png",
+  "bg/c.png",
+  "bg/d.png",
+  "bg/e.png",
+  "bg/f.png"
+ ],
+ "bgMap": [
+  0,
+  1,
+  2,
+  2,
+  3,
+  5,
+  4,
+  0
+ ]
 }

@@ -1,8 +1,8 @@
 {
  "top": "MESA, AZ \u00b7 WAREHOUSES \u00b7 CITY PERMITS",
- "hook": "Forklift and racking dealers in Mesa:<br><em>48 warehouses</em> being fitted out.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
- "turn": "Not a bid board.<br>Not a list you buy.",
- "turnSub": "<em>The biggest one is almost 1M sq ft.</em>",
+ "hook": "<em>48 WAREHOUSES.</em><br>NO BID BOARD.",
+ "turn": "Not on a bid board.",
+ "turnSub": "<em>Biggest: 959K sq ft.</em>",
  "funnel": [
   [
    "Commercial permits read",
@@ -35,7 +35,7 @@
    false
   ]
  ],
- "proofLine": "The permit says warehouse. <em>And how big.</em>",
+ "proofLine": "Tenant moves in: racking's bought.<br><em>Permit: before that.</em>",
  "record": {
   "source": "citydata.mesaaz.gov \u00b7 Building Permits",
   "cols": [
@@ -139,17 +139,17 @@
    ]
   ]
  },
- "closer": "A new tenant means new racking.<div style='margin-top:40px;color:#f5a524'>Somebody's going to sell it.</div>",
+ "closer": "Every empty warehouse needs racking.<div style='margin-top:40px;color:#f5a524'>Somebody has to sell it.</div>",
  "ctaWho": "Forklift and racking dealers in Mesa:",
  "keyword": "RACK",
  "caps": [
-  "48 WAREHOUSES \u00b7 NOBODY'S LOOKING",
-  "BIGGEST: 959,266 SQ FT",
+  "48 WAREHOUSES",
+  "BIGGEST: 959K SQ FT",
   "1,446 READ \u2192 48 KEPT",
-  "WAREHOUSE + SIZE",
+  "BEFORE THE TENANT",
   "959,266 SQ FT \u00b7 ONE JOB",
-  "THE LIST, EVERY MORNING",
-  "SOMEBODY'S SELLING IT",
+  "NEW ONES EVERY MORNING",
+  "SOMEBODY SELLS IT",
   "COMMENT \"RACK\""
  ],
  "points": [],

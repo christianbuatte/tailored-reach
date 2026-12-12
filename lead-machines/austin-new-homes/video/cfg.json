@@ -1,8 +1,8 @@
 {
  "top": "AUSTIN \u00b7 NEW HOMES \u00b7 CITY PERMITS",
- "hook": "Cabinet shops in Austin:<br><em>689 new kitchens</em> need cabinets.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
- "turn": "Not a bid board.<br>Not a list you buy.",
- "turnSub": "<em>One builder has 90 homes on it.</em>",
+ "hook": "<em>689 NEW KITCHENS.</em><br>NO BID BOARD.",
+ "turn": "Not on a bid board.",
+ "turnSub": "<em>One builder has 90.</em>",
  "funnel": [
   [
    "Home permits read",
@@ -35,7 +35,7 @@
    false
   ]
  ],
- "proofLine": "The scope is in the permit. <em>Beds, baths, builder.</em>",
+ "proofLine": "Lead list: who <i>might</i> remodel.<br><em>Permit: who's building now.</em>",
  "record": {
   "source": "datahub.austintexas.gov \u00b7 Issued Construction Permits",
   "cols": [
@@ -143,17 +143,17 @@
    ]
   ]
  },
- "closer": "Every one of those kitchens gets cabinets.<div style='margin-top:40px;color:#f5a524'>Somebody's going to build them.</div>",
+ "closer": "Every one has a kitchen.<div style='margin-top:40px;color:#f5a524'>Somebody has to build the cabinets.</div>",
  "ctaWho": "Cabinet and countertop shops in Austin:",
  "keyword": "KITCHEN",
  "caps": [
-  "689 KITCHENS \u00b7 NOBODY'S LOOKING",
+  "689 NEW KITCHENS",
   "ONE BUILDER: 90 HOMES",
   "176 BUILDERS TO CALL",
-  "BEDS, BATHS, BUILDER",
+  "WHO'S BUILDING NOW",
   "90 HOMES \u00b7 ONE BUILDER",
-  "THE LIST, EVERY MORNING",
-  "SOMEBODY'S BUILDING THEM",
+  "NEW ONES EVERY MORNING",
+  "SOMEBODY BUILDS THE CABINETS",
   "COMMENT \"KITCHEN\""
  ],
  "points": [
@@ -913,5 +913,23 @@
    "1434"
   ]
  ],
- "heroZoom": 4
+ "heroZoom": 4,
+ "bg": [
+  "bg/a.png",
+  "bg/b.png",
+  "bg/c.png",
+  "bg/d.png",
+  "bg/e.png",
+  "bg/f.png"
+ ],
+ "bgMap": [
+  0,
+  1,
+  2,
+  2,
+  3,
+  5,
+  4,
+  0
+ ]
 }

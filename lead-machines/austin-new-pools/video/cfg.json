@@ -1,8 +1,8 @@
 {
  "top": "AUSTIN \u00b7 NEW POOLS \u00b7 CITY PERMITS",
- "hook": "Pool service companies in Austin:<br><em>240 new pools</em> need a pool guy.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
- "turn": "Not a list you buy.",
- "turnSub": "<em>One ZIP code has 41 of them.</em>",
+ "hook": "<em>240 NEW POOLS.</em><br>NO POOL GUY YET.",
+ "turn": "No pool guy yet.",
+ "turnSub": "<em>One ZIP has 41.</em>",
  "funnel": [
   [
    "Pool permits read",
@@ -35,7 +35,7 @@
    false
   ]
  ],
- "proofLine": "The permit says new pool. <em>And the street.</em>",
+ "proofLine": "Door hangers: every house.<br><em>Permit: the exact street.</em>",
  "record": {
   "source": "datahub.austintexas.gov \u00b7 Issued Construction Permits",
   "cols": [
@@ -139,16 +139,16 @@
    ]
   ]
  },
- "closer": "Every pool needs a weekly service.<div style='margin-top:40px;color:#f5a524'>Somebody's going to get the route.</div>",
+ "closer": "Every pool needs weekly service.<div style='margin-top:40px;color:#f5a524'>Somebody gets that route.</div>",
  "ctaWho": "Pool service companies in Austin:",
  "keyword": "POOL",
  "caps": [
-  "240 POOLS \u00b7 NOBODY'S LOOKING",
+  "240 NEW POOLS",
   "ONE ZIP: 41 POOLS",
   "295 READ \u2192 240 KEPT",
-  "NEW POOL + STREET",
+  "THE EXACT STREETS",
   "41 POOLS \u00b7 ONE ZIP",
-  "THE LIST, EVERY MORNING",
+  "NEW ONES EVERY MORNING",
   "SOMEBODY GETS THE ROUTE",
   "COMMENT \"POOL\""
  ],

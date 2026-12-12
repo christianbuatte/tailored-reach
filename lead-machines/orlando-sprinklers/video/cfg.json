@@ -1,8 +1,8 @@
 {
  "top": "ORLANDO \u00b7 NEW BUILDINGS \u00b7 PLAN REVIEW",
- "hook": "Sprinkler contractors in Orlando:<br><em>14 buildings</em> need sprinklers.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
- "turn": "No sprinkler permit yet.<br>Not on a bid board.",
- "turnSub": "<em>The biggest one is $55.8M.</em>",
+ "hook": "<em>14 BUILDINGS.</em><br>NO SPRINKLER PERMIT.",
+ "turn": "No sprinkler permit yet.",
+ "turnSub": "<em>Biggest one: $55.8M.</em>",
  "funnel": [
   [
    "New-building permits read",
@@ -35,7 +35,7 @@
    false
   ]
  ],
- "proofLine": "Every big job files here first. <em>Fire permit: none.</em>",
+ "proofLine": "Bid board: everyone sees it.<br><em>Plan review: nobody does.</em>",
  "record": {
   "source": "data.cityoforlando.net \u00b7 Permit Applications",
   "cols": [
@@ -151,19 +151,37 @@
    ]
   ]
  },
- "closer": "Buildings this size need sprinklers.<div style='margin-top:40px;color:#f5a524'>Somebody's going to install them.</div>",
+ "closer": "That size doesn't open without sprinklers.<div style='margin-top:40px;color:#f5a524'>Somebody has to install them.</div>",
  "ctaWho": "Sprinkler contractors in Orlando:",
  "keyword": "SPRINKLER",
  "caps": [
-  "14 BUILDINGS \u00b7 NOBODY'S LOOKING",
-  "BIGGEST ONE: $55.8M",
+  "14 BUILDINGS \u00b7 NO SPRINKLER PERMIT",
+  "BIGGEST: $55.8M",
   "736 READ \u2192 14 KEPT",
-  "THE CITY FILE TELLS YOU FIRST",
+  "STILL IN PLAN REVIEW",
   "$55.8M \u00b7 NO SPRINKLER PERMIT",
-  "THE LIST, EVERY MORNING",
-  "SOMEBODY'S INSTALLING THEM",
+  "NEW ONES EVERY MORNING",
+  "SOMEBODY INSTALLS THEM",
   "COMMENT \"SPRINKLER\""
  ],
  "points": [],
- "heroZoom": 5
+ "heroZoom": 5,
+ "bg": [
+  "bg/a.png",
+  "bg/b.png",
+  "bg/c.png",
+  "bg/d.png",
+  "bg/e.png",
+  "bg/f.png"
+ ],
+ "bgMap": [
+  0,
+  1,
+  2,
+  2,
+  3,
+  5,
+  4,
+  0
+ ]
 }

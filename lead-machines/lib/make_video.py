@@ -7,7 +7,7 @@ Output: <machine_dir>/video/<slug>.mp4 (voiced) and poster.jpg
 import json, os, subprocess, sys
 LIB = os.path.dirname(os.path.abspath(__file__))
 SLOTS = [0, 3.0, 6.2, 14.0, 18.0, 26.0, 33.0, 38.0, 43.5]
-TEMPO, GAP, TAIL, LEAD = 1.1, 0.30, 1.8, 0.15
+TEMPO, GAP, TAIL, LEAD = 1.12, 0.22, 1.6, 0.1
 
 
 def dur(f):

@@ -1,8 +1,8 @@
 {
  "top": "LOS ANGELES \u00b7 ADUS \u00b7 BUILDING AND SAFETY",
- "hook": "Cabinet shops in LA:<br><em>1,914 backyard homes</em> need kitchens.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
- "turn": "961 still in plan check.",
- "turnSub": "<em>One ZIP code has 62 of them.</em>",
+ "hook": "<em>1,914 BACKYARD HOMES.</em><br>961 IN PLAN CHECK.",
+ "turn": "Still in plan check.",
+ "turnSub": "<em>One ZIP has 62.</em>",
  "funnel": [
   [
    "ADU filings read",
@@ -35,7 +35,7 @@
    false
   ]
  ],
- "proofLine": "The filing says ADU. <em>And where it's going.</em>",
+ "proofLine": "Framed: cabinets already picked.<br><em>Plan check: not yet.</em>",
  "record": {
   "source": "data.lacity.org \u00b7 Building Permits Submitted",
   "cols": [
@@ -139,17 +139,17 @@
    ]
   ]
  },
- "closer": "Every ADU has a kitchen.<div style='margin-top:40px;color:#f5a524'>Somebody's going to build it.</div>",
+ "closer": "Every ADU has a kitchen.<div style='margin-top:40px;color:#f5a524'>Somebody has to build it.</div>",
  "ctaWho": "Cabinet and countertop shops in LA:",
  "keyword": "ADU",
  "caps": [
-  "1,914 ADUS \u00b7 NOBODY'S LOOKING",
-  "ONE ZIP: 62 ADUS",
+  "1,914 BACKYARD HOMES",
+  "ONE ZIP: 62",
   "1,436 READ \u2192 1,297 KEPT",
-  "ADU + ADDRESS",
+  "BEFORE IT'S FRAMED",
   "62 ADUS \u00b7 ONE ZIP",
-  "THE LIST, EVERY MORNING",
-  "SOMEBODY'S BUILDING IT",
+  "NEW ONES EVERY MORNING",
+  "SOMEBODY BUILDS IT",
   "COMMENT \"ADU\""
  ],
  "points": [

@@ -1,8 +1,8 @@
 {
  "top": "AUSTIN \u00b7 NEW BUILDINGS \u00b7 4+ STORIES",
- "hook": "Elevator companies in Austin:<br><em>35 towers</em> need elevators.<div class='sub'>Almost nobody in your industry looks where they show up first.</div>",
- "turn": "Not a bid board.<br>Not a list you buy.",
- "turnSub": "<em>The biggest one is 57 stories.</em>",
+ "hook": "<em>35 TOWERS.</em><br>NO BID BOARD.",
+ "turn": "Not on a bid board.",
+ "turnSub": "<em>Biggest one: 57 stories.</em>",
  "funnel": [
   [
    "New-building permits read",
@@ -35,7 +35,7 @@
    false
   ]
  ],
- "proofLine": "The permit lists the floors. <em>And who's building it.</em>",
+ "proofLine": "Bid board: everyone sees it.<br><em>Permit: builder + phone.</em>",
  "record": {
   "source": "datahub.austintexas.gov \u00b7 Issued Construction Permits",
   "cols": [
@@ -139,17 +139,17 @@
    ]
   ]
  },
- "closer": "Every one of these needs elevators.<div style='margin-top:40px;color:#f5a524'>Somebody's going to install them.</div>",
+ "closer": "Every tower rides on an elevator.<div style='margin-top:40px;color:#f5a524'>Somebody has to install them.</div>",
  "ctaWho": "Elevator companies in Austin:",
  "keyword": "ELEVATOR",
  "caps": [
-  "35 TOWERS \u00b7 NOBODY'S LOOKING",
-  "BIGGEST ONE: 57 STORIES",
+  "35 TOWERS \u00b7 NO BID BOARD",
+  "BIGGEST: 57 STORIES",
   "1061 READ \u2192 35 KEPT",
-  "FLOORS + CONTRACTOR",
+  "BID BOARD = EVERYONE SEES IT",
   "57 STORIES \u00b7 ONE TOWER",
-  "THE LIST, EVERY MORNING",
-  "SOMEBODY'S INSTALLING THEM",
+  "NEW ONES EVERY MORNING",
+  "SOMEBODY INSTALLS THEM",
   "COMMENT \"ELEVATOR\""
  ],
  "points": [
