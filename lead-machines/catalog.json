@@ -1,6 +1,246 @@
 {
   "machines": [
     {
+      "slug": "austin-elevator-jobs",
+      "name": "Austin Elevator Jobs",
+      "city": "Austin, TX",
+      "status": "running",
+      "sells_to": [
+        "Elevator contractors",
+        "Elevator service and inspection companies",
+        "Escalator and lift dealers"
+      ],
+      "trigger": "A City of Austin building permit for a new building four stories or taller.",
+      "source": {
+        "name": "City of Austin Issued Construction Permits",
+        "url": "https://datahub.austintexas.gov/d/3syk-w9eu",
+        "refresh": "daily"
+      },
+      "what_you_get": [
+        "Address, stories, units and square feet",
+        "Building type (apartments, office, hotel, garage)",
+        "Issue date",
+        "General contractor company, contact and phone",
+        "A/B/C grade"
+      ],
+      "last_run": {
+        "date": "2026-12-12",
+        "permits_read": 1061,
+        "buildings_kept": 35,
+        "floors": 272,
+        "units": 6666,
+        "total_sqft": 9086097,
+        "contractors": 29
+      },
+      "headline": "35 new Austin buildings, four stories or taller, permitted in the last 12 months",
+      "video": "lead-machines/austin-elevators/video/austin_elevators.mp4",
+      "poster": "lead-machines/austin-elevators/video/poster.jpg",
+      "keyword": "ELEVATOR",
+      "sample_leads": [
+        {
+          "address": "62 East Ave",
+          "kind": "Apartments",
+          "floors": 57,
+          "units": 215,
+          "sqft": 513134,
+          "issued": "2026-05-08",
+          "gc_company": "Summit Design Build",
+          "contact": "on file",
+          "grade": "A"
+        },
+        {
+          "address": "415 Lavaca St",
+          "kind": "Hotel",
+          "floors": 30,
+          "units": 1,
+          "sqft": 336852,
+          "issued": "2026-01-21",
+          "gc_company": "DPR Construction",
+          "contact": "on file",
+          "grade": "A"
+        },
+        {
+          "address": "1320 Art Dilly Dr",
+          "kind": "Apartments",
+          "floors": 16,
+          "units": 225,
+          "sqft": 165522,
+          "issued": "2026-05-26",
+          "gc_company": "Bartlett Cocke General Contractors",
+          "contact": "on file",
+          "grade": "A"
+        },
+        {
+          "address": "6915 Bridge Point Pkwy",
+          "kind": "Apartments",
+          "floors": 13,
+          "units": 189,
+          "sqft": 1399779,
+          "issued": "2026-06-08",
+          "gc_company": "Harvey-Cleary Builders",
+          "contact": "on file",
+          "grade": "A"
+        },
+        {
+          "address": "6620 Ed Bluestein Blvd Sb",
+          "kind": "Apartments",
+          "floors": 9,
+          "units": 15,
+          "sqft": 215977,
+          "issued": "2026-09-06",
+          "gc_company": "Paradisa Commercial LLC",
+          "contact": "on file",
+          "grade": "A"
+        }
+      ],
+      "limits": [
+        "Issued permits only; big towers may have an elevator sub picked before the permit, mid-rise apartments often don't.",
+        "Austin records many job values as placeholders, so jobs are ranked by stories and size."
+      ]
+    },
+    {
+      "slug": "austin-new-home-kitchens",
+      "name": "Austin New-Home Kitchens",
+      "city": "Austin, TX",
+      "status": "running",
+      "sells_to": [
+        "Cabinet and countertop shops",
+        "Appliance dealers",
+        "Flooring suppliers",
+        "Plumbing fixture showrooms",
+        "Garage door and closet installers"
+      ],
+      "trigger": "A City of Austin building permit for a new single-family home, duplex or townhome.",
+      "source": {
+        "name": "City of Austin Issued Construction Permits",
+        "url": "https://datahub.austintexas.gov/d/3syk-w9eu",
+        "refresh": "daily"
+      },
+      "what_you_get": [
+        "Builder company, contact and phone",
+        "Address and issue date",
+        "Square feet and number of baths",
+        "Homes per builder, ranked"
+      ],
+      "last_run": {
+        "date": "2026-12-12",
+        "permits_read": 1061,
+        "homes": 689,
+        "builders": 176,
+        "baths": 1852,
+        "total_sqft": 1843873
+      },
+      "headline": "689 new Austin homes permitted since August, from 176 builders",
+      "video": "lead-machines/austin-new-homes/video/austin_new_homes.mp4",
+      "poster": "lead-machines/austin-new-homes/video/poster.jpg",
+      "keyword": "KITCHEN",
+      "sample_leads": [
+        {
+          "builder": "Mill Creek Residential SFR",
+          "homes": 90,
+          "sqft": 206841,
+          "latest": "2026-12-10",
+          "contact": "on file"
+        },
+        {
+          "builder": "Trophy Signature Homes",
+          "homes": 39,
+          "sqft": 104883,
+          "latest": "2026-12-10",
+          "contact": "on file"
+        },
+        {
+          "builder": "Brookfield Residential Texas Homes LLC",
+          "homes": 24,
+          "sqft": 67908,
+          "latest": "2026-12-10",
+          "contact": "on file"
+        },
+        {
+          "builder": "Paradisa Homes, LLC",
+          "homes": 22,
+          "sqft": 100577,
+          "latest": "2026-12-04",
+          "contact": "on file"
+        },
+        {
+          "builder": "Joseph Design Build",
+          "homes": 22,
+          "sqft": 48315,
+          "latest": "2026-10-06",
+          "contact": "on file"
+        }
+      ],
+      "limits": [
+        "Issued permits only, so production builders may already have a cabinet vendor; custom builders are the best fit.",
+        "Bath counts are read from the permit text and can be missing."
+      ]
+    },
+    {
+      "slug": "austin-new-pools",
+      "name": "Austin New Pools",
+      "city": "Austin, TX",
+      "status": "running",
+      "sells_to": [
+        "Pool service and maintenance companies",
+        "Pool fence and safety cover installers",
+        "Landscapers",
+        "Outdoor lighting",
+        "Pool supply stores"
+      ],
+      "trigger": "A City of Austin residential building permit for a new swimming pool.",
+      "source": {
+        "name": "City of Austin Issued Construction Permits",
+        "url": "https://datahub.austintexas.gov/d/3syk-w9eu",
+        "refresh": "daily"
+      },
+      "what_you_get": [
+        "Street address and ZIP",
+        "Issue date",
+        "Whether a spa is included",
+        "Pool builder",
+        "Counts by ZIP for route planning"
+      ],
+      "last_run": {
+        "date": "2026-12-12",
+        "permits_read": 295,
+        "pools": 240,
+        "last_30_days": 53,
+        "with_spa": 95,
+        "zips": 34
+      },
+      "headline": "240 new backyard pools permitted in Austin since August",
+      "video": "lead-machines/austin-new-pools/video/austin_new_pools.mp4",
+      "poster": "lead-machines/austin-new-pools/video/poster.jpg",
+      "keyword": "POOL",
+      "sample_leads": [
+        {
+          "zip": "78704",
+          "new_pools": 41
+        },
+        {
+          "zip": "78757",
+          "new_pools": 29
+        },
+        {
+          "zip": "78703",
+          "new_pools": 20
+        },
+        {
+          "zip": "78731",
+          "new_pools": 18
+        },
+        {
+          "zip": "78702",
+          "new_pools": 17
+        }
+      ],
+      "limits": [
+        "The permit gives the address, not the homeowner's name; outreach is by mail or door hanger.",
+        "The pool builder may offer its own service plan."
+      ]
+    },
+    {
       "slug": "austin-office-floors",
       "name": "Austin Office Floors",
       "city": "Austin, TX",
@@ -96,6 +336,70 @@
       ]
     },
     {
+      "slug": "la-adu-kitchens",
+      "name": "LA ADU Kitchens",
+      "city": "Los Angeles, CA",
+      "status": "running",
+      "sells_to": [
+        "Cabinet and countertop shops",
+        "Appliance dealers",
+        "Solar installers",
+        "Flooring suppliers",
+        "Small-space furniture"
+      ],
+      "trigger": "An accessory dwelling unit (backyard home or garage conversion) filed with LA Building and Safety.",
+      "source": {
+        "name": "LA Building and Safety, Building Permits Submitted",
+        "url": "https://data.lacity.org/d/gwh9-jnip",
+        "refresh": "daily"
+      },
+      "what_you_get": [
+        "Street address and ZIP",
+        "Plan check status (in plan check or issued)",
+        "New ADU or garage conversion",
+        "Square feet and stated value",
+        "Counts by ZIP"
+      ],
+      "last_run": {
+        "date": "2026-12-12",
+        "filings_read": 1436,
+        "properties": 1297,
+        "adus": 1914,
+        "in_plan_check": 961,
+        "zips": 102
+      },
+      "headline": "1,914 LA backyard homes filed since August, 961 still in plan check",
+      "video": "lead-machines/la-adu-kitchens/video/la_adu_kitchens.mp4",
+      "poster": "lead-machines/la-adu-kitchens/video/poster.jpg",
+      "keyword": "ADU",
+      "sample_leads": [
+        {
+          "zip": "91335",
+          "adu_filings": 62
+        },
+        {
+          "zip": "91331",
+          "adu_filings": 51
+        },
+        {
+          "zip": "91344",
+          "adu_filings": 44
+        },
+        {
+          "zip": "91306",
+          "adu_filings": 41
+        },
+        {
+          "zip": "91342",
+          "adu_filings": 39
+        }
+      ],
+      "limits": [
+        "LA's public file has no contractor or owner name; outreach is by mail or door hanger to the address.",
+        "Fire rebuilds are left out on purpose."
+      ]
+    },
+    {
       "slug": "la-office-floors",
       "name": "LA Office Floors",
       "city": "Los Angeles, CA",
@@ -129,6 +433,280 @@
       "limits": [
         "City of LA only.",
         "LA's permit file has no contractor names; contacts come from enrichment."
+      ]
+    },
+    {
+      "slug": "mesa-deferred-fire",
+      "name": "Mesa Deferred Fire",
+      "city": "Mesa, AZ",
+      "status": "running",
+      "sells_to": [
+        "Fire sprinkler contractors",
+        "Fire alarm contractors",
+        "Fire protection design firms"
+      ],
+      "trigger": "A City of Mesa commercial building permit whose scope says the fire sprinkler or fire alarm submittal is deferred.",
+      "source": {
+        "name": "City of Mesa Building Permits",
+        "url": "https://citydata.mesaaz.gov/d/dzpk-hxfb",
+        "refresh": "daily"
+      },
+      "what_you_get": [
+        "Address, use and square feet",
+        "Which fire work is deferred (sprinklers, alarm, or both)",
+        "Valuation and issue date",
+        "Contractor, phone and email when on the permit"
+      ],
+      "last_run": {
+        "date": "2026-12-12",
+        "permits_read": 474,
+        "jobs_kept": 89,
+        "total_value": 275717531,
+        "total_sqft": 2328763,
+        "contractors": 72,
+        "with_phone": 58
+      },
+      "headline": "89 Mesa building permits with the fire sprinklers or alarm still deferred",
+      "video": "lead-machines/mesa-fire-deferred/video/mesa_fire_deferred.mp4",
+      "poster": "lead-machines/mesa-fire-deferred/video/poster.jpg",
+      "keyword": "FIRE",
+      "sample_leads": [
+        {
+          "address": "5135 S Power Rd",
+          "use": "Apartments",
+          "deferred": "sprinklers + alarm",
+          "value": 53810201,
+          "sqft": 328390,
+          "issued": "2026-09-01",
+          "contractor": "MMF 1 ARIZONA CONTRACTOR, L.L.C.",
+          "contact": ""
+        },
+        {
+          "address": "8163 E Sebring Ave",
+          "use": "Warehouse",
+          "deferred": "sprinklers + alarm",
+          "value": 15725602,
+          "sqft": 179250,
+          "issued": "2026-11-04",
+          "contractor": "WILLMENG CONSTRUCTION, INC",
+          "contact": "on file"
+        },
+        {
+          "address": "6744 E Broadway Rd",
+          "use": "Fitness club",
+          "deferred": "sprinklers + alarm",
+          "value": 13069634,
+          "sqft": 46518,
+          "issued": "2026-09-01",
+          "contractor": "ANCOR, INC",
+          "contact": "on file"
+        },
+        {
+          "address": "1907 S Hobson 101",
+          "use": "Warehouse",
+          "deferred": "sprinklers",
+          "value": 11878307,
+          "sqft": 89456,
+          "issued": "2026-11-18",
+          "contractor": "DK Construction LLC",
+          "contact": "on file"
+        },
+        {
+          "address": "8057 E Sebring Ave",
+          "use": "Warehouse",
+          "deferred": "sprinklers",
+          "value": 11123535,
+          "sqft": 54361,
+          "issued": "2026-10-28",
+          "contractor": "WILLMENG CONSTRUCTION, INC",
+          "contact": "on file"
+        }
+      ],
+      "limits": [
+        "Deferred means the fire drawings come later, not that no fire contractor has been picked.",
+        "Commercial fire permits are not in Mesa's public file, so the machine can't see when a deferred submittal is filed."
+      ]
+    },
+    {
+      "slug": "mesa-warehouse-fitouts",
+      "name": "Mesa Warehouse Fit-Outs",
+      "city": "Mesa, AZ",
+      "status": "running",
+      "sells_to": [
+        "Pallet racking and material handling dealers",
+        "Forklift dealers",
+        "Dock door and leveler installers",
+        "Industrial security and fencing",
+        "Warehouse lighting"
+      ],
+      "trigger": "A City of Mesa commercial permit for a new warehouse or a warehouse tenant build-out, issued and still under construction.",
+      "source": {
+        "name": "City of Mesa Building Permits",
+        "url": "https://citydata.mesaaz.gov/d/dzpk-hxfb",
+        "refresh": "daily"
+      },
+      "what_you_get": [
+        "Address and square feet",
+        "New building or tenant build-out",
+        "Issue date",
+        "Contractor, phone and email when on the permit",
+        "A/B/C grade by size"
+      ],
+      "last_run": {
+        "date": "2026-12-12",
+        "permits_read": 1446,
+        "jobs_kept": 48,
+        "total_sqft": 5974826,
+        "contractors": 35,
+        "with_phone": 34
+      },
+      "headline": "48 Mesa warehouses being fitted out, almost 6 million sq ft",
+      "video": "lead-machines/mesa-warehouse-fitouts/video/mesa_warehouse_fitouts.mp4",
+      "poster": "lead-machines/mesa-warehouse-fitouts/video/poster.jpg",
+      "keyword": "RACK",
+      "sample_leads": [
+        {
+          "address": "9560 E Pecos Rd",
+          "kind": "Tenant build-out",
+          "sqft": 959266,
+          "issued": "2026-04-09",
+          "contractor": "Fcl Builders Arizona Llc",
+          "contact": "on file",
+          "grade": "A"
+        },
+        {
+          "address": "8016 E Pecos Rd",
+          "kind": "Tenant build-out",
+          "sqft": 533835,
+          "issued": "2026-04-29",
+          "contractor": "Big D Construction",
+          "contact": "on file",
+          "grade": "A"
+        },
+        {
+          "address": "7236 E Warner Rd",
+          "kind": "Tenant build-out",
+          "sqft": 373931,
+          "issued": "2026-04-21",
+          "contractor": "Cleanspace",
+          "contact": "",
+          "grade": "A"
+        },
+        {
+          "address": "8142 E Pecos Rd",
+          "kind": "Tenant build-out",
+          "sqft": 297740,
+          "issued": "2026-05-11",
+          "contractor": "Alcorn",
+          "contact": "",
+          "grade": "A"
+        },
+        {
+          "address": "7244 E Warner Rd 101",
+          "kind": "Tenant build-out",
+          "sqft": 271648,
+          "issued": "2026-07-28",
+          "contractor": "Bjerk Buildings Inc",
+          "contact": "on file",
+          "grade": "A"
+        }
+      ],
+      "limits": [
+        "The permit names the contractor, not the tenant; the tenant's racking buyer comes from the GC or the landlord.",
+        "Some build-outs are mostly office space."
+      ]
+    },
+    {
+      "slug": "orlando-sprinkler-jobs",
+      "name": "Orlando Sprinkler Jobs",
+      "city": "Orlando, FL",
+      "status": "running",
+      "sells_to": [
+        "Fire sprinkler contractors",
+        "Fire alarm contractors",
+        "Fire protection engineers",
+        "Backflow and underground fire line contractors"
+      ],
+      "trigger": "A new commercial building application at the City of Orlando that is still in plan review and has no fire sprinkler permit filed yet.",
+      "source": {
+        "name": "City of Orlando Permit Applications",
+        "url": "https://data.cityoforlando.net/d/ryhf-m453",
+        "refresh": "daily"
+      },
+      "what_you_get": [
+        "Project name and address",
+        "Estimated cost and square feet",
+        "Plan review status and filing date",
+        "Owner of record",
+        "Whether a fire permit has been filed",
+        "A/B/C grade"
+      ],
+      "last_run": {
+        "date": "2026-12-12",
+        "permits_read": 736,
+        "buildings_kept": 14,
+        "total_cost": 323352525,
+        "total_sqft": 2564896
+      },
+      "headline": "14 new Orlando buildings in plan review with no sprinkler permit yet",
+      "video": "lead-machines/orlando-sprinklers/video/orlando_sprinklers.mp4",
+      "poster": "lead-machines/orlando-sprinklers/video/poster.jpg",
+      "keyword": "SPRINKLER",
+      "sample_leads": [
+        {
+          "project": "Embrey Minnesota",
+          "address": "1955 Minnesota Ave",
+          "cost": 55800000.0,
+          "sqft": 325798,
+          "stage": "In plan review",
+          "filed": "2026-11-18",
+          "owner": "Calvary Assembly Of God Of Orl",
+          "grade": "A"
+        },
+        {
+          "project": "Siemens Energy - Orlando Office Renovation",
+          "address": "6876 Marwick Ln",
+          "cost": 51249251.0,
+          "sqft": 290358,
+          "stage": "In plan review",
+          "filed": "2026-11-18",
+          "owner": "Ln Towncenter Iii Llc",
+          "grade": "A"
+        },
+        {
+          "project": "Gz Tower Orlando",
+          "address": "5600 Major Blvd",
+          "cost": 50000000.0,
+          "sqft": 234405,
+          "stage": "In plan review",
+          "filed": "2026-12-03",
+          "owner": "Gz Universal Developers Llc",
+          "grade": "A"
+        },
+        {
+          "project": "Sunbridge Parcel 9 Distribution Center",
+          "address": "15817 Aerospace Pkwy",
+          "cost": 47436930.0,
+          "sqft": 200000,
+          "stage": "In plan review",
+          "filed": "2026-08-21",
+          "owner": "Land Reserve Inc",
+          "grade": "A"
+        },
+        {
+          "project": "Sunpark Industrial Building B",
+          "address": "8735 Transport Dr",
+          "cost": 31843615.0,
+          "sqft": 526933,
+          "stage": "In plan review",
+          "filed": "2026-06-15",
+          "owner": "Land Reserve Inc",
+          "grade": "A"
+        }
+      ],
+      "limits": [
+        "Orlando's file rarely names the general contractor at plan review, so the owner of record is the first call.",
+        "Costs are the applicant's estimate."
       ]
     }
   ]

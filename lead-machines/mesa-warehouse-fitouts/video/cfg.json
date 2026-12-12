@@ -1,0 +1,156 @@
+{
+ "top": "MESA, AZ \u00b7 WAREHOUSES \u00b7 CITY PERMITS",
+ "hook": "Forklift and racking dealers in Mesa:<br><em>48 warehouses</em> are being fitted out right now.",
+ "turn": "<em>Almost 6 million square feet.</em>",
+ "turnSub": "New tenants need racking, dock doors, forklifts.",
+ "funnel": [
+  [
+   "Commercial permits read",
+   1446,
+   false
+  ],
+  [
+   "Not a warehouse job",
+   1280,
+   true
+  ],
+  [
+   "Finished, small, duplicates",
+   118,
+   true
+  ],
+  [
+   "Warehouses under construction",
+   48,
+   false
+  ],
+  [
+   "Contractors to call",
+   35,
+   false
+  ],
+  [
+   "With a phone",
+   34,
+   false
+  ]
+ ],
+ "proofLine": "The permit says warehouse. <em>And how big.</em>",
+ "record": {
+  "source": "citydata.mesaaz.gov \u00b7 Building Permits",
+  "cols": [
+   "Address",
+   "Sq ft",
+   "Contractor"
+  ],
+  "rows": [
+   [
+    "9560 E Pecos Rd",
+    "959,266",
+    "FCL Builders Arizo"
+   ],
+   [
+    "8016 E Pecos Rd",
+    "533,835",
+    "Big D Construction"
+   ],
+   [
+    "7236 E Warner Rd",
+    "373,931",
+    "Cleanspace"
+   ],
+   [
+    "8142 E Pecos Rd",
+    "297,740",
+    "Alcorn"
+   ],
+   [
+    "7244 E Warner Rd 101",
+    "271,648",
+    "Bjerk Buildings"
+   ],
+   [
+    "7733 E Velocity Way ",
+    "245,812",
+    "Graylo Constructio"
+   ],
+   [
+    "7035 E Pecos Rd 1091",
+    "229,881",
+    "Ganem Construction"
+   ]
+  ],
+  "hl": [
+   0,
+   1,
+   2
+  ]
+ },
+ "hero": {
+  "lat": null,
+  "lon": null,
+  "title": "9560 E Pecos Rd",
+  "kv": [
+   [
+    "SQUARE FEET",
+    "959,266"
+   ],
+   [
+    "WORK",
+    "Tenant build-out, under construction"
+   ],
+   [
+    "ISSUED",
+    "Apr 2026"
+   ],
+   [
+    "CONTRACTOR",
+    "FCL Builders Arizona \u00b7 phone on file"
+   ]
+  ]
+ },
+ "list": {
+  "title": "The Warehouse List \u00b7 Mesa",
+  "sub": "Mon 7:00 AM \u00b7 48 jobs \u00b7 6.0M sq ft",
+  "items": [
+   [
+    "9560 E Pecos Rd",
+    "959,266 sq ft \u00b7 FCL Builders Arizona"
+   ],
+   [
+    "8016 E Pecos Rd",
+    "533,835 sq ft \u00b7 Big D Construction"
+   ],
+   [
+    "7236 E Warner Rd",
+    "373,931 sq ft \u00b7 Cleanspace"
+   ],
+   [
+    "8142 E Pecos Rd",
+    "297,740 sq ft \u00b7 Alcorn"
+   ],
+   [
+    "7244 E Warner Rd 101",
+    "271,648 sq ft \u00b7 Bjerk Buildings"
+   ],
+   [
+    "7733 E Velocity Way 109",
+    "245,812 sq ft \u00b7 Graylo Construction"
+   ]
+  ]
+ },
+ "closer": "A new tenant means new racking.<div style='margin-top:40px;color:#f5a524'>Somebody's going to sell it.</div>",
+ "ctaWho": "Forklift and racking dealers in Mesa:",
+ "keyword": "RACK",
+ "caps": [
+  "48 WAREHOUSES",
+  "ALMOST 6M SQ FT",
+  "1,446 READ \u2192 48 KEPT",
+  "WAREHOUSE + SIZE",
+  "959,266 SQ FT \u00b7 ONE JOB",
+  "THE LIST, EVERY MORNING",
+  "SOMEBODY'S SELLING IT",
+  "COMMENT \"RACK\""
+ ],
+ "points": []
+}

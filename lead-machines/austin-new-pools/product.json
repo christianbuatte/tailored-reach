@@ -1,0 +1,64 @@
+{
+  "slug": "austin-new-pools",
+  "name": "Austin New Pools",
+  "city": "Austin, TX",
+  "status": "running",
+  "sells_to": [
+    "Pool service and maintenance companies",
+    "Pool fence and safety cover installers",
+    "Landscapers",
+    "Outdoor lighting",
+    "Pool supply stores"
+  ],
+  "trigger": "A City of Austin residential building permit for a new swimming pool.",
+  "source": {
+    "name": "City of Austin Issued Construction Permits",
+    "url": "https://datahub.austintexas.gov/d/3syk-w9eu",
+    "refresh": "daily"
+  },
+  "what_you_get": [
+    "Street address and ZIP",
+    "Issue date",
+    "Whether a spa is included",
+    "Pool builder",
+    "Counts by ZIP for route planning"
+  ],
+  "last_run": {
+    "date": "2026-12-12",
+    "permits_read": 295,
+    "pools": 240,
+    "last_30_days": 53,
+    "with_spa": 95,
+    "zips": 34
+  },
+  "headline": "240 new backyard pools permitted in Austin since August",
+  "video": "video/austin_new_pools.mp4",
+  "poster": "video/poster.jpg",
+  "keyword": "POOL",
+  "sample_leads": [
+    {
+      "zip": "78704",
+      "new_pools": 41
+    },
+    {
+      "zip": "78757",
+      "new_pools": 29
+    },
+    {
+      "zip": "78703",
+      "new_pools": 20
+    },
+    {
+      "zip": "78731",
+      "new_pools": 18
+    },
+    {
+      "zip": "78702",
+      "new_pools": 17
+    }
+  ],
+  "limits": [
+    "The permit gives the address, not the homeowner's name; outreach is by mail or door hanger.",
+    "The pool builder may offer its own service plan."
+  ]
+}

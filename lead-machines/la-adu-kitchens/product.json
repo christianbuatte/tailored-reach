@@ -1,0 +1,64 @@
+{
+  "slug": "la-adu-kitchens",
+  "name": "LA ADU Kitchens",
+  "city": "Los Angeles, CA",
+  "status": "running",
+  "sells_to": [
+    "Cabinet and countertop shops",
+    "Appliance dealers",
+    "Solar installers",
+    "Flooring suppliers",
+    "Small-space furniture"
+  ],
+  "trigger": "An accessory dwelling unit (backyard home or garage conversion) filed with LA Building and Safety.",
+  "source": {
+    "name": "LA Building and Safety, Building Permits Submitted",
+    "url": "https://data.lacity.org/d/gwh9-jnip",
+    "refresh": "daily"
+  },
+  "what_you_get": [
+    "Street address and ZIP",
+    "Plan check status (in plan check or issued)",
+    "New ADU or garage conversion",
+    "Square feet and stated value",
+    "Counts by ZIP"
+  ],
+  "last_run": {
+    "date": "2026-12-12",
+    "filings_read": 1436,
+    "properties": 1297,
+    "adus": 1914,
+    "in_plan_check": 961,
+    "zips": 102
+  },
+  "headline": "1,914 LA backyard homes filed since August, 961 still in plan check",
+  "video": "video/la_adu_kitchens.mp4",
+  "poster": "video/poster.jpg",
+  "keyword": "ADU",
+  "sample_leads": [
+    {
+      "zip": "91335",
+      "adu_filings": 62
+    },
+    {
+      "zip": "91331",
+      "adu_filings": 51
+    },
+    {
+      "zip": "91344",
+      "adu_filings": 44
+    },
+    {
+      "zip": "91306",
+      "adu_filings": 41
+    },
+    {
+      "zip": "91342",
+      "adu_filings": 39
+    }
+  ],
+  "limits": [
+    "LA's public file has no contractor or owner name; outreach is by mail or door hanger to the address.",
+    "Fire rebuilds are left out on purpose."
+  ]
+}

@@ -1,0 +1,169 @@
+{
+ "top": "MESA, AZ \u00b7 COMMERCIAL PERMITS \u00b7 FIRE",
+ "hook": "Fire sprinkler and alarm companies in Mesa:<br><em>89 permits</em> say the fire plans are deferred.",
+ "turn": "<em>$276 million</em> of buildings.",
+ "turnSub": "Approved by the city. Fire drawings not in yet.",
+ "funnel": [
+  [
+   "Commercial permits read",
+   474,
+   false
+  ],
+  [
+   "No deferred fire work",
+   361,
+   true
+  ],
+  [
+   "Already finished",
+   24,
+   true
+  ],
+  [
+   "Jobs left",
+   89,
+   false
+  ],
+  [
+   "Contractors",
+   72,
+   false
+  ],
+  [
+   "With a phone",
+   58,
+   false
+  ]
+ ],
+ "proofLine": "It's written right in the scope. <em>\"Deferred fire sprinklers.\"</em>",
+ "record": {
+  "source": "citydata.mesaaz.gov \u00b7 Building Permits",
+  "cols": [
+   "Address",
+   "Use",
+   "Value",
+   "Deferred"
+  ],
+  "rows": [
+   [
+    "5135 S Power Rd",
+    "Apartments",
+    "$53.8M",
+    "sprinklers + alarm"
+   ],
+   [
+    "8163 E Sebring Ave",
+    "Warehouse",
+    "$15.7M",
+    "sprinklers + alarm"
+   ],
+   [
+    "6744 E Broadway Rd",
+    "Fitness club",
+    "$13.1M",
+    "sprinklers + alarm"
+   ],
+   [
+    "1907 S Hobson 101",
+    "Warehouse",
+    "$11.9M",
+    "sprinklers"
+   ],
+   [
+    "8057 E Sebring Ave",
+    "Warehouse",
+    "$11.1M",
+    "sprinklers"
+   ],
+   [
+    "6600 S Signal Butte ",
+    "Commercial",
+    "$10.7M",
+    "sprinklers + alarm"
+   ],
+   [
+    "6550 S Mountain Rd",
+    "Manufacturing",
+    "$9.9M",
+    "sprinklers"
+   ]
+  ],
+  "hl": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "hero": {
+  "lat": null,
+  "lon": null,
+  "title": "Willmeng Construction",
+  "kv": [
+   [
+    "JOBS ON THIS LIST",
+    "9 buildings"
+   ],
+   [
+    "COMBINED VALUE",
+    "$51.9M"
+   ],
+   [
+    "SQUARE FEET",
+    "462,561"
+   ],
+   [
+    "FIRE SPRINKLERS",
+    "Deferred on every one"
+   ]
+  ]
+ },
+ "list": {
+  "title": "The Fire List \u00b7 Mesa",
+  "sub": "Mon 7:00 AM \u00b7 89 jobs \u00b7 $275.7M",
+  "items": [
+   [
+    "8163 E Sebring Ave \u00b7 Warehouse",
+    "$15.7M \u00b7 Willmeng Constructio \u00b7 phone on file"
+   ],
+   [
+    "6744 E Broadway Rd \u00b7 Fitness club",
+    "$13.1M \u00b7 Ancor \u00b7 phone on file"
+   ],
+   [
+    "1907 S Hobson 101 \u00b7 Warehouse",
+    "$11.9M \u00b7 Dk Construction \u00b7 phone on file"
+   ],
+   [
+    "8057 E Sebring Ave \u00b7 Warehouse",
+    "$11.1M \u00b7 Willmeng Constructio \u00b7 phone on file"
+   ],
+   [
+    "6600 S Signal Butte Rd \u00b7 Commercial",
+    "$10.7M \u00b7 Colton Constructors \u00b7 phone on file"
+   ],
+   [
+    "6550 S Mountain Rd \u00b7 Manufacturing",
+    "$9.9M \u00b7 Burns & Mcdonnell \u00b7 phone on file"
+   ]
+  ]
+ },
+ "closer": "Every one of these needs a fire system designed.<div style='margin-top:40px;color:#f5a524'>Somebody's going to draw it.</div>",
+ "ctaWho": "Fire sprinkler and alarm companies in Mesa:",
+ "keyword": "FIRE",
+ "caps": [
+  "89 PERMITS \u00b7 FIRE DEFERRED",
+  "$276M OF BUILDINGS",
+  "474 READ \u2192 89 KEPT",
+  "\"DEFERRED FIRE SPRINKLERS\"",
+  "9 BUILDINGS \u00b7 ONE CONTRACTOR",
+  "THE LIST, EVERY MORNING",
+  "SOMEBODY'S DRAWING IT",
+  "COMMENT \"FIRE\""
+ ],
+ "points": [],
+ "heroZoom": 5
+}

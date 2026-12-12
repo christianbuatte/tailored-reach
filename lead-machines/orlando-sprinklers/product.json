@@ -1,0 +1,93 @@
+{
+  "slug": "orlando-sprinkler-jobs",
+  "name": "Orlando Sprinkler Jobs",
+  "city": "Orlando, FL",
+  "status": "running",
+  "sells_to": [
+    "Fire sprinkler contractors",
+    "Fire alarm contractors",
+    "Fire protection engineers",
+    "Backflow and underground fire line contractors"
+  ],
+  "trigger": "A new commercial building application at the City of Orlando that is still in plan review and has no fire sprinkler permit filed yet.",
+  "source": {
+    "name": "City of Orlando Permit Applications",
+    "url": "https://data.cityoforlando.net/d/ryhf-m453",
+    "refresh": "daily"
+  },
+  "what_you_get": [
+    "Project name and address",
+    "Estimated cost and square feet",
+    "Plan review status and filing date",
+    "Owner of record",
+    "Whether a fire permit has been filed",
+    "A/B/C grade"
+  ],
+  "last_run": {
+    "date": "2026-12-12",
+    "permits_read": 736,
+    "buildings_kept": 14,
+    "total_cost": 323352525,
+    "total_sqft": 2564896
+  },
+  "headline": "14 new Orlando buildings in plan review with no sprinkler permit yet",
+  "video": "video/orlando_sprinklers.mp4",
+  "poster": "video/poster.jpg",
+  "keyword": "SPRINKLER",
+  "sample_leads": [
+    {
+      "project": "Embrey Minnesota",
+      "address": "1955 Minnesota Ave",
+      "cost": 55800000.0,
+      "sqft": 325798,
+      "stage": "In plan review",
+      "filed": "2026-11-18",
+      "owner": "Calvary Assembly Of God Of Orl",
+      "grade": "A"
+    },
+    {
+      "project": "Siemens Energy - Orlando Office Renovation",
+      "address": "6876 Marwick Ln",
+      "cost": 51249251.0,
+      "sqft": 290358,
+      "stage": "In plan review",
+      "filed": "2026-11-18",
+      "owner": "Ln Towncenter Iii Llc",
+      "grade": "A"
+    },
+    {
+      "project": "Gz Tower Orlando",
+      "address": "5600 Major Blvd",
+      "cost": 50000000.0,
+      "sqft": 234405,
+      "stage": "In plan review",
+      "filed": "2026-12-03",
+      "owner": "Gz Universal Developers Llc",
+      "grade": "A"
+    },
+    {
+      "project": "Sunbridge Parcel 9 Distribution Center",
+      "address": "15817 Aerospace Pkwy",
+      "cost": 47436930.0,
+      "sqft": 200000,
+      "stage": "In plan review",
+      "filed": "2026-08-21",
+      "owner": "Land Reserve Inc",
+      "grade": "A"
+    },
+    {
+      "project": "Sunpark Industrial Building B",
+      "address": "8735 Transport Dr",
+      "cost": 31843615.0,
+      "sqft": 526933,
+      "stage": "In plan review",
+      "filed": "2026-06-15",
+      "owner": "Land Reserve Inc",
+      "grade": "A"
+    }
+  ],
+  "limits": [
+    "Orlando's file rarely names the general contractor at plan review, so the owner of record is the first call.",
+    "Costs are the applicant's estimate."
+  ]
+}

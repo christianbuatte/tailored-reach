@@ -1,0 +1,81 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;background:#0b0f14;overflow:hidden;font-family:"DejaVu Sans",Arial,sans-serif;color:#e8edf2}
+#map{position:absolute;inset:0}
+.grid{position:absolute;inset:0;background-image:linear-gradient(#ffffff07 1px,transparent 1px),linear-gradient(90deg,#ffffff07 1px,transparent 1px);background-size:60px 60px}
+.top{position:absolute;top:100px;left:70px;right:70px;font-size:28px;letter-spacing:6px;color:#f5a524;font-family:"DejaVu Sans Mono",monospace}
+.hook{position:absolute;left:70px;right:70px;top:190px;font-size:88px;font-weight:800;line-height:1.04}
+.hook em{font-style:normal;color:#f5a524}
+.sub{font-size:46px;font-weight:400;margin-top:36px;color:#9aa6b2;line-height:1.25}
+.card{position:absolute;left:60px;right:60px;bottom:330px;background:#f4f1ea;color:#111;padding:44px 48px;border-left:14px solid #f5a524;font-family:"DejaVu Sans Mono",monospace}
+.card .k{font-size:24px;color:#666;letter-spacing:3px;margin-top:18px}
+.card .v{font-size:42px;font-weight:700;margin-top:4px}
+.card .big{font-size:54px;font-weight:800;font-family:"DejaVu Sans",Arial;line-height:1.1}
+.cap{position:absolute;left:0;right:0;bottom:170px;text-align:center}
+.cap span{display:inline-block;background:#f5a524;color:#0b0f14;font-size:48px;font-weight:800;padding:12px 26px;max-width:1000px}
+.funnel{position:absolute;left:70px;right:70px;top:470px;font-family:"DejaVu Sans Mono",monospace}
+.row{display:flex;justify-content:space-between;font-size:46px;padding:28px 0;border-bottom:2px solid #ffffff22;gap:20px}
+.row b{color:#f5a524}.row s{color:#8a96a3}
+.rec{position:absolute;left:40px;right:40px;top:560px;background:#fff;color:#111;border-radius:16px;overflow:hidden;box-shadow:0 30px 80px #000c;font-family:"DejaVu Sans Mono",monospace}
+.rec .bar{background:#e9edf1;color:#333;font-size:26px;padding:16px 24px}
+.rec table{width:100%;border-collapse:collapse;font-size:23px}
+.rec th{background:#f3f5f7;text-align:left;padding:12px 14px;color:#555;font-weight:700;border-bottom:2px solid #ddd}
+.rec td{padding:14px;border-bottom:1px solid #e5e5e5;white-space:nowrap;overflow:hidden;max-width:330px}
+.rec tr.h td{background:#fdf0d8}
+.phone{position:absolute;left:130px;right:130px;top:380px;height:1180px;background:#f7f7f5;border-radius:60px;border:14px solid #222;color:#111;padding:60px 40px}
+.phone h3{font-size:40px;margin-bottom:6px}.phone .from{font-size:24px;color:#777;margin-bottom:26px}
+.li{border-top:2px solid #ddd;padding:20px 0;font-size:27px}.li b{display:block;font-size:31px}.li span{color:#555}
+</style></head><body>
+<canvas id="map" width="1080" height="1920"></canvas><div class="grid"></div><div id="ui"></div>
+<script>
+const C = CFG_JSON;
+// canonical slots; vo_sync warps real time onto these
+const T=[0,3,6.2,14,18,26,33,38,43.5];
+const fmt=n=>(+n).toLocaleString("en-US"), ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3), seg=(t,a,b)=>ease((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const inout=(t,a,b,f=0.5)=>seg(t,a,a+f)*(t>b-f?1-seg(t,b-f,b):1);
+const P=C.points.filter(p=>p[0]&&p[1]).map(p=>[+p[0],+p[1],+(p[2]||1)]);
+const NOMAP=P.length<3; if(NOMAP)P.push([0,0,1],[1,1,1]);
+const lats=P.map(p=>p[0]).sort((a,b)=>a-b), lons=P.map(p=>p[1]).sort((a,b)=>a-b), q=(a,f)=>a[Math.floor((a.length-1)*f)];
+const box={la0:q(lats,.03),la1:q(lats,.97),lo0:q(lons,.03),lo1:q(lons,.97)};
+const home={lat:(box.la0+box.la1)/2,lon:(box.lo0+box.lo1)/2}, kx=Math.cos(home.lat*Math.PI/180);
+const base=Math.min(860/((box.lo1-box.lo0)*kx||0.01), 900/((box.la1-box.la0)||0.01));
+const NOPIN=NOMAP||!C.hero.lat; const hero={lat:+C.hero.lat||home.lat,lon:+C.hero.lon||home.lon};
+const maxw=Math.max(...P.map(p=>p[2]));const DK=P.length>600?0.3:P.length>250?0.5:P.length>120?0.75:1;const DA=P.length>600?0.35:P.length>250?0.45:0.6;
+const ctx=document.getElementById("map").getContext("2d");
+function project(lat,lon,cam){const sc=cam.z*base, cy=lerp(1080,660,Math.min(1,Math.max(0,(cam.z-1)/5))); return [540+(lon-cam.lon)*sc*kx, cy-(lat-cam.lat)*sc];}
+const cap=t=>{for(let i=0;i<8;i++) if(t>=T[i]&&t<T[i+1]) return C.caps[i]; return C.caps[7];};
+window.render=function(t){
+  let cam={lat:home.lat,lon:home.lon,z:1};
+  if(t>=T[4]&&t<T[5]&&!NOPIN){const k=seg(t,T[4],T[4]+1.6);cam={lat:lerp(home.lat,hero.lat,k),lon:lerp(home.lon,hero.lon,k),z:lerp(1,C.heroZoom||5,k)};}
+  ctx.clearRect(0,0,1080,1920);
+  if(!NOMAP){
+  ctx.globalAlpha=(t>=T[4]&&t<T[5])?1:0.42;
+  (C.labels||[]).forEach(([n,la,lo])=>{const[x,y]=project(la,lo,cam);ctx.font="bold 26px DejaVu Sans Mono";ctx.fillStyle="#6b7a88";ctx.fillText(n,x,y);});
+  const shown=t<T[2]?Math.floor(P.length*seg(t,0.1,2.2)):P.length;
+  P.slice(0,shown).forEach(([la,lo,w])=>{const[x,y]=project(la,lo,cam);const r=Math.max(7,26*Math.sqrt(w/maxw))*DK*(cam.z>2?1.4:1);
+    ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fillStyle="rgba(245,165,36,"+DA+")";ctx.fill();});
+  if(t>=T[4]&&t<T[5]&&!NOPIN){const[x,y]=project(hero.lat,hero.lon,cam);ctx.beginPath();ctx.arc(x,y,30+8*Math.abs(Math.sin(t*4)),0,7);ctx.fillStyle="#f5a524";ctx.fill();ctx.lineWidth=6;ctx.strokeStyle="#fff";ctx.stroke();}
+  }
+  ctx.globalAlpha=1;
+  let h=`<div class="top">${C.top}</div>`;
+  if(t<T[1]) h+=`<div class="hook" style="opacity:${seg(t,0,0.3)}">${C.hook}</div>`;
+  else if(t<T[2]) h+=`<div class="hook" style="opacity:${inout(t,T[1],T[2],0.3)}">${C.turn}<div class="sub">${C.turnSub||""}</div></div>`;
+  else if(t<T[3]){const o=inout(t,T[2],T[3],0.4), n=C.funnel.length, step=(T[3]-T[2]-2.4)/n;
+    h+=`<div class="funnel" style="opacity:${o}">`+C.funnel.map(([lab,val,strike],i)=>{const at=T[2]+0.3+i*step, v=i==0?fmt(Math.round(val*seg(t,T[2]+0.2,T[2]+1.8))):(typeof val=="number"?fmt(val):val);
+      return `<div class="row" style="opacity:${i==0||t>=at+0.6?1:0}"><span>${strike?`<s>${lab}</s>`:lab}</span>${strike?`<s>−${v}</s>`:`<b>${v}</b>`}</div>`}).join("")+`</div>`;}
+  else if(t<T[4]){const o=inout(t,T[3],T[4],0.4);
+    h+=`<div class="hook" style="top:180px;font-size:66px;opacity:${o}">${C.proofLine}</div>
+     <div class="rec" style="opacity:${o}"><div class="bar">${C.record.source}</div><table><tr>${C.record.cols.map(c=>`<th>${c}</th>`).join("")}</tr>
+     ${C.record.rows.map((r,i)=>`<tr class="${t>T[3]+1.2&&C.record.hl.includes(i)?"h":""}">${r.map(c=>`<td>${c}</td>`).join("")}</tr>`).join("")}</table></div>`;}
+  else if(t<T[5]){ const a0=NOPIN?T[4]:T[4]+1.6; if(t>=a0){const o=inout(t,a0,T[5],0.5);
+    h+=`<div class="card" style="${NOPIN?"bottom:auto;top:520px;":""}opacity:${o};transform:translateY(${(1-o)*60}px)"><div class="big">${C.hero.title}</div>`+C.hero.kv.map(([k,v])=>`<div class="k">${k}</div><div class="v">${v}</div>`).join("")+`</div>`;}}
+  else if(t<T[6]){const o=inout(t,T[5],T[6],0.5);
+    h+=`<div class="phone" style="opacity:${o};transform:translateY(${(1-seg(t,T[5],T[5]+0.8))*80}px)"><h3>${C.list.title}</h3><div class="from">${C.list.sub}</div>
+     ${C.list.items.map((l,i)=>`<div class="li" style="opacity:${seg(t,T[5]+0.6+i*0.4,T[5]+1+i*0.4)}"><b>${l[0]}</b><span>${l[1]}</span></div>`).join("")}</div>`;}
+  else if(t<T[7]) h+=`<div class="hook" style="top:520px;opacity:${inout(t,T[6],T[7],0.4)}">${C.closer}</div>`;
+  else h+=`<div class="hook" style="top:520px;opacity:${seg(t,T[7],T[7]+0.5)}">${C.ctaWho}<div style="margin-top:50px;color:#f5a524">Comment "${C.keyword}"</div><div class="sub">I'll send you this week's list.</div></div>`;
+  h+=`<div class="cap"><span>${cap(t)}</span></div>`;
+  document.getElementById("ui").innerHTML=h;
+};
+window.render(0);
+</script></body></html>

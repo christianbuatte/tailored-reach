@@ -1,0 +1,4 @@
+out/
+__pycache__/
+video/vo/
+video/scene_vo.html

@@ -1,0 +1,92 @@
+{
+  "slug": "mesa-deferred-fire",
+  "name": "Mesa Deferred Fire",
+  "city": "Mesa, AZ",
+  "status": "running",
+  "sells_to": [
+    "Fire sprinkler contractors",
+    "Fire alarm contractors",
+    "Fire protection design firms"
+  ],
+  "trigger": "A City of Mesa commercial building permit whose scope says the fire sprinkler or fire alarm submittal is deferred.",
+  "source": {
+    "name": "City of Mesa Building Permits",
+    "url": "https://citydata.mesaaz.gov/d/dzpk-hxfb",
+    "refresh": "daily"
+  },
+  "what_you_get": [
+    "Address, use and square feet",
+    "Which fire work is deferred (sprinklers, alarm, or both)",
+    "Valuation and issue date",
+    "Contractor, phone and email when on the permit"
+  ],
+  "last_run": {
+    "date": "2026-12-12",
+    "permits_read": 474,
+    "jobs_kept": 89,
+    "total_value": 275717531,
+    "total_sqft": 2328763,
+    "contractors": 72,
+    "with_phone": 58
+  },
+  "headline": "89 Mesa building permits with the fire sprinklers or alarm still deferred",
+  "video": "video/mesa_fire_deferred.mp4",
+  "poster": "video/poster.jpg",
+  "keyword": "FIRE",
+  "sample_leads": [
+    {
+      "address": "5135 S Power Rd",
+      "use": "Apartments",
+      "deferred": "sprinklers + alarm",
+      "value": 53810201,
+      "sqft": 328390,
+      "issued": "2026-09-01",
+      "contractor": "MMF 1 ARIZONA CONTRACTOR, L.L.C.",
+      "contact": ""
+    },
+    {
+      "address": "8163 E Sebring Ave",
+      "use": "Warehouse",
+      "deferred": "sprinklers + alarm",
+      "value": 15725602,
+      "sqft": 179250,
+      "issued": "2026-11-04",
+      "contractor": "WILLMENG CONSTRUCTION, INC",
+      "contact": "on file"
+    },
+    {
+      "address": "6744 E Broadway Rd",
+      "use": "Fitness club",
+      "deferred": "sprinklers + alarm",
+      "value": 13069634,
+      "sqft": 46518,
+      "issued": "2026-09-01",
+      "contractor": "ANCOR, INC",
+      "contact": "on file"
+    },
+    {
+      "address": "1907 S Hobson 101",
+      "use": "Warehouse",
+      "deferred": "sprinklers",
+      "value": 11878307,
+      "sqft": 89456,
+      "issued": "2026-11-18",
+      "contractor": "DK Construction LLC",
+      "contact": "on file"
+    },
+    {
+      "address": "8057 E Sebring Ave",
+      "use": "Warehouse",
+      "deferred": "sprinklers",
+      "value": 11123535,
+      "sqft": 54361,
+      "issued": "2026-10-28",
+      "contractor": "WILLMENG CONSTRUCTION, INC",
+      "contact": "on file"
+    }
+  ],
+  "limits": [
+    "Deferred means the fire drawings come later, not that no fire contractor has been picked.",
+    "Commercial fire permits are not in Mesa's public file, so the machine can't see when a deferred submittal is filed."
+  ]
+}

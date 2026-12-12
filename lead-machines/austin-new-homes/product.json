@@ -1,0 +1,78 @@
+{
+  "slug": "austin-new-home-kitchens",
+  "name": "Austin New-Home Kitchens",
+  "city": "Austin, TX",
+  "status": "running",
+  "sells_to": [
+    "Cabinet and countertop shops",
+    "Appliance dealers",
+    "Flooring suppliers",
+    "Plumbing fixture showrooms",
+    "Garage door and closet installers"
+  ],
+  "trigger": "A City of Austin building permit for a new single-family home, duplex or townhome.",
+  "source": {
+    "name": "City of Austin Issued Construction Permits",
+    "url": "https://datahub.austintexas.gov/d/3syk-w9eu",
+    "refresh": "daily"
+  },
+  "what_you_get": [
+    "Builder company, contact and phone",
+    "Address and issue date",
+    "Square feet and number of baths",
+    "Homes per builder, ranked"
+  ],
+  "last_run": {
+    "date": "2026-12-12",
+    "permits_read": 1061,
+    "homes": 689,
+    "builders": 176,
+    "baths": 1852,
+    "total_sqft": 1843873
+  },
+  "headline": "689 new Austin homes permitted since August, from 176 builders",
+  "video": "video/austin_new_homes.mp4",
+  "poster": "video/poster.jpg",
+  "keyword": "KITCHEN",
+  "sample_leads": [
+    {
+      "builder": "Mill Creek Residential SFR",
+      "homes": 90,
+      "sqft": 206841,
+      "latest": "2026-12-10",
+      "contact": "on file"
+    },
+    {
+      "builder": "Trophy Signature Homes",
+      "homes": 39,
+      "sqft": 104883,
+      "latest": "2026-12-10",
+      "contact": "on file"
+    },
+    {
+      "builder": "Brookfield Residential Texas Homes LLC",
+      "homes": 24,
+      "sqft": 67908,
+      "latest": "2026-12-10",
+      "contact": "on file"
+    },
+    {
+      "builder": "Paradisa Homes, LLC",
+      "homes": 22,
+      "sqft": 100577,
+      "latest": "2026-12-04",
+      "contact": "on file"
+    },
+    {
+      "builder": "Joseph Design Build",
+      "homes": 22,
+      "sqft": 48315,
+      "latest": "2026-10-06",
+      "contact": "on file"
+    }
+  ],
+  "limits": [
+    "Issued permits only, so production builders may already have a cabinet vendor; custom builders are the best fit.",
+    "Bath counts are read from the permit text and can be missing."
+  ]
+}

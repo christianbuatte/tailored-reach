@@ -1,0 +1,253 @@
+{
+ "top": "AUSTIN \u00b7 NEW BUILDINGS \u00b7 4+ STORIES",
+ "hook": "Elevator companies in Austin:<br><em>35 new buildings</em>, four stories or taller.",
+ "turn": "<em>272 floors.</em> 6,666 units.",
+ "turnSub": "Every general contractor's number is on the permit.",
+ "funnel": [
+  [
+   "New-building permits read",
+   1061,
+   false
+  ],
+  [
+   "Under 4 stories",
+   266,
+   true
+  ],
+  [
+   "Sheds, pads, public jobs",
+   204,
+   true
+  ],
+  [
+   "Buildings 4+ stories",
+   35,
+   false
+  ],
+  [
+   "Floors",
+   272,
+   false
+  ],
+  [
+   "Contractors to call",
+   29,
+   false
+  ]
+ ],
+ "proofLine": "The permit lists the floors. <em>And who's building it.</em>",
+ "record": {
+  "source": "datahub.austintexas.gov \u00b7 Issued Construction Permits",
+  "cols": [
+   "Address",
+   "Floors",
+   "Contractor"
+  ],
+  "rows": [
+   [
+    "62 East Ave",
+    "57",
+    "Summit Design Build"
+   ],
+   [
+    "415 Lavaca St",
+    "30",
+    "DPR Construction"
+   ],
+   [
+    "1320 Art Dilly Dr",
+    "16",
+    "Bartlett Cocke"
+   ],
+   [
+    "6915 Bridge Point Pkwy",
+    "13",
+    "Harvey-Cleary Builde"
+   ],
+   [
+    "6620 Ed Bluestein Blvd",
+    "9",
+    "Paradisa Commercial"
+   ],
+   [
+    "2631 Kramer Ln",
+    "7",
+    "OHT Construction"
+   ],
+   [
+    "1103 W 24Th St",
+    "7",
+    "OGH Development"
+   ]
+  ],
+  "hl": [
+   0,
+   1,
+   2
+  ]
+ },
+ "hero": {
+  "lat": 30.25804629,
+  "lon": -97.73824079,
+  "title": "62 East Ave",
+  "kv": [
+   [
+    "STORIES",
+    "57"
+   ],
+   [
+    "UNITS",
+    "215"
+   ],
+   [
+    "SQUARE FEET",
+    "513,134"
+   ],
+   [
+    "GENERAL CONTRACTOR",
+    "Summit Design Build \u00b7 phone on file"
+   ]
+  ]
+ },
+ "list": {
+  "title": "The Elevator List \u00b7 Austin",
+  "sub": "Mon 7:00 AM \u00b7 35 buildings \u00b7 272 floors",
+  "items": [
+   [
+    "62 East Ave",
+    "57 stories \u00b7 Summit Design Build"
+   ],
+   [
+    "415 Lavaca St",
+    "30 stories \u00b7 DPR Construction"
+   ],
+   [
+    "1320 Art Dilly Dr",
+    "16 stories \u00b7 Bartlett Cocke"
+   ],
+   [
+    "6915 Bridge Point Pkwy",
+    "13 stories \u00b7 Harvey-Cleary Builders"
+   ],
+   [
+    "6620 Ed Bluestein Blvd Sb",
+    "9 stories \u00b7 Paradisa Commercial"
+   ],
+   [
+    "2631 Kramer Ln",
+    "7 stories \u00b7 OHT Construction"
+   ]
+  ]
+ },
+ "closer": "Every one of these needs elevators.<div style='margin-top:40px;color:#f5a524'>Somebody's going to install them.</div>",
+ "ctaWho": "Elevator companies in Austin:",
+ "keyword": "ELEVATOR",
+ "caps": [
+  "35 BUILDINGS \u00b7 4+ STORIES",
+  "272 FLOORS",
+  "1061 READ \u2192 35 KEPT",
+  "FLOORS + CONTRACTOR",
+  "57 STORIES \u00b7 ONE TOWER",
+  "THE LIST, EVERY MORNING",
+  "SOMEBODY'S INSTALLING THEM",
+  "COMMENT \"ELEVATOR\""
+ ],
+ "points": [
+  [
+   30.25804629,
+   -97.73824079,
+   513134
+  ],
+  [
+   30.26743854,
+   -97.74544065,
+   336852
+  ],
+  [
+   30.39429704,
+   -97.71947157,
+   353586
+  ],
+  [
+   30.28794895,
+   -97.74972372,
+   173914
+  ],
+  [
+   30.25486196,
+   -97.76474503,
+   110375
+  ],
+  [
+   30.25634017,
+   -97.69804476,
+   747102
+  ],
+  [
+   30.26592121,
+   -97.73637518,
+   351425
+  ],
+  [
+   30.36590303,
+   -97.71667606,
+   322991
+  ],
+  [
+   30.29891081,
+   -97.70503445,
+   238172
+  ],
+  [
+   30.25590674,
+   -97.6970301,
+   180755
+  ],
+  [
+   30.27214752,
+   -97.75815695,
+   420400
+  ],
+  [
+   30.32243698,
+   -97.68416683,
+   99458
+  ],
+  [
+   30.28651026,
+   -97.66778898,
+   91765
+  ],
+  [
+   30.39864014,
+   -97.6696036,
+   79564
+  ],
+  [
+   30.20528475,
+   -97.75694067,
+   43092
+  ],
+  [
+   30.29651326,
+   -97.63518363,
+   151532
+  ],
+  [
+   30.31595142,
+   -97.75388443,
+   4854
+  ],
+  [
+   30.20445315,
+   -97.73064343,
+   4583
+  ],
+  [
+   30.24410742,
+   -97.84454025,
+   1658
+  ]
+ ],
+ "heroZoom": 5
+}

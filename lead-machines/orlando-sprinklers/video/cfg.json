@@ -1,0 +1,169 @@
+{
+ "top": "ORLANDO \u00b7 NEW BUILDINGS \u00b7 PLAN REVIEW",
+ "hook": "Sprinkler contractors in Orlando:<br><em>14 new buildings</em> have no sprinkler permit yet.",
+ "turn": "<em>$323 million</em> of buildings. Still in plan review.",
+ "turnSub": "No sprinkler permit on file. Yet.",
+ "funnel": [
+  [
+   "New-building permits read",
+   736,
+   false
+  ],
+  [
+   "Sprinkler permit already filed",
+   237,
+   true
+  ],
+  [
+   "Houses, sheds, small jobs",
+   367,
+   true
+  ],
+  [
+   "Public + closed",
+   105,
+   true
+  ],
+  [
+   "Buildings left",
+   14,
+   false
+  ],
+  [
+   "Still in plan review",
+   14,
+   false
+  ]
+ ],
+ "proofLine": "Every big job files here first. <em>Fire permit: none.</em>",
+ "record": {
+  "source": "data.cityoforlando.net \u00b7 Permit Applications",
+  "cols": [
+   "Project",
+   "Est. cost",
+   "Stage",
+   "Fire permit"
+  ],
+  "rows": [
+   [
+    "Embrey Minnesota",
+    "$55.8M",
+    "In review",
+    "none"
+   ],
+   [
+    "Siemens Energy - Orlan",
+    "$51.2M",
+    "In review",
+    "none"
+   ],
+   [
+    "Gz Tower Orlando",
+    "$50.0M",
+    "In review",
+    "none"
+   ],
+   [
+    "Sunbridge Parcel 9 Dis",
+    "$47.4M",
+    "In review",
+    "none"
+   ],
+   [
+    "Sunpark Industrial Bui",
+    "$31.8M",
+    "In review",
+    "none"
+   ],
+   [
+    "Aipo T50 & T51",
+    "$30.4M",
+    "In review",
+    "none"
+   ],
+   [
+    "Sunpark Industrial Bui",
+    "$15.0M",
+    "In review",
+    "none"
+   ]
+  ],
+  "hl": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ "hero": {
+  "lat": "",
+  "lon": "",
+  "title": "Embrey Minnesota<br><span style='font-size:34px'>1955 Minnesota Ave</span>",
+  "kv": [
+   [
+    "ESTIMATED COST",
+    "$55.8M"
+   ],
+   [
+    "SIZE",
+    "325,798 sq ft"
+   ],
+   [
+    "STAGE",
+    "In plan review since Nov 18"
+   ],
+   [
+    "SPRINKLER PERMIT",
+    "None filed"
+   ]
+  ]
+ },
+ "list": {
+  "title": "The Sprinkler List \u00b7 Orlando",
+  "sub": "Mon 7:00 AM \u00b7 14 buildings \u00b7 $323.4M",
+  "items": [
+   [
+    "Embrey Minnesota",
+    "$55.8M \u00b7 325,798 sq ft \u00b7  Calvary Assembly Of G"
+   ],
+   [
+    "Siemens Energy - Orlando Offic",
+    "$51.2M \u00b7 290,358 sq ft \u00b7  Ln Towncenter Iii Llc"
+   ],
+   [
+    "Gz Tower Orlando",
+    "$50.0M \u00b7 234,405 sq ft \u00b7  Gz Universal Develope"
+   ],
+   [
+    "Sunbridge Parcel 9 Distributio",
+    "$47.4M \u00b7 200,000 sq ft \u00b7  Land Reserve Inc"
+   ],
+   [
+    "Sunpark Industrial Building B",
+    "$31.8M \u00b7 526,933 sq ft \u00b7  Land Reserve Inc"
+   ],
+   [
+    "Aipo T50 & T51",
+    "$30.4M \u00b7 483,660 sq ft \u00b7  Gamma Properties Llc"
+   ]
+  ]
+ },
+ "closer": "Buildings this size need sprinklers.<div style='margin-top:40px;color:#f5a524'>Somebody's going to install them.</div>",
+ "ctaWho": "Sprinkler contractors in Orlando:",
+ "keyword": "SPRINKLER",
+ "caps": [
+  "14 BUILDINGS \u00b7 NO SPRINKLERS YET",
+  "$323M IN PLAN REVIEW",
+  "736 READ \u2192 14 KEPT",
+  "THE CITY FILE TELLS YOU FIRST",
+  "$55.8M \u00b7 NO SPRINKLER PERMIT",
+  "THE LIST, EVERY MORNING",
+  "SOMEBODY'S INSTALLING THEM",
+  "COMMENT \"SPRINKLER\""
+ ],
+ "points": [],
+ "heroZoom": 5
+}

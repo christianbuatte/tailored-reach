@@ -1,0 +1,89 @@
+{
+  "slug": "mesa-warehouse-fitouts",
+  "name": "Mesa Warehouse Fit-Outs",
+  "city": "Mesa, AZ",
+  "status": "running",
+  "sells_to": [
+    "Pallet racking and material handling dealers",
+    "Forklift dealers",
+    "Dock door and leveler installers",
+    "Industrial security and fencing",
+    "Warehouse lighting"
+  ],
+  "trigger": "A City of Mesa commercial permit for a new warehouse or a warehouse tenant build-out, issued and still under construction.",
+  "source": {
+    "name": "City of Mesa Building Permits",
+    "url": "https://citydata.mesaaz.gov/d/dzpk-hxfb",
+    "refresh": "daily"
+  },
+  "what_you_get": [
+    "Address and square feet",
+    "New building or tenant build-out",
+    "Issue date",
+    "Contractor, phone and email when on the permit",
+    "A/B/C grade by size"
+  ],
+  "last_run": {
+    "date": "2026-12-12",
+    "permits_read": 1446,
+    "jobs_kept": 48,
+    "total_sqft": 5974826,
+    "contractors": 35,
+    "with_phone": 34
+  },
+  "headline": "48 Mesa warehouses being fitted out, almost 6 million sq ft",
+  "video": "video/mesa_warehouse_fitouts.mp4",
+  "poster": "video/poster.jpg",
+  "keyword": "RACK",
+  "sample_leads": [
+    {
+      "address": "9560 E Pecos Rd",
+      "kind": "Tenant build-out",
+      "sqft": 959266,
+      "issued": "2026-04-09",
+      "contractor": "Fcl Builders Arizona Llc",
+      "contact": "on file",
+      "grade": "A"
+    },
+    {
+      "address": "8016 E Pecos Rd",
+      "kind": "Tenant build-out",
+      "sqft": 533835,
+      "issued": "2026-04-29",
+      "contractor": "Big D Construction",
+      "contact": "on file",
+      "grade": "A"
+    },
+    {
+      "address": "7236 E Warner Rd",
+      "kind": "Tenant build-out",
+      "sqft": 373931,
+      "issued": "2026-04-21",
+      "contractor": "Cleanspace",
+      "contact": "",
+      "grade": "A"
+    },
+    {
+      "address": "8142 E Pecos Rd",
+      "kind": "Tenant build-out",
+      "sqft": 297740,
+      "issued": "2026-05-11",
+      "contractor": "Alcorn",
+      "contact": "",
+      "grade": "A"
+    },
+    {
+      "address": "7244 E Warner Rd 101",
+      "kind": "Tenant build-out",
+      "sqft": 271648,
+      "issued": "2026-07-28",
+      "contractor": "Bjerk Buildings Inc",
+      "contact": "on file",
+      "grade": "A"
+    }
+  ],
+  "limits": [
+    "The permit names the contractor, not the tenant; the tenant's racking buyer comes from the GC or the landlord.",
+    "Some build-outs are mostly office space."
+  ]
+}
