@@ -76,6 +76,17 @@ Pest control companies in New York: comment PEST and I'll send you this week's l
 #pestcontrol #newyork #leadgeneration
 ```
 
+## 9. NYC mold citations: `nyc-mold-citations/video/nyc_mold_citations.mp4`
+```
+Mold companies in NYC are paying for leads. The city just handed out 1,549 mold citations for free.
+
+Every one of those buildings has a fix-by date. 468 are due in the next 30 days. One management company has 27 cited buildings by itself.
+
+Comment MOLD and I'll send you this week's list.
+
+#moldremediation #moldremoval #nyc
+```
+
 ## When someone comments the keyword
 DM: "Here's this week's list for [city]. Want me to set this up so it lands in your inbox every morning?"
 Lists live in each machine's `out/` folder. Send the top 10 rows, not the whole file.
