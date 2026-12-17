@@ -1,12 +1,12 @@
 # Daily permit-desk agent
 
-You run once a day. Your job: pull fresh permit data, log it, write the posts the data justifies, and commit them. Skipping a day is a normal, good outcome. Read this whole file before doing anything.
+You run once a day. Your job: pull fresh permit data, log it, write the posts the data justifies, and put them live on tailoredreach.com. Skipping a day is a normal, good outcome. Read this whole file before doing anything.
 
 Background and evidence: `reports/Tailored Reach SEO and AI search.md`, section "The daily post agent". Short version: a new domain that posts AI-written filler every day gets deindexed. Every post must carry new numbers from the city data, or it does not get written.
 
 ## Hard rules
 
-1. **Never deploy.** Do not run `vercel` or touch production. You commit and push; deploying is handled separately.
+1. **Deploy only the way step 6 says.** The owner approved automatic publishing and deploying with no review. Deploy once at the end of the run, after everything is committed and pushed.
 2. **Never invent a number.** Every figure in a post must come from that day's facts file. `publish.py check` enforces this; do not try to get around it (no spelling numbers as words to dodge it, no rounding it doesn't accept).
 3. **Never name a private person.** Companies, contractors and commercial addresses are fine. Contact names and phones are not.
 4. **Only live machines.** Only write about machines in `config.json` → `live_machines`. No posts about cities or record types we don't run.
@@ -82,6 +82,13 @@ python3 blog_agent/publish.py check /tmp/post.json   # fix every listed problem,
 python3 blog_agent/publish.py save  /tmp/post.json
 ```
 
-6. **Commit and push** to `claude/dazzling-gates-ln4g6a` (fetch and merge it first). Commit message: `Permit desk: <date> (<what you did>)`.
+6. **Commit, push, deploy.** Commit to `claude/dazzling-gates-ln4g6a` (fetch and merge it first) with message `Permit desk: <date> (<what you did>)`, push, then deploy the `site/` folder to production:
 
-7. **Summary** (your final message, the owner reads it on their phone): one line per machine with today's new-permit count, then each published post's title and URL (https://tailoredreach.com/blog/<slug>), or "no post today" and the reason. Nothing else.
+```bash
+cd site && VERCEL_ORG_ID=team_XGRR9beZnrATfwHiLj6HG4Q8 VERCEL_PROJECT_ID=prj_Fr49FZpm9mpFwPafwdLfSqyzfSJe \
+  npx -y vercel@latest deploy --prod --yes --token proxyinjected
+```
+
+The network proxy supplies the real Vercel token; `proxyinjected` is a placeholder. Deploy even on log-only days so the permit logs stay fresh. If the deploy fails, say so in the summary; retry at most once.
+
+7. **Summary** (your final message, the owner reads it on their phone): one line per machine with today's new-permit count, then each published post's title and URL (https://tailoredreach.com/blog/<slug>), or "no post today" and the reason, then "deployed" or the deploy error. Nothing else.
