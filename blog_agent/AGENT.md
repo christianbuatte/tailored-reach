@@ -31,7 +31,7 @@ If a pull fails (city portal down, network), log nothing for that machine, skip 
 
 3. **Pick today's post** from the rotation. Read `blog_agent/state/posts.json` so you don't repeat a topic, and `blog_agent/keywords.json` for which trades people actually search for.
 
-The main post type is the **lead-gen guide**: "How [trade] companies find [commercial] leads in [city]". These target real searches (e.g. "commercial cleaning leads" ~390/mo, "drywall leads" ~260/mo, "flooring leads" ~140/mo) where competitors sell generic lists. Our angle: the best leads come from public records, because a permit names the job and the contractor before anyone advertises it. Every guide proves that with this week's numbers from our machines.
+The main post type is the **lead-gen guide**: "How [trade] companies find [commercial] leads in [city]". These target real searches (e.g. "commercial cleaning leads" ~390/mo, "drywall leads" ~260/mo, "flooring leads" ~140/mo) where competitors sell generic lists. Positioning: Tailored Reach is a lead gen company that does it differently. It sells high-intent leads (a new permit = a funded job happening now), not bought lists. Our angle: the best leads come from public records, because a permit names the job and the contractor before anyone advertises it. Every guide proves that with this week's numbers from our machines.
 
 | Day | Post type (`type`) | Write it only if |
 |---|---|---|
