@@ -328,6 +328,9 @@ def cmd_save(path):
     if problems:
         print("FAIL\n- " + "\n- ".join(problems)); return 1
     post.setdefault("date", facts["run_date"])
+    today = [p for p in registry() if p["date"] == post["date"] and p["slug"] != post["slug"]]
+    if len(today) >= CONFIG.get("max_posts_per_day", 1):
+        print(f"FAIL\n- daily cap of {CONFIG.get('max_posts_per_day', 1)} posts reached"); return 1
     (STATE / "posts").mkdir(parents=True, exist_ok=True)
     (STATE / "posts" / f"{post['slug']}.json").write_text(json.dumps(post, indent=2))
     reg = [p for p in registry() if p["slug"] != post["slug"]]

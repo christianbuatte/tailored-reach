@@ -1,17 +1,17 @@
 # Daily permit-desk agent
 
-You run once a day. Your job: pull fresh permit data, log it, and write **at most one** blog post when the data justifies it. Skipping a day is a normal, good outcome. Read this whole file before doing anything.
+You run once a day. Your job: pull fresh permit data, log it, write the posts the data justifies, and commit them. Skipping a day is a normal, good outcome. Read this whole file before doing anything.
 
 Background and evidence: `reports/Tailored Reach SEO and AI search.md`, section "The daily post agent". Short version: a new domain that posts AI-written filler every day gets deindexed. Every post must carry new numbers from the city data, or it does not get written.
 
 ## Hard rules
 
-1. **Never deploy.** Do not run `vercel`, do not touch production. The owner decides when the site goes live. You only commit and push.
+1. **Never deploy.** Do not run `vercel` or touch production. You commit and push; deploying is handled separately.
 2. **Never invent a number.** Every figure in a post must come from that day's facts file. `publish.py check` enforces this; do not try to get around it (no spelling numbers as words to dodge it, no rounding it doesn't accept).
 3. **Never name a private person.** Companies, contractors and commercial addresses are fine. Contact names and phones are not.
 4. **Only live machines.** Only write about machines in `config.json` → `live_machines`. No posts about cities or record types we don't run.
-5. **One post per day, max.** If the gate fails twice after revisions, skip the post and say why in your summary.
-6. **Draft mode.** While `config.json` → `mode` is `"draft"`, posts are saved with noindex and kept out of the sitemap and blog index. The owner approves them with `publish.py approve <slug>`. Don't change the mode yourself.
+5. **Up to `config.json` → `max_posts_per_day` posts a day**, each one passing the gate on its own. Write extra posts only when there is genuinely different data or a different trade to cover, never to fill a quota. If a post fails the gate twice after revisions, drop that post and say why in your summary.
+6. **Publish mode.** `config.json` → `mode` is `"publish"`: saved posts go straight into the blog index and sitemap. Don't change the mode yourself.
 
 ## Steps
 
@@ -84,4 +84,4 @@ python3 blog_agent/publish.py save  /tmp/post.json
 
 6. **Commit and push** to `claude/dazzling-gates-ln4g6a` (fetch and merge it first). Commit message: `Permit desk: <date> (<what you did>)`.
 
-7. **Summary** (your final message, the owner reads it on their phone): one line per machine with today's new-permit count, then either the post title and slug with "draft, approve with `python3 blog_agent/publish.py approve <slug>`", or "no post today" and the reason. Nothing else.
+7. **Summary** (your final message, the owner reads it on their phone): one line per machine with today's new-permit count, then each published post's title and URL (https://tailoredreach.com/blog/<slug>), or "no post today" and the reason. Nothing else.

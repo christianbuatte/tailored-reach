@@ -1,8 +1,12 @@
 {
-  "mode": "draft",
-  "live_machines": ["austin-office-floors", "la-office-floors"],
+  "mode": "publish",
+  "live_machines": [
+    "austin-office-floors",
+    "la-office-floors"
+  ],
   "min_specific_figures": 5,
   "max_duplicate_sentence_share": 0.4,
   "min_words": 350,
-  "contact_email": "christian@tailoredreach.com"
+  "contact_email": "christian@tailoredreach.com",
+  "max_posts_per_day": 3
 }
