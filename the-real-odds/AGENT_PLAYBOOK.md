@@ -66,7 +66,7 @@ How to cut Shorts:
 4. **Text on screen does the hook too.** A 2-line plain-English claim on top, readable with the sound off.
 5. **End on the punchline, not a goodbye.** Cut right after the payoff so it loops cleanly. Replays count as views.
 6. **A new visual every 2–3 seconds.** Faster than long-form.
-7. **Narrator fast.** Speed the voice up (~1.12x or more).
+7. **Narrator fast.** Speed the voice up 1.25x (atempo=1.25); the user asked for faster than 1.12.
 8. **Titles are the claim**, not a label: "Your Ladder Is Deadlier Than a Plane", not "Ladder Statistics".
 9. **One a day at a fixed time** (noon ET). The full video goes in the description.
 10. **Judge after 48 hours, by swipe-away rate and views.** Make more of what wins, and drop topics that lose twice.
