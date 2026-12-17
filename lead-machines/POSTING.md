@@ -87,6 +87,17 @@ Comment MOLD and I'll send you this week's list.
 #moldremediation #moldremoval #nyc
 ```
 
+## 10. NYC restoration (fire + water): `nyc-restoration/video/nyc_restoration.mp4`
+```
+Restoration companies chase scanners all night. The city already lists every building it emptied after a fire.
+
+54 NYC buildings in the last 30 days, 184 apartments. Plus 3,012 buildings cited for leaks. Address, units and who manages the building.
+
+Comment RESTORE and I'll send you this week's list.
+
+#restoration #waterdamage #nyc
+```
+
 ## When someone comments the keyword
 DM: "Here's this week's list for [city]. Want me to set this up so it lands in your inbox every morning?"
 Lists live in each machine's `out/` folder. Send the top 10 rows, not the whole file.
