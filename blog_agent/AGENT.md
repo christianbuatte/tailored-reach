@@ -29,19 +29,27 @@ python3 blog_agent/publish.py log blog_agent/state/facts/la-office-floors-$(date
 
 If a pull fails (city portal down, network), log nothing for that machine, skip its post, and report it.
 
-3. **Pick today's post** from the rotation. Read `blog_agent/state/posts.json` to see what's already been written so you don't repeat a topic.
+3. **Pick today's post** from the rotation. Read `blog_agent/state/posts.json` so you don't repeat a topic, and `blog_agent/keywords.json` for which trades people actually search for.
 
-| Day | Post type (`type`) | Machine | Write it only if |
-|---|---|---|---|
-| Mon | `weekly-recap` | austin-office-floors | `last_7_days.permits` ≥ 5 |
-| Tue | `spotlight` | whichever machine had the largest new permit this week | that permit is ≥ 20,000 sq ft (Austin) or ≥ $1,000,000 (LA) and hasn't been spotlighted |
-| Wed | `playbook` | either | rotate trades: office furniture dealers → commercial movers → AV/low-voltage → (fire sprinkler, once that machine is live). Uses `last_30_days`. |
-| Thu | `weekly-recap` | la-office-floors | `last_7_days.permits` ≥ 5 |
-| Fri | `method` | either | you noticed something real in the data (lag, missing fields, a permit class change). Otherwise skip. |
-| Sat, Sun | none | | log only |
-| 1st of month | `monthly` | each machine, alternate months | always, uses `last_30_days` vs `prior_30_days` |
+The main post type is the **lead-gen guide**: "How [trade] companies find [commercial] leads in [city]". These target real searches (e.g. "commercial cleaning leads" ~390/mo, "drywall leads" ~260/mo, "flooring leads" ~140/mo) where competitors sell generic lists. Our angle: the best leads come from public records, because a permit names the job and the contractor before anyone advertises it. Every guide proves that with this week's numbers from our machines.
 
-If today's slot doesn't qualify, you may write a `monthly`-style 30-day post instead only if no post for that machine exists in the last 14 days. Otherwise skip.
+| Day | Post type (`type`) | Write it only if |
+|---|---|---|
+| Mon | `weekly-recap`, Austin | `last_7_days.permits` ≥ 5; otherwise write a `lead-gen-guide` |
+| Tue | `lead-gen-guide` | always, next trade in `keywords.json` → `lead_gen_guides` order, skipping trades with empty `machines` |
+| Wed | `spotlight` | the largest new permit this week is ≥ 20,000 sq ft (Austin) or ≥ $1,000,000 (LA) and hasn't been spotlighted; otherwise `lead-gen-guide` |
+| Thu | `weekly-recap`, LA | `last_7_days.permits` ≥ 5; otherwise `lead-gen-guide` |
+| Fri | `lead-gen-guide` | always, next trade in order |
+| Sat, Sun | none | log only |
+| 1st of month | `monthly` | each machine, alternate months |
+
+A trade gets one guide per city. When every trade has a guide for both cities, update the oldest guide with fresh numbers instead (same slug, re-save) rather than writing a near-copy.
+
+**Lead-gen guide rules:**
+- Slug and title pattern: `commercial-cleaning-leads-austin` / "How commercial cleaning companies find new office clients in Austin (Dec 2026 data)". Put the trade's main search phrase from `keywords.json` in the title or first sentence, naturally.
+- `trade` field = the trade's key in `keywords.json`. `table` = `last_30_days`.
+- Structure: (1) the answer: where this trade's best commercial leads come from, with this month's count from our data; (2) why the usual sources (bought lists, lead marketplaces, cold-calling directories) reach buyers late or reach no one; (3) which public records signal a job for this trade, and when in the timeline; (4) what our data shows right now for that city: counts, size, the biggest jobs, how many named contractors; (5) how to work these leads: who to call (the GC or the tenant), when, what to say; (6) a short CTA to the machine page.
+- **Be honest about what's working.** You may say public-record signals work because they are early and they name the contractor, and show it with the numbers. Do not claim customer results, revenue, close rates or testimonials we don't have, and don't quote outside statistics unless they are in the facts file. "This is the approach" is fine; "our clients closed $2M" is not.
 
 4. **Write the post** as JSON in `/tmp/post.json`:
 

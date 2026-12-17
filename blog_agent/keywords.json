@@ -1,0 +1,18 @@
+{
+  "_source": "Google Keyword Planner via Apify (magenta_waterwheel/keyword-search-volume), US, English, pulled 2026-12-17. searchVolume = avg monthly searches; null = too few to report.",
+  "lead_gen_guides": [
+    {"trade": "commercial-cleaning", "label": "commercial cleaning and janitorial companies", "queries": {"commercial cleaning leads": 390, "janitorial leads": 90, "how to get commercial cleaning leads": 30}, "signal": "office floors being built out need a cleaning contract when the tenant moves in", "machines": ["austin-office-floors", "la-office-floors"]},
+    {"trade": "drywall", "label": "drywall and interior contractors", "queries": {"drywall leads": 260}, "signal": "tenant-improvement permits name the general contractor who hires interior subs", "machines": ["austin-office-floors", "la-office-floors"]},
+    {"trade": "flooring", "label": "commercial flooring contractors", "queries": {"flooring leads": 140, "commercial flooring leads": 10}, "signal": "every office build-out gets new flooring", "machines": ["austin-office-floors", "la-office-floors"]},
+    {"trade": "painting", "label": "commercial painting contractors", "queries": {"painting contractor leads": 70, "commercial painting leads": 30}, "signal": "office fit-outs are repainted before move-in", "machines": ["austin-office-floors", "la-office-floors"]},
+    {"trade": "electrical", "label": "electrical contractors", "queries": {"electrical contractor leads": 40}, "signal": "fit-outs re-run power and lighting; the GC on the permit picks the electrical sub", "machines": ["austin-office-floors", "la-office-floors"]},
+    {"trade": "office-furniture-dealers", "label": "office furniture dealers", "queries": {"office furniture leads": 10}, "signal": "furniture is ordered during the build-out, after the permit", "machines": ["austin-office-floors", "la-office-floors"]},
+    {"trade": "commercial-movers", "label": "commercial movers", "queries": {"commercial moving leads": 20}, "signal": "a finished build-out means a move-in date", "machines": ["austin-office-floors", "la-office-floors"]},
+    {"trade": "av-low-voltage", "label": "AV, cabling and low-voltage contractors", "queries": {"low voltage leads": 20, "low voltage contractor leads": 10}, "signal": "new office floors need data cabling, AV and access control", "machines": ["austin-office-floors", "la-office-floors"]},
+    {"trade": "signage", "label": "sign companies", "queries": {"signage leads": 10}, "signal": "new tenants need suite and lobby signage", "machines": ["austin-office-floors", "la-office-floors"]},
+    {"trade": "landscaping", "label": "commercial landscaping companies", "queries": {"landscaping leads": 260, "commercial landscaping leads": 20}, "signal": "only for new-construction machines; office fit-outs rarely change landscaping", "machines": []}
+  ],
+  "broad_queries": {"construction leads": 720, "construction project leads": 720, "lead generation for contractors": 320, "commercial construction leads": 90, "building permit data": 90, "how to find construction projects to bid on": 30, "building permit leads": 10, "permit leads": 10},
+  "city_queries": {"los angeles building permits": 720, "austin building permits": 390},
+  "no_volume": ["tenant improvement leads", "office furniture dealer leads", "fire sprinkler leads", "liquor license leads", "seismic retrofit leads", "construction leads austin", "av integrator leads", "sign company leads"]
+}
