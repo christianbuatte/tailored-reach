@@ -167,7 +167,7 @@ HEAD = """<!DOCTYPE html>
 <body>
 <nav id="nav" class="scrolled"><div class="wrap">
   <a href="/" class="logo"><i></i>Tailored Reach</a>
-  <div class="nav-links"><a href="/#machines">Machines</a><a href="/blog">Permit reports</a><a href="/#pricing">Pricing</a><a href="/#faq">FAQ</a></div>
+  <div class="nav-links"><a href="/#machines">Machines</a><a href="/blog">Lead gen guides</a><a href="/#pricing">Pricing</a><a href="/#faq">FAQ</a></div>
   <a href="/#start" class="btn btn-p">Get a machine</a>
 </div></nav>
 """
@@ -220,7 +220,7 @@ def related(post, reg):
             and (p["machine"] == post["machine"] or (post.get("trade") and p.get("trade") == post.get("trade")))][:3]
     if not same:
         return ""
-    return "<div class='pv-cols' style='grid-template-columns:1fr'><div><span class='mono'>More from the permit desk</span><ul class='pv-list'>" + \
+    return "<div class='pv-cols' style='grid-template-columns:1fr'><div><span class='mono'>More lead gen guides</span><ul class='pv-list'>" + \
         "".join(f"<li><a href='/blog/{e(p['slug'])}'>{e(p['title'])}</a></li>" for p in same) + "</ul></div></div>"
 
 
@@ -234,13 +234,13 @@ def render_post(post, facts, status, reg):
                  "author": {"@type": "Organization", "name": "Tailored Reach", "url": BASE},
                  "publisher": {"@type": "Organization", "name": "Tailored Reach", "url": BASE},
                  "mainEntityOfPage": url, "image": f"{BASE}/og.png"}) + "\n" + \
-        ld(crumbs([("Home", "/"), ("Permit reports", "/blog"), (post["title"], f"/blog/{post['slug']}")]))
+        ld(crumbs([("Home", "/"), ("Lead gen guides", "/blog"), (post["title"], f"/blog/{post['slug']}")]))
     robots = '<meta name="robots" content="noindex">\n' if status != "published" else ""
     sections = "".join(f"<h2>{e(s['heading'])}</h2>" + "".join(f"<p>{e(p)}</p>" for p in s["body"]) for s in post["sections"])
     src_name, src_url = facts["source"]
     body = f"""
 <article class="post"><div class="wrap narrow">
-  <a href="/blog" class="mono back">← Permit reports</a>
+  <a href="/blog" class="mono back">← Lead gen guides</a>
   <div class="pv-meta"><span class="st live">{e(facts['city'])}</span><span class="mono">{e(published)}</span></div>
   <h1>{e(post['title'])}</h1>
   <p class="answer">{e(post['answer'])}</p>
@@ -266,18 +266,18 @@ def render_index(reg):
                     f"<h3>{e(p['title'])}</h3><p>{e(p['description'])}</p></a>" for p in live)
     logs = "".join(f"<li><a href='/blog/log/{e(m)}'>{e(MACHINE_PAGES[m][0])}: daily permit log</a></li>" for m in CONFIG["live_machines"]
                    if (SITE / "blog" / "log" / m / "index.html").exists())
-    jsonld = ld(crumbs([("Home", "/"), ("Permit reports", "/blog")]))
+    jsonld = ld(crumbs([("Home", "/"), ("Lead gen guides", "/blog")]))
     body = f"""<section class="pv"><div class="wrap">
-  <span class="mono" style="color:var(--sig)">Permit reports</span>
-  <h1>What the city files say this week</h1>
-  <p class="lede">Counts, big jobs and who's building them, computed from public permit data for each city we run a machine in.</p>
+  <span class="mono" style="color:var(--sig)">Lead gen guides</span>
+  <h1>Lead gen guides by trade and city</h1>
+  <p class="lede">Where commercial jobs show up before anyone advertises them, and who to call. Every guide is built on this month's public permit data.</p>
   {f"<ul class='pv-list' style='margin-top:24px'>{logs}</ul>" if logs else ""}
   <div class="machines" style="margin-top:44px">{items or "<p class='lede'>First reports are on the way.</p>"}</div>
 </div></section>
 """
     (SITE / "blog").mkdir(parents=True, exist_ok=True)
     (SITE / "blog" / "index.html").write_text(
-        HEAD.format(title="Permit reports", desc="Weekly and monthly permit reports for Austin and Los Angeles office build-outs, computed from city data.",
+        HEAD.format(title="Lead gen guides", desc="Lead gen guides for commercial trades in Austin and Los Angeles, built on live public permit data.",
                     robots="", url=f"{BASE}/blog", jsonld=jsonld) + body + FOOT.format(email=CONFIG["contact_email"], year=dt.date.today().year))
 
 
@@ -287,9 +287,9 @@ def render_log(machine):
     rows = "".join(f"<tr><td>{e(x['date'])}</td><td class='num'>{fmt(x['new'])}</td><td class='num hide-sm'>{fmt(x['new_sqft'])}</td>"
                    f"<td>{e(x['largest'] or '—')}</td><td class='num'>{fmt(x['last_30'])}</td></tr>" for x in entries[:90])
     url = f"{BASE}/blog/log/{machine}"
-    jsonld = ld(crumbs([("Home", "/"), ("Permit reports", "/blog"), (f"{mname} log", f"/blog/log/{machine}")]))
+    jsonld = ld(crumbs([("Home", "/"), ("Lead gen guides", "/blog"), (f"{mname} log", f"/blog/log/{machine}")]))
     body = f"""<section class="pv"><div class="wrap">
-  <a href="/blog" class="mono back">← Permit reports</a>
+  <a href="/blog" class="mono back">← Lead gen guides</a>
   <h1>{e(mname)}: daily permit log</h1>
   <p class="lede">One line a day from the city file. New qualifying permits, their square footage, the biggest new job and the rolling 30-day count. Updated {e(entries[0]['date'] if entries else '')}.</p>
   <div class="table" style="margin-top:34px"><table><thead><tr><th>Date</th><th>New permits</th><th class="hide-sm">New sq ft</th><th>Largest new job</th><th>Last 30 days</th></tr></thead><tbody>{rows}</tbody></table></div>
