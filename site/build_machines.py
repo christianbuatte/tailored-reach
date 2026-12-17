@@ -8,6 +8,7 @@ rewrites the machine cards on the homepage between the MACHINES markers.
 Run it after lead-machines/build_catalog.py. Nothing is hard-coded per machine.
 """
 import html, json, os, re, shutil, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 SITE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(SITE, "..", "lead-machines")
@@ -182,10 +183,8 @@ def main():
     cards = "".join(card(m) for m in sorted(cat, key=lambda m: not is_live(m)))
     s = re.sub(r"(<!-- MACHINES:START -->\n).*?(\s*<!-- MACHINES:END -->)", lambda x: x.group(1) + cards + x.group(2).lstrip("\n").rjust(0), s, flags=re.S)
     open(idx, "w").write(s)
-    urls = ["/"] + [f"/machines/{m['slug']}" for m in cat]
-    open(os.path.join(SITE, "sitemap.xml"), "w").write(
-        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"  <url><loc>https://tailoredreach.com{u}</loc></url>\n" for u in urls) + "</urlset>\n")
+    import make_sitemap
+    make_sitemap.main()
     print(len(cat), "machines")
 
 

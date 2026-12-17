@@ -1,0 +1,41 @@
+{
+  "slug": "austin-office-build-outs-nov-17-to-dec-17-2026",
+  "type": "monthly",
+  "machine": "austin-office-floors",
+  "facts": "blog_agent/state/facts/austin-office-floors-2026-12-17.json",
+  "table": "last_30_days",
+  "trade": "office-furniture-dealers",
+  "title": "Austin office build-outs, Nov 17 to Dec 17, 2026: 22 permits, 229,671 sq ft",
+  "description": "Austin issued 22 office fit-out permits in the last 30 days, totalling 229,671 sq ft. Here is where they are, who is building them and what that means for furniture dealers.",
+  "answer": "Austin issued 22 office fit-out permits between Nov 17 and Dec 17, 2026, covering 229,671 sq ft. That is 12% fewer permits than the 30 days before, and 42% less floor space, so the jobs that are out there are smaller. The median job is 8,845 sq ft.",
+  "sections": [
+    {
+      "heading": "Fewer jobs, and smaller ones",
+      "body": [
+        "The count barely moved, but the square footage fell by 42%. In practice that means fewer full-floor moves and more single-suite refreshes. A dealer quoting this month is more likely to be pricing one suite than a whole floor.",
+        "The biggest permit in the window is 3001 Oak Springs Dr at 38,995 sq ft, issued Nov 24 to Pavillion Construction TX. That is the one job this month big enough to justify a full furniture, cabling and move package."
+      ]
+    },
+    {
+      "heading": "Who is building them",
+      "body": [
+        "No contractor dominates. C Brooks Construction, S.Watts Group and The Burt Group each pulled 2 permits; everyone else pulled one. For a vendor that means the relationship to build is with a long list of mid-size general contractors, not one or two big ones.",
+        "2 buildings have more than one floor under way at the same time. Those are worth a call first, because one conversation can cover several floors."
+      ]
+    },
+    {
+      "heading": "What this week looks like",
+      "body": [
+        "The last 7 days produced 3 permits and 17,204 sq ft, the same count as the week before. The largest is 3500 S SH 130 at 9,762 sq ft, with RE Crawford Construction as the contractor.",
+        "A slow December is normal. Permits filed now are mostly for move-ins in late winter and spring, which is when the furniture order actually gets placed."
+      ]
+    },
+    {
+      "heading": "How to use this",
+      "body": [
+        "Most of these jobs were issued in the last few weeks, and the contractor is named on every one. Furniture and AV vendors usually get picked during the build-out, not before the permit. That makes the weeks after the permit issues the window to reach the contractor or the tenant."
+      ]
+    }
+  ],
+  "date": "2026-12-17"
+}
