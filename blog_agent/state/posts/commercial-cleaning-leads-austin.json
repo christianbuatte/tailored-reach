@@ -1,0 +1,52 @@
+{
+  "slug": "commercial-cleaning-leads-austin",
+  "type": "lead-gen-guide",
+  "machine": "austin-office-floors",
+  "facts": "blog_agent/state/facts/austin-office-floors-2026-12-19.json",
+  "table": "last_30_days",
+  "trade": "commercial-cleaning",
+  "title": "How to get commercial cleaning contracts in Austin: 21 office build-outs this month (Dec 2026 data)",
+  "description": "Austin issued 21 office build-out permits between Nov 19 and Dec 19, 2026, covering 222,082 sq ft. Every one is an office that will need a cleaning contract when the tenant moves in. Here is where they are and who to call.",
+  "answer": "The earliest public sign of a new commercial cleaning contract in Austin is an office build-out permit: it names the address, the size of the space and the contractor weeks before the tenant moves in. Between Nov 19 and Dec 19, 2026, Austin issued 21 of them, covering 222,082 sq ft, with a median job of 9,705 sq ft.",
+  "sections": [
+    {
+      "heading": "Where new cleaning contracts actually start",
+      "body": [
+        "A cleaning contract for an office usually gets decided in the last few weeks of a build-out. The tenant is picking furniture, setting up internet and lining up who will clean the place on day one. If you call after they move in, you are asking them to fire someone. If you call before, you are the first option.",
+        "The build-out permit is the public record of that moment. In Austin it lists the street address, the square footage, the floor and the general contractor. That is enough to know which building, how big the job is and roughly when the space will be ready."
+      ]
+    },
+    {
+      "heading": "Why bought lists and lead sites get there late",
+      "body": [
+        "Most commercial cleaning leads you can buy are lists of businesses that already exist, already have a cleaner and have no reason to switch this month. Lead marketplaces sell the same request to several companies at once, so you are racing four other bids on price.",
+        "Neither one tells you a space is about to open. A permit does, and it is free public data. The catch is that it is buried in a city portal next to fence repairs and water heaters. Out of 889 Austin permit records our machine read for this window, it kept 89 as real office build-outs. The rest were noise."
+      ]
+    },
+    {
+      "heading": "What Austin looks like right now",
+      "body": [
+        "In the last 30 days Austin issued 21 office build-out permits across 21 buildings, for 222,082 sq ft. The 30 days before that had 25 permits and 401,421 sq ft. So the count is down 16% and the floor space is down 45%. Fewer large floors, more single suites.",
+        "Smaller jobs are not bad news for a cleaning company. A 9,705 sq ft suite is a realistic first contract for a local crew, and the tenant is usually a firm without a facilities department, so the office manager makes the call.",
+        "Downtown still leads. ZIP 78701 had 6 of the 21 permits this month and 23 of the 89 over the last four months. Over those four months Austin permitted 1,182,901 sq ft of office build-outs in 67 buildings.",
+        "The largest job this month is 38,995 sq ft at 3001 Oak Springs Dr, permitted Nov 24 with Pavillion Construction TX, LLC as the contractor. A space that size often needs nightly service and day porters, which is a different bid from a suite."
+      ]
+    },
+    {
+      "heading": "How to work a permit lead",
+      "body": [
+        "Start with the general contractor. They know the move-in date and who the tenant contact is, and they talk to the same handful of vendors on every job. Novo Construction pulled 12 of the 89 permits in the last four months. Being the cleaner a busy GC recommends is worth more than any single lead.",
+        "Then find the tenant. The building manager or leasing agent at the address can usually tell you who is moving in. Ask for the office manager, not the CEO.",
+        "Time the call. Two to four weeks before move-in is about right. Earlier and nobody is thinking about cleaning yet; later and they already said yes to someone. The permit date gives you a starting point and the GC gives you the rest.",
+        "Keep the pitch specific: you saw the build-out at their address, you clean offices of that size nearby, and you can start the week they move in. Offer a post-construction clean as a foot in the door. Construction dust is the first problem a new tenant has."
+      ]
+    },
+    {
+      "heading": "Get these leads every morning",
+      "body": [
+        "Our Austin office floors machine pulls the city permits daily, drops the junk and keeps the build-outs with the address, size, floor and contractor. You get the new ones each morning instead of searching the portal yourself."
+      ]
+    }
+  ],
+  "date": "2026-12-19"
+}
