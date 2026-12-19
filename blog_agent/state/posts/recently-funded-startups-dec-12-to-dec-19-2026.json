@@ -1,0 +1,51 @@
+{
+  "slug": "recently-funded-startups-dec-12-to-dec-19-2026",
+  "type": "weekly-recap",
+  "machine": "sec-new-funding",
+  "facts": "blog_agent/state/facts/sec-new-funding-2026-12-19.json",
+  "table": "last_7_days",
+  "trade": "staffing-agencies",
+  "title": "Recently funded startups, Dec 12 to Dec 19, 2026: 180 US companies reported $1.41B raised (SEC Form D)",
+  "description": "180 US operating companies filed new SEC Form D notices between Dec 12 and Dec 19, 2026, reporting $1,413,896,687 raised. Here is who raised, where they are and who should call them this week.",
+  "answer": "Between Dec 12 and Dec 19, 2026, 180 US operating companies filed new SEC Form D notices reporting $1,413,896,687 raised. The median raise was $500,000, 78 companies raised $1M or more and 21 raised $10M or more. California led with 39 companies, and the biggest raise was Overland AI in Seattle at $199,999,985.",
+  "sections": [
+    {
+      "heading": "Where this list comes from",
+      "body": [
+        "When a US company sells shares or notes in a private round, it files a Form D with the SEC, usually within about two weeks of the first sale. The filing is public. It names the company, its address, its industry, how much it has sold and the executives and directors behind it.",
+        "Most of the thousands of Form D filings each month are investment funds, real estate partnerships and trusts. Those are not companies about to hire anyone. Our machine read 3,703 new filings over the last month and kept 747 US operating companies that reported money raised, one row per company."
+      ]
+    },
+    {
+      "heading": "This week in numbers",
+      "body": [
+        "180 companies filed this week, up 12% from 160 the week before. Together they reported $1,413,896,687 raised.",
+        "The median raise was $500,000. That is the real shape of this list: lots of seed and early rounds, plus a few large ones. 78 companies raised $1M or more and 21 raised $10M or more.",
+        "California had 39 companies, New York 14, Texas 14 and Florida 14. By city, New York had 10 and San Francisco 9. Software and other technology companies made up 68 of the 180, and health care 21."
+      ]
+    },
+    {
+      "heading": "The biggest raises",
+      "body": [
+        "Overland AI in Seattle reported $199,999,985 sold, the largest of the week. The week before, SignSplit in New York reported $400M.",
+        "Large rounds get press coverage, so every recruiter and vendor sees them. The better leads are usually the $1M to $10M rounds nobody writes about: the company has just enough money to hire its first real team and set up the basics, and no one else is calling yet."
+      ]
+    },
+    {
+      "heading": "Who should call these companies, and when",
+      "body": [
+        "Staffing agencies and recruiters: a company that just closed a round has a hiring plan before it has job posts. Call in the first two weeks after the filing and ask which roles the round is paying for.",
+        "Payroll, PEO and benefits: a seed company often runs payroll on a spreadsheet or a starter tool. A new round is when they move to something real, because investors ask.",
+        "IT and managed services: new hires need laptops, accounts and security set up. Office brokers and furniture dealers: companies that raised several million start looking for space.",
+        "Lead with the filing, not a generic pitch. You saw they raised, you know roughly how much and what they do, and you help companies at exactly that stage."
+      ]
+    },
+    {
+      "heading": "Get the new filings every morning",
+      "body": [
+        "Our New Funding Rounds machine pulls SEC Form D filings every day, drops funds, trusts and real estate vehicles, and sends you each operating company with the amount, industry, location and the people named on the filing."
+      ]
+    }
+  ],
+  "date": "2026-12-19"
+}

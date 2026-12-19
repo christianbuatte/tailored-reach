@@ -1,0 +1,554 @@
+{
+  "machine": "sec-new-funding",
+  "city": "United States",
+  "record": "Form D filings from operating companies",
+  "run_date": "2026-12-19",
+  "source": [
+    "SEC EDGAR Form D filings",
+    "https://efts.sec.gov/LATEST/search-index?forms=D"
+  ],
+  "pipeline": {
+    "read": 3703,
+    "kept": 747
+  },
+  "kind": "formd",
+  "sample_cols": [
+    "Company",
+    "Industry",
+    "City",
+    "Raised",
+    "Filed"
+  ],
+  "samples_title": "Largest raises in the current pull",
+  "method": "new Form D notices (not amendments) from operating companies that reported money raised. Hedge, private equity, venture and real estate funds are left out.",
+  "cta": [
+    "Get the full funding list",
+    "Every company that just raised, with industry, location, amount and the people named on the filing, delivered daily."
+  ],
+  "last_7_days": {
+    "from": "2026-12-12",
+    "to": "2026-12-19",
+    "count": 180,
+    "permits": 180,
+    "total_raised": 1413896687,
+    "median_raised": 500000,
+    "over_1m": 78,
+    "over_10m": 21,
+    "top_states": [
+      [
+        "CA",
+        39
+      ],
+      [
+        "NY",
+        14
+      ],
+      [
+        "TX",
+        14
+      ],
+      [
+        "FL",
+        14
+      ],
+      [
+        "CO",
+        9
+      ]
+    ],
+    "top_cities": [
+      [
+        "New York, NY",
+        10
+      ],
+      [
+        "San Francisco, CA",
+        9
+      ],
+      [
+        "Seattle, WA",
+        4
+      ],
+      [
+        "Dover, DE",
+        4
+      ],
+      [
+        "Las Vegas, NV",
+        3
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        68
+      ],
+      [
+        "Other",
+        40
+      ],
+      [
+        "Other Health Care",
+        21
+      ],
+      [
+        "Manufacturing",
+        8
+      ],
+      [
+        "Biotechnology",
+        7
+      ]
+    ],
+    "largest": {
+      "company": "OVERLAND AI INC.",
+      "raised": 199999985,
+      "city": "Seattle",
+      "state": "WA",
+      "industry": "Other Technology",
+      "date": "2026-12-16"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        180
+      ],
+      [
+        "Total raised",
+        "$1,413,896,687"
+      ],
+      [
+        "Median raise",
+        "$500,000"
+      ],
+      [
+        "Raised $1M or more",
+        78
+      ],
+      [
+        "Raised $10M or more",
+        21
+      ],
+      [
+        "Top states",
+        "CA (39), NY (14), TX (14)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (68), Other (40), Other Health Care (21)"
+      ]
+    ],
+    "log": {
+      "new": 180,
+      "detail": "$1,413,896,687 raised",
+      "largest": "OVERLAND AI INC. ($199,999,985, Seattle, WA)"
+    }
+  },
+  "prior_7_days": {
+    "from": "2026-12-05",
+    "to": "2026-12-11",
+    "count": 160,
+    "permits": 160,
+    "total_raised": 1920881523,
+    "median_raised": 999525,
+    "over_1m": 80,
+    "over_10m": 30,
+    "top_states": [
+      [
+        "CA",
+        40
+      ],
+      [
+        "NY",
+        20
+      ],
+      [
+        "TX",
+        11
+      ],
+      [
+        "CO",
+        9
+      ],
+      [
+        "MI",
+        7
+      ]
+    ],
+    "top_cities": [
+      [
+        "New York, NY",
+        11
+      ],
+      [
+        "San Francisco, CA",
+        11
+      ],
+      [
+        "Austin, TX",
+        5
+      ],
+      [
+        "Los Angeles, CA",
+        5
+      ],
+      [
+        "San Diego, CA",
+        4
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        70
+      ],
+      [
+        "Other",
+        39
+      ],
+      [
+        "Biotechnology",
+        9
+      ],
+      [
+        "Other Health Care",
+        8
+      ],
+      [
+        "Manufacturing",
+        6
+      ]
+    ],
+    "largest": {
+      "company": "SignSplit PBC",
+      "raised": 400000000,
+      "city": "New York",
+      "state": "NY",
+      "industry": "Other Technology",
+      "date": "2026-12-10"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        160
+      ],
+      [
+        "Total raised",
+        "$1,920,881,523"
+      ],
+      [
+        "Median raise",
+        "$999,525"
+      ],
+      [
+        "Raised $1M or more",
+        80
+      ],
+      [
+        "Raised $10M or more",
+        30
+      ],
+      [
+        "Top states",
+        "CA (40), NY (20), TX (11)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (70), Other (39), Biotechnology (9)"
+      ]
+    ],
+    "log": {
+      "new": 160,
+      "detail": "$1,920,881,523 raised",
+      "largest": "SignSplit PBC ($400,000,000, New York, NY)"
+    }
+  },
+  "last_30_days": {
+    "from": "2026-11-19",
+    "to": "2026-12-19",
+    "count": 747,
+    "permits": 747,
+    "total_raised": 10306628725,
+    "median_raised": 888000,
+    "over_1m": 366,
+    "over_10m": 118,
+    "top_states": [
+      [
+        "CA",
+        164
+      ],
+      [
+        "NY",
+        64
+      ],
+      [
+        "TX",
+        62
+      ],
+      [
+        "FL",
+        33
+      ],
+      [
+        "MA",
+        32
+      ]
+    ],
+    "top_cities": [
+      [
+        "New York, NY",
+        39
+      ],
+      [
+        "San Francisco, CA",
+        34
+      ],
+      [
+        "Austin, TX",
+        20
+      ],
+      [
+        "Dover, DE",
+        14
+      ],
+      [
+        "Denver, CO",
+        12
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        294
+      ],
+      [
+        "Other",
+        172
+      ],
+      [
+        "Other Health Care",
+        65
+      ],
+      [
+        "Biotechnology",
+        43
+      ],
+      [
+        "Manufacturing",
+        34
+      ]
+    ],
+    "largest": {
+      "company": "Linework USA INC.",
+      "raised": 1246089809,
+      "city": "New York",
+      "state": "NY",
+      "industry": "Other Technology",
+      "date": "2026-11-19"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        747
+      ],
+      [
+        "Total raised",
+        "$10,306,628,725"
+      ],
+      [
+        "Median raise",
+        "$888,000"
+      ],
+      [
+        "Raised $1M or more",
+        366
+      ],
+      [
+        "Raised $10M or more",
+        118
+      ],
+      [
+        "Top states",
+        "CA (164), NY (64), TX (62)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (294), Other (172), Other Health Care (65)"
+      ]
+    ],
+    "log": {
+      "new": 747,
+      "detail": "$10,306,628,725 raised",
+      "largest": "Linework USA INC. ($1,246,089,809, New York, NY)"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-18",
+    "to": "2026-12-19",
+    "count": 44,
+    "permits": 44,
+    "total_raised": 278372888,
+    "median_raised": 500000,
+    "over_1m": 21,
+    "over_10m": 7,
+    "top_states": [
+      [
+        "CA",
+        11
+      ],
+      [
+        "FL",
+        6
+      ],
+      [
+        "MA",
+        3
+      ],
+      [
+        "IL",
+        3
+      ],
+      [
+        "PA",
+        3
+      ]
+    ],
+    "top_cities": [
+      [
+        "Cambridge, MA",
+        2
+      ],
+      [
+        "New York, NY",
+        2
+      ],
+      [
+        "Los Angeles, CA",
+        2
+      ],
+      [
+        "Chicago, IL",
+        2
+      ],
+      [
+        "West Palm Beach, FL",
+        2
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        17
+      ],
+      [
+        "Other",
+        10
+      ],
+      [
+        "Other Health Care",
+        7
+      ],
+      [
+        "Biotechnology",
+        3
+      ],
+      [
+        "Restaurants",
+        2
+      ]
+    ],
+    "largest": {
+      "company": "Rythm Health, Inc.",
+      "raised": 61612372,
+      "city": "San Francisco",
+      "state": "CA",
+      "industry": "Other Health Care",
+      "date": "2026-12-18"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        44
+      ],
+      [
+        "Total raised",
+        "$278,372,888"
+      ],
+      [
+        "Median raise",
+        "$500,000"
+      ],
+      [
+        "Raised $1M or more",
+        21
+      ],
+      [
+        "Raised $10M or more",
+        7
+      ],
+      [
+        "Top states",
+        "CA (11), FL (6), MA (3)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (17), Other (10), Other Health Care (7)"
+      ]
+    ],
+    "log": {
+      "new": 44,
+      "detail": "$278,372,888 raised",
+      "largest": "Rythm Health, Inc. ($61,612,372, San Francisco, CA)"
+    }
+  },
+  "samples": [
+    {
+      "cells": [
+        "Linework USA INC.",
+        "Other Technology",
+        "New York, NY",
+        "$1,246,089,809",
+        "2026-11-19"
+      ]
+    },
+    {
+      "cells": [
+        "Stoke Space Technologies, Inc.",
+        "Other Technology",
+        "Kent, WA",
+        "$1,128,408,026",
+        "2026-12-01"
+      ]
+    },
+    {
+      "cells": [
+        "SambaNova Systems, Inc.",
+        "Other Technology",
+        "San Jose, CA",
+        "$969,528,887",
+        "2026-12-04"
+      ]
+    },
+    {
+      "cells": [
+        "SignSplit PBC",
+        "Other Technology",
+        "New York, NY",
+        "$400,000,000",
+        "2026-12-10"
+      ]
+    },
+    {
+      "cells": [
+        "INKIND CARDS INC",
+        "Other Technology",
+        "Austin, TX",
+        "$260,967,813",
+        "2026-11-24"
+      ]
+    }
+  ],
+  "changes": {
+    "week_over_week_pct": 12
+  }
+}

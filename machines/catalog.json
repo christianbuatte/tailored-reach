@@ -147,6 +147,75 @@
       "limits": [
         "Hedge, private equity, venture and real estate funds are left out: we keep companies that will spend the money.",
         "Some companies file late or report $0 sold; those are skipped until they report a raise."
+      ],
+      "headline": "747 US companies reported raising money in the last 30 days",
+      "last_run": {
+        "date": "2026-12-19",
+        "stats": [
+          [
+            "3,703",
+            "records read"
+          ],
+          [
+            "747",
+            "kept, last 30 days"
+          ],
+          [
+            "$10.31B",
+            "raised"
+          ],
+          [
+            "118",
+            "raised $10M or more"
+          ]
+        ]
+      },
+      "sample_leads": [
+        {
+          "cells": [
+            "Linework USA INC.",
+            "Other Technology",
+            "New York, NY",
+            "$1,246,089,809",
+            "2026-11-19"
+          ]
+        },
+        {
+          "cells": [
+            "Stoke Space Technologies, Inc.",
+            "Other Technology",
+            "Kent, WA",
+            "$1,128,408,026",
+            "2026-12-01"
+          ]
+        },
+        {
+          "cells": [
+            "SambaNova Systems, Inc.",
+            "Other Technology",
+            "San Jose, CA",
+            "$969,528,887",
+            "2026-12-04"
+          ]
+        },
+        {
+          "cells": [
+            "SignSplit PBC",
+            "Other Technology",
+            "New York, NY",
+            "$400,000,000",
+            "2026-12-10"
+          ]
+        },
+        {
+          "cells": [
+            "INKIND CARDS INC",
+            "Other Technology",
+            "Austin, TX",
+            "$260,967,813",
+            "2026-11-24"
+          ]
+        }
       ]
     }
   ]
