@@ -2,7 +2,9 @@
   "mode": "publish",
   "live_machines": [
     "austin-office-floors",
-    "la-office-floors"
+    "la-office-floors",
+    "tx-new-bars",
+    "sec-new-funding"
   ],
   "min_specific_figures": 5,
   "max_duplicate_sentence_share": 0.4,

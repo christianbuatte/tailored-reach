@@ -32,6 +32,68 @@
       ]
     },
     {
+      "trade": "staffing-agencies",
+      "label": "staffing agencies and recruiters",
+      "queries": {
+        "staffing agency leads": 70,
+        "how to get clients for staffing agency": 50,
+        "recruiting leads": 50
+      },
+      "signal": "a company that just raised money is about to hire, often before the job posts go up",
+      "machines": [
+        "sec-new-funding"
+      ]
+    },
+    {
+      "trade": "managed-it",
+      "label": "MSPs and IT service companies",
+      "queries": {
+        "msp leads": 50,
+        "how to get msp clients": 10
+      },
+      "signal": "a funded company adds people fast and needs laptops, security and support set up",
+      "machines": [
+        "sec-new-funding"
+      ]
+    },
+    {
+      "trade": "payroll-peo",
+      "label": "payroll, PEO and benefits providers",
+      "queries": {
+        "payroll leads": 50,
+        "peo leads": 10
+      },
+      "signal": "new money means new hires, and the first payroll and benefits decisions get made right after the round",
+      "machines": [
+        "sec-new-funding"
+      ]
+    },
+    {
+      "trade": "restaurant-pos",
+      "label": "restaurant POS and payment companies",
+      "queries": {
+        "new restaurant openings": 210,
+        "restaurant leads": 50,
+        "new restaurant leads": 10
+      },
+      "signal": "a new liquor-license application is filed weeks before the doors open, while the owner is still choosing a POS",
+      "machines": [
+        "tx-new-bars"
+      ]
+    },
+    {
+      "trade": "restaurant-suppliers",
+      "label": "restaurant equipment, food and beverage suppliers",
+      "queries": {
+        "new restaurant openings": 210,
+        "restaurant leads": 50
+      },
+      "signal": "a new bar or restaurant needs every supplier lined up before opening day",
+      "machines": [
+        "tx-new-bars"
+      ]
+    },
+    {
       "trade": "flooring",
       "label": "commercial flooring contractors",
       "queries": {
@@ -155,5 +217,12 @@
     "av integrator leads",
     "sign company leads"
   ],
-  "_note_howto": "Pulled 2026-12-19: 'how to get X contracts' phrasing beats 'X leads' where it has volume (commercial cleaning contracts 1,000/mo vs leads 390). Lead with the highest-volume phrase."
+  "_note_howto": "Pulled 2026-12-19: 'how to get X contracts' phrasing beats 'X leads' where it has volume (commercial cleaning contracts 1,000/mo vs leads 390). Lead with the highest-volume phrase.",
+  "data_pages": {
+    "tabc license search": 1000,
+    "new restaurant openings": 210,
+    "recently funded startups": 170,
+    "form d filings": 170
+  },
+  "_note_new_machines": "Pulled 2026-12-19 for tx-new-bars and sec-new-funding buyers. 'tabc license search' (1,000/mo) and 'recently funded startups'/'form d filings' (170/mo each) suit the weekly data recaps, not guides."
 }

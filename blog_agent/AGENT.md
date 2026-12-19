@@ -25,7 +25,15 @@ python3 blog_agent/pull.py austin-office-floors --lm /tmp/lm/lead-machines
 python3 blog_agent/pull.py la-office-floors --lm /tmp/lm/lead-machines
 python3 blog_agent/publish.py log blog_agent/state/facts/austin-office-floors-$(date +%F).json
 python3 blog_agent/publish.py log blog_agent/state/facts/la-office-floors-$(date +%F).json
+# machines that live in this repo (machines/): Texas liquor-license applications and SEC Form D funding
+python3 blog_agent/pull.py tx-new-bars
+python3 blog_agent/pull.py sec-new-funding       # first run in a fresh container backfills 30 days (~20 min); later runs take a minute
+python3 blog_agent/publish.py log blog_agent/state/facts/tx-new-bars-$(date +%F).json
+python3 blog_agent/publish.py log blog_agent/state/facts/sec-new-funding-$(date +%F).json
+python3 machines/refresh_catalog.py && python3 site/build_machines.py /tmp/lm/lead-machines   # refresh the machine pages
 ```
+
+`site/build_machines.py` only builds machines listed in `site/published_machines.json`. Don't add to that list yourself; the owner decides which machines go on the site.
 
 If a pull fails (city portal down, network), log nothing for that machine, skip its post, and report it.
 
@@ -40,8 +48,12 @@ The main post type is the **lead-gen guide**: "How [trade] companies find [comme
 | Wed | `spotlight` | the largest new permit this week is ≥ 20,000 sq ft (Austin) or ≥ $1,000,000 (LA) and hasn't been spotlighted; otherwise `lead-gen-guide` |
 | Thu | `weekly-recap`, LA | `last_7_days.permits` ≥ 5; otherwise `lead-gen-guide` |
 | Fri | `lead-gen-guide` | always, next trade in order |
+| Mon (also) | `weekly-recap`, `sec-new-funding` | always: "Recently funded startups, week of <date>: N companies raised $X (SEC Form D)". Targets "recently funded startups" and "form d filings" |
+| Thu (also) | `weekly-recap`, `tx-new-bars` | always: "New TABC license applications in Texas, week of <date>: N bars and restaurants". Targets "tabc license search" (1,000/mo) |
 | Sat, Sun | none | log only |
 | 1st of month | `monthly` | each machine, alternate months |
+
+For `tx-new-bars` and `sec-new-funding` the facts file has `count` instead of `permits`, and precomputed `rows`. Texas has no trend comparisons (approved applications leave the state file, so older windows shrink): never write that applications rose or fell, and call counts "at least". SEC has week-over-week only. For guides on these machines, the "city" is a metro from `top_cities` (Houston, Dallas, Austin for Texas) or the whole US for SEC; slug like `restaurant-pos-leads-houston` or `staffing-agency-leads-recently-funded-companies`.
 
 A trade gets one guide per city. When every trade has a guide for both cities, update the oldest guide with fresh numbers instead (same slug, re-save) rather than writing a near-copy.
 

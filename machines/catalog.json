@@ -1,0 +1,153 @@
+{
+  "machines": [
+    {
+      "slug": "tx-new-bars",
+      "name": "Texas New Bars & Restaurants",
+      "city": "Texas, statewide",
+      "status": "running",
+      "sells_to": [
+        "POS and payment systems",
+        "Restaurant equipment and food suppliers",
+        "Beer, wine and spirits distributors",
+        "Linen, hood cleaning and pest control",
+        "Security cameras and alarm installers",
+        "Insurance agents",
+        "Signage and menu boards"
+      ],
+      "trigger": "A new Texas liquor-license application (TABC) for a location that doesn't have one yet: filed weeks before the place opens.",
+      "source": {
+        "name": "TABC Pending Original License Applications",
+        "url": "https://data.texas.gov/d/mxm5-tdpj",
+        "refresh": "daily"
+      },
+      "what_you_get": [
+        "Business name and owning company",
+        "Address, city, ZIP and county",
+        "Restaurant, bar or store, from the license types",
+        "Late-hours request (nightlife)",
+        "Filing date and application status",
+        "Owner contact and phone where filed"
+      ],
+      "keyword": "BARS",
+      "sample_cols": [
+        "Business",
+        "Type",
+        "City",
+        "Filed",
+        "Owner company"
+      ],
+      "limits": [
+        "The state file only keeps applications still under review, so we log each one the day it appears.",
+        "Owner names that are people, not companies, stay off the public site."
+      ],
+      "last_run": {
+        "date": "2026-12-19",
+        "stats": [
+          [
+            "745",
+            "records read"
+          ],
+          [
+            "373",
+            "kept, last 30 days"
+          ],
+          [
+            "150",
+            "restaurants"
+          ],
+          [
+            "85",
+            "bars and cafes"
+          ]
+        ]
+      },
+      "headline": "373 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
+      "sample_leads": [
+        {
+          "cells": [
+            "LA CASITA MEXICAN RESTAURANT",
+            "restaurant",
+            "Pflugerville 78660",
+            "2026-12-19",
+            "LA CASITA MEXICAN RESTAURANT PFLUGERVILLE, LLC"
+          ]
+        },
+        {
+          "cells": [
+            "Freeport Tavern",
+            "bar",
+            "Freeport 77541",
+            "2026-12-18",
+            "Freeport Tavern LLC"
+          ]
+        },
+        {
+          "cells": [
+            "GALLO DE ORO BAR AND GRILL",
+            "restaurant",
+            "Corpus Christi 78415",
+            "2026-12-18",
+            "GTZ 1978, INC."
+          ]
+        },
+        {
+          "cells": [
+            "HAN GANG BULGOGI",
+            "restaurant",
+            "Killeen 76541",
+            "2026-12-18",
+            "JNJ HAN GANG LLC"
+          ]
+        },
+        {
+          "cells": [
+            "HC Bartending",
+            "bar",
+            "Royse City 75189",
+            "2026-12-18",
+            "HC Bartending LLC"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sec-new-funding",
+      "name": "New Funding Rounds",
+      "city": "United States",
+      "status": "running",
+      "sells_to": [
+        "Recruiters and staffing firms",
+        "Payroll, PEO and benefits",
+        "Office space brokers and furniture",
+        "IT and managed services",
+        "Accountants and fractional CFOs",
+        "B2B software sales teams"
+      ],
+      "trigger": "A new SEC Form D: a US operating company just reported raising money, usually days after the round closes.",
+      "source": {
+        "name": "SEC EDGAR Form D filings",
+        "url": "https://www.sec.gov/edgar/search/#/forms=D",
+        "refresh": "daily"
+      },
+      "what_you_get": [
+        "Company name, street address, city and state",
+        "Amount raised and total round size",
+        "Industry and revenue range",
+        "Date of first sale and filing date",
+        "Executives and directors named on the filing"
+      ],
+      "keyword": "FUNDING",
+      "sample_cols": [
+        "Company",
+        "Industry",
+        "City",
+        "Raised",
+        "Filed"
+      ],
+      "limits": [
+        "Hedge, private equity, venture and real estate funds are left out: we keep companies that will spend the money.",
+        "Some companies file late or report $0 sold; those are skipped until they report a raise."
+      ]
+    }
+  ]
+}

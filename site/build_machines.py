@@ -45,6 +45,8 @@ def copy_asset(rel, slug):
 
 def stats(m):
     r = m.get("last_run") or {}
+    if r.get("stats"):
+        return [tuple(x) for x in r["stats"]]
     out = []
     if r.get("permits_read"): out.append((fmt(r["permits_read"]), "permits read"))
     if r.get("floors_kept"): out.append((fmt(r["floors_kept"]), "floors kept"))
@@ -76,7 +78,10 @@ def page(m, video, poster):
         media = f'''<div class="pv-video pv-empty"><div><span class="mono">Demo video</span><p>Coming soon. The machine is built and running; ask for a sample pull.</p></div></div>'''
     stat_html = "".join(f'<div><b>{a}</b><span>{e(b)}</span></div>' for a, b in stats(m))
     leads = m.get("sample_leads") or []
-    rows = "".join(
+    cols = m.get("sample_cols")
+    head = "".join(f"<th>{e(c)}</th>" for c in cols) + "<th>Contact</th>" if cols else \
+        '<th>Address</th><th class="hide-sm">Sq ft</th><th>Contractor</th><th>Contact</th>'
+    rows = "".join("<tr>" + "".join(f"<td>{e(c)}</td>" for c in l["cells"]) + '<td class="masked">on file</td></tr>' for l in leads) if cols else "".join(
         f'<tr><td>{e(tidy_addr(l["address"]))}<span class="sub">Floor {e(l.get("floor","?"))} · issued {e(l.get("issued",""))}</span></td>'
         f'<td class="num hide-sm">{fmt(l["sqft"]) if l.get("sqft") else ""}</td>'
         f'<td>{e(l.get("gc_company",""))}<span class="grade" style="margin:4px 0 0">{e(l.get("grade",""))}</span></td>'
@@ -84,7 +89,7 @@ def page(m, video, poster):
     table = f'''
       <div class="table reveal" style="margin-top:56px">
         <div class="t-head"><b>Sample from the last run</b><span class="mono">{e(run.get("date",""))}</span></div>
-        <table><thead><tr><th>Address</th><th class="hide-sm">Sq ft</th><th>Contractor</th><th>Contact</th></tr></thead>
+        <table><thead><tr>{head}</tr></thead>
         <tbody>{rows}</tbody></table>
         <div class="t-foot"><span>Contacts masked on the public site</span><span>Source: {e(m["source"]["name"])}</span></div>
       </div>''' if leads else ""
@@ -167,7 +172,12 @@ document.querySelectorAll(".reveal").forEach(x=>io.observe(x));
 
 
 def main():
-    cat = json.load(open(os.path.join(SRC, "catalog.json")))["machines"]
+    # Only machines the owner has cleared for the site (published_machines.json), plus this repo's own machines/.
+    allowed = set(json.load(open(os.path.join(SITE, "published_machines.json"))))
+    cat = [m for m in json.load(open(os.path.join(SRC, "catalog.json")))["machines"] if m["slug"] in allowed]
+    local = os.path.join(SITE, "..", "machines", "catalog.json")
+    if os.path.exists(local):
+        cat += [m for m in json.load(open(local))["machines"] if m["slug"] in allowed and m.get("headline")]
     out_dir = os.path.join(SITE, "machines")
     if os.path.isdir(out_dir):
         shutil.rmtree(out_dir)

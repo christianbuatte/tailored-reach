@@ -1,0 +1,51 @@
+{
+  "slug": "restaurant-pos-leads-texas",
+  "type": "lead-gen-guide",
+  "machine": "tx-new-bars",
+  "facts": "blog_agent/state/facts/tx-new-bars-2026-12-19.json",
+  "table": "last_30_days",
+  "trade": "restaurant-pos",
+  "title": "New restaurant openings in Texas: 150 restaurants applied for liquor licenses Nov 19 to Dec 19 (Dec 2026 data)",
+  "description": "At least 150 Texas restaurants and 85 bars filed new TABC liquor-license applications between Nov 19 and Dec 19, 2026. Each one is a place that hasn't opened yet. Here is where they are and how POS and supply companies can reach them first.",
+  "answer": "The earliest public list of new restaurant openings in Texas is the TABC file of new liquor-license applications, filed weeks before the doors open. Between Nov 19 and Dec 19, 2026, at least 150 restaurants, 85 bars and 138 beer, wine and liquor stores applied, 373 new locations in all. Houston led with 40.",
+  "sections": [
+    {
+      "heading": "Why a liquor-license application beats a grand-opening post",
+      "body": [
+        "By the time a restaurant posts its opening date, it has already picked a POS system, signed with its food and beverage suppliers and hired someone to clean the hood. The decisions happen in the weeks before.",
+        "In Texas, almost every sit-down restaurant and bar that serves alcohol files a new application with the Texas Alcoholic Beverage Commission at a new address. The application names the business, the company that owns it, the address and the license types. That last part tells you what kind of place it is: a food and beverage certificate means a restaurant, a late-hours request means a bar that stays open past midnight."
+      ]
+    },
+    {
+      "heading": "Why restaurant lead lists miss them",
+      "body": [
+        "Most restaurant lead lists you can buy are built from places that are already open, already on a POS contract and already buying from someone. Grand-opening lists come too late for the same reason.",
+        "The TABC file is free and public, but it mixes restaurants with convenience stores, nonprofit event permits and paperwork for existing places. Our machine read 745 application records and kept 466 new locations, rolling the several license types one place files into a single lead."
+      ]
+    },
+    {
+      "heading": "What Texas looks like right now",
+      "body": [
+        "Between Nov 19 and Dec 19, 2026, 373 new locations applied: 150 restaurants, 85 bars and cafes and 138 stores selling beer, wine or liquor to go. 53 of them asked for late hours.",
+        "Houston had 40, Dallas 19, Austin 17 and San Antonio 15. By county, Harris led with 58. In the last week alone, 110 new locations applied, 29 of them restaurants.",
+        "One caution about the count. The state file only keeps applications that are still under review, so places approved quickly drop out. These numbers are a floor, and the real number of new openings is higher."
+      ]
+    },
+    {
+      "heading": "How POS and supply companies should work these leads",
+      "body": [
+        "Call within a week of the filing. The owner is usually still building out the space and has time for a 15-minute call about payments. Once the license is approved, the opening date is close and the owner has stopped taking calls.",
+        "Ask for the owner or general manager by business name, and reach them through the owning company when the business has no phone yet. Bring something specific: you saw their application, you know they are opening a bar with late hours, and you can have the system installed before the inspection.",
+        "Bars and restaurants buy differently. A late-hours bar cares about tabs, speed at the rail and card fees. A restaurant with a food certificate cares about the kitchen display, online ordering and table turns. The license types tell you which pitch to bring.",
+        "The same list works for food and beverage distributors, linen and hood cleaning, security cameras and insurance. Everyone who sells to a new restaurant is trying to get there before opening day."
+      ]
+    },
+    {
+      "heading": "Get the new applications every morning",
+      "body": [
+        "Our Texas New Bars and Restaurants machine pulls the TABC file every day, drops the noise and sends you each new location with the business name, owning company, address, type and filing date."
+      ]
+    }
+  ],
+  "date": "2026-12-19"
+}

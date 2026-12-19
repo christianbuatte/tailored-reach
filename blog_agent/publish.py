@@ -26,7 +26,9 @@ BANNED = ["delve", "in today's", "landscape", "game-changer", "game changer", "u
           "it's not just", "not only", "dive into", "deep dive", "ever-evolving", "crucial", "pivotal", "harness",
           "supercharge", "look no further", "when it comes to", "—"]
 MACHINE_PAGES = {"austin-office-floors": ("Austin Office Floors", "/machines/austin-office-floors"),
-                 "la-office-floors": ("LA Office Floors", "/machines/la-office-floors")}
+                 "la-office-floors": ("LA Office Floors", "/machines/la-office-floors"),
+                 "tx-new-bars": ("Texas New Bars & Restaurants", "/machines/tx-new-bars"),
+                 "sec-new-funding": ("New Funding Rounds", "/machines/sec-new-funding")}
 
 
 # ---------- registry ----------
@@ -192,6 +194,10 @@ def crumbs(items):
 
 
 def stats_table(w, city):
+    if "rows" in w:  # non-permit machines precompute their own rows in pull.py
+        body = "".join(f"<tr><td>{e(a)}</td><td class='num'>{e(fmt(b))}</td></tr>" for a, b in w["rows"])
+        return (f"<div class='table' style='margin:34px 0'><div class='t-head'><b>{e(city)}, {e(w['from'])} to {e(w['to'])}</b>"
+                f"<span class='mono'>computed from the public file</span></div><table><tbody>{body}</tbody></table></div>")
     rows = [("Permits", fmt(w["permits"]))]
     if w["total_sqft"]:
         rows += [("Total sq ft", fmt(w["total_sqft"])), ("Median sq ft", fmt(w["median_sqft"]))]
@@ -207,6 +213,12 @@ def stats_table(w, city):
 
 
 def samples_table(facts):
+    if "sample_cols" in facts:
+        head = "".join(f"<th>{e(c)}</th>" for c in facts["sample_cols"]) + "<th>Contact</th>"
+        rows = "".join("<tr>" + "".join(f"<td>{e(c)}</td>" for c in s["cells"]) + "<td class='masked'>on file</td></tr>" for s in facts["samples"][:5])
+        return (f"<div class='table' style='margin:34px 0'><div class='t-head'><b>{e(facts.get('samples_title', 'From the current pull'))}</b><span class='mono'>5 of {fmt(facts['pipeline']['kept'])}</span></div>"
+                f"<table><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table>"
+                f"<div class='t-foot'><span>Contacts masked on the public site</span><span>Full list goes to subscribers</span></div></div>")
     rows = "".join(f"<tr><td>{e(s['address'])}<span class='sub'>{'Floor ' + e(s['floor']) + ' · ' if s['floor'] else ''}{e(s['date'])}</span></td>"
                    f"<td class='num hide-sm'>{fmt(s['sqft']) if s['sqft'] else '$' + fmt(s.get('valuation', 0))}</td><td>{e(s['contractor'] or 'GC not in city file')}</td><td class='masked'>on file</td></tr>"
                    for s in facts["samples"][:5])
@@ -248,8 +260,8 @@ def render_post(post, facts, status, reg):
   {sections}
   {samples_table(facts) if post.get('show_samples', True) else ''}
   <div class="method"><span class="mono">Source and method</span>
-    <p>Numbers come from <a href="{e(src_url)}" target="_blank" rel="noopener">{e(src_name)}</a>, pulled {e(facts['run_date'])}. The {e(mname)} machine read {fmt(facts['pipeline']['read'])} records and kept {fmt(facts['pipeline']['kept'])} {e(facts['record'])} after dropping roofs, signs, finished jobs and public owners. Contacts are masked here.</p></div>
-  <div class="final-box cta-row" style="margin-top:44px"><div><h2 style="font-size:30px">Get the full {e(facts['city'])} list</h2><p class="lede" style="margin-top:10px">Every job with the contractor's company, contact and phone, delivered daily.</p></div>
+    <p>Numbers come from <a href="{e(src_url)}" target="_blank" rel="noopener">{e(src_name)}</a>, pulled {e(facts['run_date'])}. The {e(mname)} machine read {fmt(facts['pipeline']['read'])} records and kept {fmt(facts['pipeline']['kept'])} {e(facts['record'])}{(': ' + e(facts['method'])) if facts.get('method') else ' after dropping roofs, signs, finished jobs and public owners.'} Contacts are masked here.</p></div>
+  <div class="final-box cta-row" style="margin-top:44px"><div><h2 style="font-size:30px">{e(facts['cta'][0]) if facts.get('cta') else 'Get the full ' + e(facts['city']) + ' list'}</h2><p class="lede" style="margin-top:10px">{e(facts['cta'][1]) if facts.get('cta') else "Every job with the contractor's company, contact and phone, delivered daily."}</p></div>
     <a href="{e(mpath)}" class="btn btn-p">See the {e(mname)} machine →</a></div>
   {related(post, reg)}
 </div></article>
@@ -264,7 +276,7 @@ def render_index(reg):
     live = [p for p in reg if p["status"] == "published"]
     items = "".join(f"<a class='m' href='/blog/{e(p['slug'])}'><div class='m-top'><span class='st live'>{e(p['city'])}</span><span class='city'>{e(p['date'])}</span></div>"
                     f"<h3>{e(p['title'])}</h3><p>{e(p['description'])}</p></a>" for p in live)
-    logs = "".join(f"<li><a href='/blog/log/{e(m)}'>{e(MACHINE_PAGES[m][0])}: daily permit log</a></li>" for m in CONFIG["live_machines"]
+    logs = "".join(f"<li><a href='/blog/log/{e(m)}'>{e(MACHINE_PAGES[m][0])}: {e(LOG_LABELS.get(m, ('daily permit log',))[0])}</a></li>" for m in CONFIG["live_machines"]
                    if (SITE / "blog" / "log" / m / "index.html").exists())
     jsonld = ld(crumbs([("Home", "/"), ("Lead gen guides", "/blog")]))
     body = f"""<section class="pv"><div class="wrap">
@@ -281,23 +293,32 @@ def render_index(reg):
                     robots="", url=f"{BASE}/blog", jsonld=jsonld) + body + FOOT.format(email=CONFIG["contact_email"], year=dt.date.today().year))
 
 
+LOG_LABELS = {  # title word, intro, columns
+    "tx-new-bars": ("new license log", "One line a day from the TABC file: new bar, restaurant and store applications, the mix, the newest one and the rolling 30-day count.",
+                    ["Date", "New applications", "Mix", "Newest", "Last 30 days"]),
+    "sec-new-funding": ("new funding log", "One line a day from SEC EDGAR: operating companies that filed a new Form D, how much they raised, the biggest raise and the rolling 30-day count.",
+                        ["Date", "New filings", "Raised", "Biggest raise", "Last 30 days"]),
+}
+
+
 def render_log(machine):
     entries = json.loads((STATE / "log" / f"{machine}.json").read_text())
     mname, mpath = MACHINE_PAGES[machine]
+    word, intro, cols = LOG_LABELS.get(machine, ("daily permit log", None, None))
     rows = "".join(f"<tr><td>{e(x['date'])}</td><td class='num'>{fmt(x['new'])}</td><td class='num hide-sm'>{fmt(x['new_sqft'])}</td>"
                    f"<td>{e(x['largest'] or '—')}</td><td class='num'>{fmt(x['last_30'])}</td></tr>" for x in entries[:90])
     url = f"{BASE}/blog/log/{machine}"
     jsonld = ld(crumbs([("Home", "/"), ("Lead gen guides", "/blog"), (f"{mname} log", f"/blog/log/{machine}")]))
     body = f"""<section class="pv"><div class="wrap">
   <a href="/blog" class="mono back">← Lead gen guides</a>
-  <h1>{e(mname)}: daily permit log</h1>
-  <p class="lede">One line a day from the city file. New qualifying permits, their square footage, the biggest new job and the rolling 30-day count. Updated {e(entries[0]['date'] if entries else '')}.</p>
-  <div class="table" style="margin-top:34px"><table><thead><tr><th>Date</th><th>New permits</th><th class="hide-sm">New sq ft</th><th>Largest new job</th><th>Last 30 days</th></tr></thead><tbody>{rows}</tbody></table></div>
+  <h1>{e(mname)}: {e(word)}</h1>
+  <p class="lede">{e(intro) if intro else "One line a day from the city file. New qualifying permits, their square footage, the biggest new job and the rolling 30-day count."} Updated {e(entries[0]['date'] if entries else '')}.</p>
+  <div class="table" style="margin-top:34px"><table><thead><tr>{"".join(f"<th{chr(32)+'class=hide-sm' if i == 2 else ''}>{e(c)}</th>" for i, c in enumerate(cols or ["Date", "New permits", "New sq ft", "Largest new job", "Last 30 days"]))}</tr></thead><tbody>{rows}</tbody></table></div>
   <p style="margin-top:28px"><a class="btn btn-p" href="{e(mpath)}">See the {e(mname)} machine →</a></p>
 </div></section>
 """
     d = SITE / "blog" / "log" / machine; d.mkdir(parents=True, exist_ok=True)
-    (d / "index.html").write_text(HEAD.format(title=f"{mname} daily permit log", desc=f"Daily count of new {mname} permits from the city file.",
+    (d / "index.html").write_text(HEAD.format(title=f"{mname} {word}", desc=f"{mname}: {word}, updated daily from the public file.",
                                               robots="", url=url, jsonld=jsonld) + body + FOOT.format(email=CONFIG["contact_email"], year=dt.date.today().year))
 
 
@@ -350,10 +371,14 @@ def cmd_log(path):
     entries = json.loads(f.read_text()) if f.exists() else []
     y = facts["new_yesterday"]
     big = y.get("largest")
-    entry = {"date": facts["run_date"], "new": y["permits"], "new_sqft": y["total_sqft"],
+    if "log" in y:
+        entry = {"date": facts["run_date"], "new": y["log"]["new"], "new_sqft": y["log"]["detail"], "largest": y["log"]["largest"],
+                 "last_30": facts["last_30_days"]["count"]}
+    else:
+      entry = {"date": facts["run_date"], "new": y["permits"], "new_sqft": y["total_sqft"],
              "largest": (f"{big['address']} (" + (f"{fmt(big['sqft'])} sq ft" if big['sqft'] else f"${fmt(big.get('valuation', 0))}")
                 + (f", {big['contractor']})" if big['contractor'] else ")")) if big and y["permits"] else "",
-             "last_30": facts["last_30_days"]["permits"]}
+               "last_30": facts["last_30_days"]["permits"]}
     entries = [x for x in entries if x["date"] != entry["date"]]
     entries.insert(0, entry)
     f.write_text(json.dumps(entries, indent=2))

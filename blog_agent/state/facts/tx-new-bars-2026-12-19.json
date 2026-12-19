@@ -1,0 +1,399 @@
+{
+  "machine": "tx-new-bars",
+  "city": "Texas",
+  "record": "new liquor-license applications",
+  "run_date": "2026-12-19",
+  "source": [
+    "TABC Pending Original License Applications",
+    "https://data.texas.gov/d/mxm5-tdpj"
+  ],
+  "pipeline": {
+    "read": 745,
+    "kept": 466
+  },
+  "kind": "tabc",
+  "sample_cols": [
+    "Business",
+    "Type",
+    "City",
+    "Filed",
+    "Owner company"
+  ],
+  "samples_title": "Newest bar and restaurant applications",
+  "method": "applications for new licenses at a location that does not have one yet. Renewals, temporary event permits and transfers are left out, and the several license types one place files are rolled into one location. The state file only keeps applications still under review, so approved ones drop out and every count here is a minimum.",
+  "cta": [
+    "Get the full Texas list",
+    "Every new application with business name, address, license types and the owner's contact, delivered daily."
+  ],
+  "last_7_days": {
+    "from": "2026-12-12",
+    "to": "2026-12-19",
+    "count": 110,
+    "permits": 110,
+    "restaurants": 29,
+    "bars": 32,
+    "stores": 49,
+    "late_hours": 15,
+    "top_cities": [
+      [
+        "Houston",
+        8
+      ],
+      [
+        "Austin",
+        7
+      ],
+      [
+        "Corpus Christi",
+        3
+      ],
+      [
+        "Fort Worth",
+        3
+      ],
+      [
+        "Humble",
+        3
+      ]
+    ],
+    "top_counties": [
+      [
+        "Harris",
+        14
+      ],
+      [
+        "Travis",
+        12
+      ],
+      [
+        "Collin",
+        7
+      ],
+      [
+        "Tarrant",
+        4
+      ],
+      [
+        "Bell",
+        4
+      ]
+    ],
+    "by_kind": [
+      [
+        "convenience or grocery store",
+        40
+      ],
+      [
+        "restaurant",
+        29
+      ],
+      [
+        "bar or cafe",
+        17
+      ],
+      [
+        "bar",
+        15
+      ],
+      [
+        "liquor store",
+        9
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        110
+      ],
+      [
+        "Restaurants",
+        29
+      ],
+      [
+        "Bars and cafes",
+        32
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        49
+      ],
+      [
+        "Asking for late hours",
+        15
+      ],
+      [
+        "Top cities",
+        "Houston (8), Austin (7), Corpus Christi (3)"
+      ]
+    ],
+    "log": {
+      "new": 110,
+      "detail": "29 restaurants, 32 bars",
+      "largest": "LA CASITA MEXICAN RESTAURANT (Pflugerville)"
+    }
+  },
+  "last_30_days": {
+    "from": "2026-11-19",
+    "to": "2026-12-19",
+    "count": 373,
+    "permits": 373,
+    "restaurants": 150,
+    "bars": 85,
+    "stores": 138,
+    "late_hours": 53,
+    "top_cities": [
+      [
+        "Houston",
+        40
+      ],
+      [
+        "Dallas",
+        19
+      ],
+      [
+        "Austin",
+        17
+      ],
+      [
+        "San Antonio",
+        15
+      ],
+      [
+        "Fort Worth",
+        11
+      ]
+    ],
+    "top_counties": [
+      [
+        "Harris",
+        58
+      ],
+      [
+        "Dallas",
+        28
+      ],
+      [
+        "Travis",
+        22
+      ],
+      [
+        "Tarrant",
+        21
+      ],
+      [
+        "Bexar",
+        16
+      ]
+    ],
+    "by_kind": [
+      [
+        "restaurant",
+        150
+      ],
+      [
+        "convenience or grocery store",
+        118
+      ],
+      [
+        "bar or cafe",
+        44
+      ],
+      [
+        "bar",
+        41
+      ],
+      [
+        "liquor store",
+        20
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        373
+      ],
+      [
+        "Restaurants",
+        150
+      ],
+      [
+        "Bars and cafes",
+        85
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        138
+      ],
+      [
+        "Asking for late hours",
+        53
+      ],
+      [
+        "Top cities",
+        "Houston (40), Dallas (19), Austin (17)"
+      ]
+    ],
+    "log": {
+      "new": 373,
+      "detail": "150 restaurants, 85 bars",
+      "largest": "LA CASITA MEXICAN RESTAURANT (Pflugerville)"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-18",
+    "to": "2026-12-19",
+    "count": 17,
+    "permits": 17,
+    "restaurants": 5,
+    "bars": 6,
+    "stores": 6,
+    "late_hours": 1,
+    "top_cities": [
+      [
+        "Pflugerville",
+        1
+      ],
+      [
+        "Magnolia",
+        1
+      ],
+      [
+        "North Richland Hills",
+        1
+      ],
+      [
+        "Florence",
+        1
+      ],
+      [
+        "Dayton",
+        1
+      ]
+    ],
+    "top_counties": [
+      [
+        "Tarrant",
+        2
+      ],
+      [
+        "Williamson",
+        2
+      ],
+      [
+        "Brazoria",
+        2
+      ],
+      [
+        "Dallas",
+        2
+      ],
+      [
+        "Travis",
+        1
+      ]
+    ],
+    "by_kind": [
+      [
+        "restaurant",
+        5
+      ],
+      [
+        "convenience or grocery store",
+        5
+      ],
+      [
+        "bar",
+        4
+      ],
+      [
+        "bar or cafe",
+        2
+      ],
+      [
+        "liquor store",
+        1
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        17
+      ],
+      [
+        "Restaurants",
+        5
+      ],
+      [
+        "Bars and cafes",
+        6
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        6
+      ],
+      [
+        "Asking for late hours",
+        1
+      ],
+      [
+        "Top cities",
+        "Pflugerville (1), Magnolia (1), North Richland Hills (1)"
+      ]
+    ],
+    "log": {
+      "new": 17,
+      "detail": "5 restaurants, 6 bars",
+      "largest": "LA CASITA MEXICAN RESTAURANT (Pflugerville)"
+    }
+  },
+  "samples": [
+    {
+      "cells": [
+        "LA CASITA MEXICAN RESTAURANT",
+        "restaurant",
+        "Pflugerville 78660",
+        "2026-12-19",
+        "LA CASITA MEXICAN RESTAURANT PFLUGERVILLE, LLC"
+      ]
+    },
+    {
+      "cells": [
+        "Freeport Tavern",
+        "bar",
+        "Freeport 77541",
+        "2026-12-18",
+        "Freeport Tavern LLC"
+      ]
+    },
+    {
+      "cells": [
+        "GALLO DE ORO BAR AND GRILL",
+        "restaurant",
+        "Corpus Christi 78415",
+        "2026-12-18",
+        "GTZ 1978, INC."
+      ]
+    },
+    {
+      "cells": [
+        "HAN GANG BULGOGI",
+        "restaurant",
+        "Killeen 76541",
+        "2026-12-18",
+        "JNJ HAN GANG LLC"
+      ]
+    },
+    {
+      "cells": [
+        "HC Bartending",
+        "bar",
+        "Royse City 75189",
+        "2026-12-18",
+        "HC Bartending LLC"
+      ]
+    }
+  ],
+  "changes": {
+    "note": "no trend comparisons: approved applications leave the state file"
+  }
+}
