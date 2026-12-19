@@ -96,4 +96,8 @@ cd site && VERCEL_ORG_ID=team_XGRR9beZnrATfwHiLj6HG4Q8 VERCEL_PROJECT_ID=prj_Fr4
 
 The network proxy supplies the real Vercel token; `proxyinjected` is a placeholder. Deploy even on log-only days so the permit logs stay fresh. If the deploy fails, say so in the summary; retry at most once.
 
-8. **Summary** (your final message, the owner reads it on their phone): one line per machine with today's new-permit count, then each published post's title and URL (https://tailoredreach.com/blog/<slug>), or "no post today" and the reason, then "share queue: N new" (or why a cross-post was skipped), then "deployed" or the deploy error. Nothing else.
+   After the deploy succeeds:
+   - Run `python3 blog_agent/indexnow.py https://tailoredreach.com/blog/<slug> ... https://tailoredreach.com/blog https://tailoredreach.com/sitemap.xml` with each post published today. This tells Bing (which ChatGPT search and Copilot use) about the new pages right away.
+   - If `config.json` has `blotato.account_id`, run `python3 blog_agent/blotato.py pending` to post the queued LinkedIn versions to the Tailored Reach company page, then commit and push the updated `state/crosspost` files. If it fails, say so in the summary; don't retry more than once.
+
+8. **Summary** (your final message, the owner reads it on their phone): one line per machine with today's new-permit count, then each published post's title and URL (https://tailoredreach.com/blog/<slug>), or "no post today" and the reason, then "share queue: N new" (or "LinkedIn: posted N") (or why a cross-post was skipped), then "deployed" or the deploy error. Nothing else.
