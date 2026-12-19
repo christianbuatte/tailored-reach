@@ -374,7 +374,80 @@ def cmd_approve(slug):
     return 0
 
 
+# ---------- cross-posting ----------
+XDIR = STATE / "crosspost"
+
+
+def check_social(post, text):
+    """Same honesty rules as the gate, for the LinkedIn version of a post."""
+    problems = []
+    facts = json.loads((REPO / post["facts"]).read_text())
+    allowed = allowed_numbers(facts)
+    for raw, n, unit in numbers_in(text):
+        if n <= 12 and unit != "%":
+            continue
+        if not ({n, round(n, 1), round(n, 2)} & allowed):
+            problems.append(f"number not in facts: {raw}")
+    low = text.lower()
+    problems += [f"banned phrase: {b!r}" for b in BANNED if b in low]
+    names_file = STATE / "raw" / post["machine"] / "names.json"
+    if names_file.exists():
+        for name in json.loads(names_file.read_text()):
+            if len(name.split()) >= 2 and not re.search(r"\(|\d", name) and name.lower() in low:
+                problems.append(f"names a private person: {name}")
+    url = f"{BASE}/blog/{post['slug']}"
+    if url not in text:
+        problems.append(f"missing the post link {url}")
+    if len(text) > 2800:
+        problems.append(f"too long for LinkedIn ({len(text)} chars, max 2800)")
+    if len(text.split("\n")[0]) > 140:
+        problems.append("first line over 140 chars (LinkedIn cuts it off)")
+    return problems
+
+
+def render_share():
+    """Unlisted, noindex page the owner (or their assistant) copies cross-posts from."""
+    reg = {p["slug"]: p for p in registry()}
+    rows = []
+    for f in sorted(XDIR.glob("*.json"), key=lambda f: json.loads(f.read_text())["date"], reverse=True):
+        x = json.loads(f.read_text()); post = reg.get(x["slug"])
+        if not post or post["status"] != "published":
+            continue
+        url = f"{BASE}/blog/{x['slug']}"
+        rows.append(f"""<div class="method" style="margin-top:28px"><span class="mono">{e(x['date'])}</span>
+<h3 style="margin:6px 0 12px">{e(post['title'])}</h3>
+<p><b>LinkedIn</b> (post from the Tailored Reach company page):</p>
+<pre style="white-space:pre-wrap;font:inherit;background:rgba(255,255,255,.04);padding:14px;border-radius:8px">{e(x['linkedin'])}</pre>
+<p><b>Medium</b>: open <a href="https://medium.com/p/import">medium.com/p/import</a>, paste <code>{e(url)}</code>, click Import, then Publish. Medium links back to the original, so Google credits tailoredreach.com.</p></div>""")
+    body = f"""<section class="pv"><div class="wrap narrow">
+<span class="mono" style="color:var(--sig)">Share queue</span><h1>Cross-posts ready to share</h1>
+<p class="lede">Newest first. Each one is already checked against the city data.</p>
+{''.join(rows) or "<p class='lede'>Nothing queued yet.</p>"}
+</div></section>
+"""
+    d = SITE / "blog" / "share"; d.mkdir(parents=True, exist_ok=True)
+    (d / "index.html").write_text(HEAD.format(title="Share queue", desc="Cross-post queue", robots="<meta name=\"robots\" content=\"noindex,nofollow\">\n",
+                                              url=f"{BASE}/blog/share", jsonld="") + body + FOOT.format(email=CONFIG["contact_email"], year=dt.date.today().year))
+
+
+def cmd_crosspost(slug):
+    """publish.py crosspost <slug> <linkedin.txt>"""
+    hit = [p for p in registry() if p["slug"] == slug]
+    if not hit:
+        print("no such post"); return 1
+    post = json.loads((STATE / "posts" / f"{slug}.json").read_text())
+    text = Path(sys.argv[3]).read_text().strip()
+    problems = check_social(post, text)
+    if problems:
+        print("FAIL"); [print(" -", p) for p in problems]; return 1
+    XDIR.mkdir(parents=True, exist_ok=True)
+    (XDIR / f"{slug}.json").write_text(json.dumps({"slug": slug, "date": post.get("date"), "linkedin": text}, indent=2))
+    render_share()
+    print(f"QUEUED {slug} -> {BASE}/blog/share")
+    return 0
+
+
 if __name__ == "__main__":
     cmd, arg = sys.argv[1], (sys.argv[2] if len(sys.argv) > 2 else None)
-    sys.exit({"check": cmd_check, "save": cmd_save, "log": cmd_log, "approve": cmd_approve,
+    sys.exit({"check": cmd_check, "save": cmd_save, "log": cmd_log, "approve": cmd_approve, "crosspost": cmd_crosspost,
               "reindex": lambda _: (reindex(), 0)[1]}[cmd](arg))

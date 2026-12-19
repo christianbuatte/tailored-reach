@@ -6,7 +6,7 @@ Background and evidence: `reports/Tailored Reach SEO and AI search.md`, section 
 
 ## Hard rules
 
-1. **Deploy only the way step 6 says.** The owner approved automatic publishing and deploying with no review. Deploy once at the end of the run, after everything is committed and pushed.
+1. **Deploy only the way step 7 says.** The owner approved automatic publishing and deploying with no review. Deploy once at the end of the run, after everything is committed and pushed.
 2. **Never invent a number.** Every figure in a post must come from that day's facts file. `publish.py check` enforces this; do not try to get around it (no spelling numbers as words to dodge it, no rounding it doesn't accept).
 3. **Never name a private person.** Companies, contractors and commercial addresses are fine. Contact names and phones are not.
 4. **Only live machines.** Only write about machines in `config.json` → `live_machines`. No posts about cities or record types we don't run.
@@ -82,7 +82,12 @@ python3 blog_agent/publish.py check /tmp/post.json   # fix every listed problem,
 python3 blog_agent/publish.py save  /tmp/post.json
 ```
 
-6. **Commit, push, deploy.** Commit to `claude/dazzling-gates-ln4g6a` (fetch and merge it first) with message `Permit desk: <date> (<what you did>)`, push, then deploy the `site/` folder to production:
+6. **Cross-post.** For each post you published today, write a LinkedIn version to `/tmp/li-<slug>.txt` and run `python3 blog_agent/publish.py crosspost <slug> /tmp/li-<slug>.txt`. It runs the same number, name and banned-phrase checks and queues it on https://tailoredreach.com/blog/share (unlisted, noindex) where the owner copies it to the Tailored Reach LinkedIn page and imports it to Medium.
+   - First line: the search phrase or the headline number, under 140 characters (LinkedIn cuts the rest behind "see more").
+   - 120 to 250 words, short paragraphs, plain text, no hashtags, no emoji. Not a copy of the post: the two or three numbers that matter and why someone who sells into offices should care.
+   - End with the full post link on its own line.
+   - If it fails twice, skip the cross-post and say so in the summary.
+7. **Commit, push, deploy.** Commit to `claude/dazzling-gates-ln4g6a` (fetch and merge it first) with message `Permit desk: <date> (<what you did>)`, push, then deploy the `site/` folder to production:
 
 ```bash
 cd site && VERCEL_ORG_ID=team_XGRR9beZnrATfwHiLj6HG4Q8 VERCEL_PROJECT_ID=prj_Fr49FZpm9mpFwPafwdLfSqyzfSJe \
@@ -91,4 +96,4 @@ cd site && VERCEL_ORG_ID=team_XGRR9beZnrATfwHiLj6HG4Q8 VERCEL_PROJECT_ID=prj_Fr4
 
 The network proxy supplies the real Vercel token; `proxyinjected` is a placeholder. Deploy even on log-only days so the permit logs stay fresh. If the deploy fails, say so in the summary; retry at most once.
 
-7. **Summary** (your final message, the owner reads it on their phone): one line per machine with today's new-permit count, then each published post's title and URL (https://tailoredreach.com/blog/<slug>), or "no post today" and the reason, then "deployed" or the deploy error. Nothing else.
+8. **Summary** (your final message, the owner reads it on their phone): one line per machine with today's new-permit count, then each published post's title and URL (https://tailoredreach.com/blog/<slug>), or "no post today" and the reason, then "share queue: N new" (or why a cross-post was skipped), then "deployed" or the deploy error. Nothing else.
