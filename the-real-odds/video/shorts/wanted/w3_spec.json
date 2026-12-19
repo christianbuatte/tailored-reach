@@ -1,0 +1,27 @@
+{
+ "title": "GTA 3-STAR WANTED LEVEL|IN REAL LIFE",
+ "audio_dir": "public/audio_w3",
+ "speed": 1.25,
+ "beats": [
+  {
+   "img": "public/art/w3_game.png",
+   "call": "3 STARS"
+  },
+  {
+   "img": "public/art/w3_many.png",
+   "call": "TENS OF THOUSANDS A YEAR"
+  },
+  {
+   "img": "public/art/w3_death.png",
+   "call": "~1 DEATH A DAY"
+  },
+  {
+   "img": "public/art/w3_heli.png",
+   "call": "OVER IN MINUTES"
+  },
+  {
+   "img": "public/art/w3_dash.png",
+   "call": "NO RESPAWN"
+  }
+ ]
+}

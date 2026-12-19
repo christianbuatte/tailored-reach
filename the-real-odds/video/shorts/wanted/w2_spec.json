@@ -1,0 +1,27 @@
+{
+ "title": "GTA 2-STAR WANTED LEVEL|IN REAL LIFE",
+ "audio_dir": "public/audio_w2",
+ "speed": 1.25,
+ "beats": [
+  {
+   "img": "public/art/w2_game.png",
+   "call": "2 STARS"
+  },
+  {
+   "img": "public/art/w2_odds.png",
+   "call": "~50% SOLVED"
+  },
+  {
+   "img": "public/art/w2_victim.png",
+   "call": "THE VICTIM SAW YOU"
+  },
+  {
+   "img": "public/art/w2_ask.png",
+   "call": "THEY JUST ASK"
+  },
+  {
+   "img": "public/art/w2_phones.png",
+   "call": "IT'S ON VIDEO"
+  }
+ ]
+}

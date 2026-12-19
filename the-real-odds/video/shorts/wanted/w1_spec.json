@@ -1,0 +1,27 @@
+{
+ "title": "GTA 1-STAR WANTED LEVEL|IN REAL LIFE",
+ "audio_dir": "public/audio_w1",
+ "speed": 1.25,
+ "beats": [
+  {
+   "img": "public/art/w1_game.png",
+   "call": "IN THE GAME: 10 SECONDS"
+  },
+  {
+   "img": "public/art/w1_odds.png",
+   "call": "~1 IN 10 SOLVED"
+  },
+  {
+   "img": "public/art/w1_app.png",
+   "call": "THE OWNER IS WATCHING"
+  },
+  {
+   "img": "public/art/w1_cam.png",
+   "call": "EVERY PLATE LOGGED"
+  },
+  {
+   "img": "public/art/w1_end.png",
+   "call": "NEXT: 2 STARS"
+  }
+ ]
+}
