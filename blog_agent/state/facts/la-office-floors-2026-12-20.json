@@ -1,0 +1,230 @@
+{
+  "machine": "la-office-floors",
+  "city": "Los Angeles",
+  "record": "office tenant-improvement permits",
+  "run_date": "2026-12-20",
+  "source": [
+    "LADBS Building Permits Submitted",
+    "https://data.lacity.org/d/gwh9-jnip"
+  ],
+  "pipeline": {
+    "read": 341,
+    "kept": 41
+  },
+  "last_7_days": {
+    "from": "2026-12-13",
+    "to": "2026-12-20",
+    "permits": 0,
+    "total_sqft": 0,
+    "median_sqft": 0,
+    "buildings": 0,
+    "multi_floor_buildings": 0,
+    "grade_a": 0,
+    "top_contractors": [],
+    "top_areas": []
+  },
+  "prior_7_days": {
+    "from": "2026-12-06",
+    "to": "2026-12-12",
+    "permits": 0,
+    "total_sqft": 0,
+    "median_sqft": 0,
+    "buildings": 0,
+    "multi_floor_buildings": 0,
+    "grade_a": 0,
+    "top_contractors": [],
+    "top_areas": []
+  },
+  "last_30_days": {
+    "from": "2026-11-20",
+    "to": "2026-12-20",
+    "permits": 2,
+    "total_sqft": 0,
+    "median_sqft": 0,
+    "buildings": 2,
+    "multi_floor_buildings": 0,
+    "grade_a": 0,
+    "top_contractors": [],
+    "top_areas": [
+      [
+        "SHERMAN OAKS NC",
+        1
+      ],
+      [
+        "WESTSIDE NC",
+        1
+      ]
+    ],
+    "total_valuation": 765200,
+    "plan_check": 2,
+    "largest": {
+      "address": "14724 W Ventura Blvd",
+      "floor": "",
+      "sqft": 0,
+      "contractor": "",
+      "date": "2026-12-01",
+      "valuation": 500000,
+      "status": "Corrections Issued",
+      "permit": "26016-10000-33159"
+    }
+  },
+  "prior_30_days": {
+    "from": "2026-10-21",
+    "to": "2026-11-19",
+    "permits": 14,
+    "total_sqft": 21453,
+    "median_sqft": 8000,
+    "buildings": 14,
+    "multi_floor_buildings": 1,
+    "grade_a": 0,
+    "top_contractors": [],
+    "top_areas": [
+      [
+        "DOWNTOWN LOS ANGELES",
+        3
+      ],
+      [
+        "EAST HOLLYWOOD NC",
+        2
+      ],
+      [
+        "WESTSIDE NC",
+        2
+      ],
+      [
+        "GLASSELL PARK NC",
+        1
+      ],
+      [
+        "WESTCHESTER/PLAYA NC",
+        1
+      ]
+    ],
+    "total_valuation": 9866645,
+    "plan_check": 13,
+    "largest": {
+      "address": "11355 W Olympic Blvd 600W",
+      "floor": "",
+      "sqft": 10750,
+      "contractor": "",
+      "date": "2026-11-02",
+      "valuation": 400000,
+      "status": "Quality Review Completed",
+      "permit": "26016-10000-30562"
+    }
+  },
+  "last_120_days": {
+    "from": "2026-08-22",
+    "to": "2026-12-20",
+    "permits": 41,
+    "total_sqft": 73227,
+    "median_sqft": 11592,
+    "buildings": 39,
+    "multi_floor_buildings": 10,
+    "grade_a": 3,
+    "top_contractors": [],
+    "top_areas": [
+      [
+        "WESTSIDE NC",
+        16
+      ],
+      [
+        "DOWNTOWN LOS ANGELES",
+        4
+      ],
+      [
+        "DEL REY NC",
+        2
+      ],
+      [
+        "EAST HOLLYWOOD NC",
+        2
+      ],
+      [
+        "WEST LOS ANGELES SAWTELLE NC",
+        2
+      ]
+    ],
+    "total_valuation": 36477705,
+    "plan_check": 26,
+    "largest": {
+      "address": "2049 S Century Park East 2300",
+      "floor": "",
+      "sqft": 24129,
+      "contractor": "",
+      "date": "2026-09-04",
+      "valuation": 1568385,
+      "status": "Issued",
+      "permit": "26016-10000-23888"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-19",
+    "to": "2026-12-20",
+    "permits": 0,
+    "total_sqft": 0,
+    "median_sqft": 0,
+    "buildings": 0,
+    "multi_floor_buildings": 0,
+    "grade_a": 0,
+    "top_contractors": [],
+    "top_areas": []
+  },
+  "samples": [
+    {
+      "address": "2049 S Century Park East 2300",
+      "floor": "",
+      "sqft": 24129,
+      "contractor": "",
+      "date": "2026-09-04",
+      "grade": "B",
+      "valuation": 1568385,
+      "stage": "issued"
+    },
+    {
+      "address": "2049 S Century Park East",
+      "floor": "",
+      "sqft": 15210,
+      "contractor": "",
+      "date": "2026-10-09",
+      "grade": "B",
+      "valuation": 988650,
+      "stage": "issued"
+    },
+    {
+      "address": "5300 S Mcconnell Ave 225 / 250",
+      "floor": "2",
+      "sqft": 12435,
+      "contractor": "",
+      "date": "2026-09-18",
+      "grade": "B",
+      "valuation": 1861075,
+      "stage": "issued"
+    },
+    {
+      "address": "11355 W Olympic Blvd 600W",
+      "floor": "",
+      "sqft": 10750,
+      "contractor": "",
+      "date": "2026-11-02",
+      "grade": "B",
+      "valuation": 400000,
+      "stage": "plan check"
+    },
+    {
+      "address": "12121 W Bluff Creek Dr 510",
+      "floor": "",
+      "sqft": 8000,
+      "contractor": "",
+      "date": "2026-10-22",
+      "grade": "B",
+      "valuation": 581620,
+      "stage": "plan check"
+    }
+  ],
+  "changes": {
+    "permits_week_over_week_pct": null,
+    "permits_month_over_month_pct": -86,
+    "sqft_month_over_month_pct": -100
+  }
+}

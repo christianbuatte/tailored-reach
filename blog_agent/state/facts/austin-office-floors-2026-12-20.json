@@ -1,0 +1,367 @@
+{
+  "machine": "austin-office-floors",
+  "city": "Austin",
+  "record": "office fit-out permits",
+  "run_date": "2026-12-20",
+  "source": [
+    "City of Austin Issued Construction Permits",
+    "https://datahub.austintexas.gov/d/3syk-w9eu"
+  ],
+  "pipeline": {
+    "read": 882,
+    "kept": 89
+  },
+  "last_7_days": {
+    "from": "2026-12-13",
+    "to": "2026-12-20",
+    "permits": 1,
+    "total_sqft": 9762,
+    "median_sqft": 9762,
+    "buildings": 1,
+    "multi_floor_buildings": 0,
+    "grade_a": 0,
+    "top_contractors": [
+      [
+        "RE CRAWFORD CONSTRUCTION LLC",
+        1
+      ]
+    ],
+    "top_areas": [
+      [
+        "78617",
+        1
+      ]
+    ],
+    "largest": {
+      "address": "3500 S Sh 130 Svrd",
+      "floor": "",
+      "sqft": 9762,
+      "contractor": "RE CRAWFORD CONSTRUCTION LLC",
+      "date": "2026-12-15",
+      "valuation": 0,
+      "status": "Active",
+      "permit": "2026-161628 BP"
+    }
+  },
+  "prior_7_days": {
+    "from": "2026-12-06",
+    "to": "2026-12-12",
+    "permits": 5,
+    "total_sqft": 30534,
+    "median_sqft": 4442,
+    "buildings": 5,
+    "multi_floor_buildings": 0,
+    "grade_a": 0,
+    "top_contractors": [
+      [
+        "Hensel Phelps Construction Co.",
+        1
+      ],
+      [
+        "C Brooks Construction",
+        1
+      ],
+      [
+        "Maloba Builders and Services",
+        1
+      ],
+      [
+        "The Burt Group",
+        1
+      ],
+      [
+        "Chalk Line Construction LLC",
+        1
+      ]
+    ],
+    "top_areas": [
+      [
+        "78705",
+        2
+      ],
+      [
+        "78753",
+        1
+      ],
+      [
+        "78746",
+        1
+      ],
+      [
+        "78744",
+        1
+      ]
+    ],
+    "largest": {
+      "address": "2026 Guadalupe St",
+      "floor": "4",
+      "sqft": 11830,
+      "contractor": "Hensel Phelps Construction Co.",
+      "date": "2026-12-09",
+      "valuation": 0,
+      "status": "Active",
+      "permit": "2022-038344 BP"
+    }
+  },
+  "last_30_days": {
+    "from": "2026-11-20",
+    "to": "2026-12-20",
+    "permits": 20,
+    "total_sqft": 207394,
+    "median_sqft": 8845,
+    "buildings": 20,
+    "multi_floor_buildings": 1,
+    "grade_a": 1,
+    "top_contractors": [
+      [
+        "C Brooks Construction",
+        2
+      ],
+      [
+        "S.Watts Group Inc.",
+        2
+      ],
+      [
+        "The Burt Group",
+        2
+      ],
+      [
+        "Jahn Construction LLC",
+        1
+      ],
+      [
+        "Pavillion Construction TX, LLC",
+        1
+      ]
+    ],
+    "top_areas": [
+      [
+        "78701",
+        6
+      ],
+      [
+        "78702",
+        2
+      ],
+      [
+        "78705",
+        2
+      ],
+      [
+        "78704",
+        2
+      ],
+      [
+        "78758",
+        1
+      ]
+    ],
+    "largest": {
+      "address": "3001 Oak Springs Dr",
+      "floor": "",
+      "sqft": 38995,
+      "contractor": "Pavillion Construction TX, LLC",
+      "date": "2026-11-24",
+      "valuation": 0,
+      "status": "Active",
+      "permit": "2026-146189 BP"
+    }
+  },
+  "prior_30_days": {
+    "from": "2026-10-21",
+    "to": "2026-11-19",
+    "permits": 26,
+    "total_sqft": 416109,
+    "median_sqft": 10494,
+    "buildings": 18,
+    "multi_floor_buildings": 7,
+    "grade_a": 5,
+    "top_contractors": [
+      [
+        "Novo Construction",
+        4
+      ],
+      [
+        "Gallant Commercial",
+        3
+      ],
+      [
+        "Rand Construction Corporation",
+        3
+      ],
+      [
+        "Austin Commercial, LP",
+        2
+      ],
+      [
+        "Swinerton Builders Inc.",
+        2
+      ]
+    ],
+    "top_areas": [
+      [
+        "78701",
+        13
+      ],
+      [
+        "78753",
+        3
+      ],
+      [
+        "78735",
+        2
+      ],
+      [
+        "78731",
+        2
+      ],
+      [
+        "78749",
+        1
+      ]
+    ],
+    "largest": {
+      "address": "13929 Center Lake Dr",
+      "floor": "3",
+      "sqft": 65468,
+      "contractor": "Austin Commercial, LP",
+      "date": "2026-10-22",
+      "valuation": 0,
+      "status": "Active",
+      "permit": "2026-137759 BP"
+    }
+  },
+  "last_120_days": {
+    "from": "2026-08-22",
+    "to": "2026-12-20",
+    "permits": 89,
+    "total_sqft": 1182901,
+    "median_sqft": 9705,
+    "buildings": 67,
+    "multi_floor_buildings": 14,
+    "grade_a": 10,
+    "top_contractors": [
+      [
+        "Novo Construction",
+        12
+      ],
+      [
+        "OGH Development",
+        7
+      ],
+      [
+        "Maloba Builders and Services",
+        5
+      ],
+      [
+        "Harvey-Cleary Builders",
+        5
+      ],
+      [
+        "Swinerton Builders Inc.",
+        3
+      ]
+    ],
+    "top_areas": [
+      [
+        "78701",
+        23
+      ],
+      [
+        "78758",
+        10
+      ],
+      [
+        "78705",
+        9
+      ],
+      [
+        "78753",
+        7
+      ],
+      [
+        "78750",
+        4
+      ]
+    ],
+    "largest": {
+      "address": "13929 Center Lake Dr",
+      "floor": "3",
+      "sqft": 65468,
+      "contractor": "Austin Commercial, LP",
+      "date": "2026-10-22",
+      "valuation": 0,
+      "status": "Active",
+      "permit": "2026-137759 BP"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-19",
+    "to": "2026-12-20",
+    "permits": 0,
+    "total_sqft": 0,
+    "median_sqft": 0,
+    "buildings": 0,
+    "multi_floor_buildings": 0,
+    "grade_a": 0,
+    "top_contractors": [],
+    "top_areas": []
+  },
+  "samples": [
+    {
+      "address": "13929 Center Lake Dr",
+      "floor": "3",
+      "sqft": 65468,
+      "contractor": "Austin Commercial, LP",
+      "date": "2026-10-22",
+      "grade": "A",
+      "valuation": 0,
+      "stage": ""
+    },
+    {
+      "address": "5700 S Mopac Expy",
+      "floor": "1",
+      "sqft": 51096,
+      "contractor": "Maloba Builders and Services",
+      "date": "2026-10-30",
+      "grade": "B",
+      "valuation": 0,
+      "stage": ""
+    },
+    {
+      "address": "3443 Ed Bluestein Blvd",
+      "floor": "",
+      "sqft": 44757,
+      "contractor": "RIC (Austin) LLC",
+      "date": "2026-10-01",
+      "grade": "B",
+      "valuation": 0,
+      "stage": ""
+    },
+    {
+      "address": "3001 Oak Springs Dr",
+      "floor": "",
+      "sqft": 38995,
+      "contractor": "Pavillion Construction TX, LLC",
+      "date": "2026-11-24",
+      "grade": "B",
+      "valuation": 0,
+      "stage": ""
+    },
+    {
+      "address": "210 W 6th St",
+      "floor": "",
+      "sqft": 38623,
+      "contractor": "RCC Associates",
+      "date": "2026-11-13",
+      "grade": "B",
+      "valuation": 0,
+      "stage": ""
+    }
+  ],
+  "changes": {
+    "permits_week_over_week_pct": -80,
+    "permits_month_over_month_pct": -23,
+    "sqft_month_over_month_pct": -50
+  }
+}

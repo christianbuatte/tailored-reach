@@ -147,7 +147,7 @@ def tabc_window(leads, since, until):
                    ["Stores (beer, wine or liquor to go)", out["stores"]], ["Asking for late hours", out["late_hours"]],
                    ["Top cities", ", ".join(f"{c} ({n})" for c, n in out["top_cities"][:3])]]
     newest = max(w, key=lambda x: x["submitted"], default=None)
-    out["log"] = {"new": len(w), "detail": f"{out['restaurants']} restaurants, {out['bars']} bars",
+    out["log"] = {"new": len(w), "detail": f"{out['restaurants']} restaurant{'s' * (out['restaurants'] != 1)}, {out['bars']} bar{'s' * (out['bars'] != 1)}",
                   "largest": f"{newest['name']} ({newest['city']})" if newest else ""}
     return out
 

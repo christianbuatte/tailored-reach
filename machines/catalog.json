@@ -41,27 +41,27 @@
         "Owner names that are people, not companies, stay off the public site."
       ],
       "last_run": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "stats": [
           [
-            "745",
+            "749",
             "records read"
           ],
           [
-            "373",
+            "374",
             "kept, last 30 days"
           ],
           [
-            "150",
+            "147",
             "restaurants"
           ],
           [
-            "85",
+            "84",
             "bars and cafes"
           ]
         ]
       },
-      "headline": "373 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
+      "headline": "374 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
       "sample_leads": [
         {
           "cells": [
@@ -148,38 +148,29 @@
         "Hedge, private equity, venture and real estate funds are left out: we keep companies that will spend the money.",
         "Some companies file late or report $0 sold; those are skipped until they report a raise."
       ],
-      "headline": "747 US companies reported raising money in the last 30 days",
+      "headline": "705 US companies reported raising money in the last 30 days",
       "last_run": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "stats": [
           [
-            "3,703",
+            "3,497",
             "records read"
           ],
           [
-            "747",
+            "705",
             "kept, last 30 days"
           ],
           [
-            "$10.31B",
+            "$8.63B",
             "raised"
           ],
           [
-            "118",
+            "113",
             "raised $10M or more"
           ]
         ]
       },
       "sample_leads": [
-        {
-          "cells": [
-            "Linework USA INC.",
-            "Other Technology",
-            "New York, NY",
-            "$1,246,089,809",
-            "2026-11-19"
-          ]
-        },
         {
           "cells": [
             "Stoke Space Technologies, Inc.",
@@ -214,6 +205,15 @@
             "Austin, TX",
             "$260,967,813",
             "2026-11-24"
+          ]
+        },
+        {
+          "cells": [
+            "Brown Advisory Group Holdings LLC",
+            "Other",
+            "Baltimore, MD",
+            "$208,961,316",
+            "2026-12-09"
           ]
         }
       ]
