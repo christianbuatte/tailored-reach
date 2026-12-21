@@ -1,0 +1,367 @@
+{
+  "machine": "tx-new-bars",
+  "city": "Texas",
+  "record": "new liquor-license applications",
+  "run_date": "2026-12-21",
+  "source": [
+    "TABC Pending Original License Applications",
+    "https://data.texas.gov/d/mxm5-tdpj"
+  ],
+  "pipeline": {
+    "read": 755,
+    "kept": 472
+  },
+  "kind": "tabc",
+  "sample_cols": [
+    "Business",
+    "Type",
+    "City",
+    "Filed",
+    "Owner company"
+  ],
+  "samples_title": "Newest bar and restaurant applications",
+  "method": "applications for new licenses at a location that does not have one yet. Renewals, temporary event permits and transfers are left out, and the several license types one place files are rolled into one location. The state file only keeps applications still under review, so approved ones drop out and every count here is a minimum.",
+  "cta": [
+    "Get the full Texas list",
+    "Every new application with business name, address, license types and the owner's contact, delivered daily."
+  ],
+  "last_7_days": {
+    "from": "2026-12-14",
+    "to": "2026-12-21",
+    "count": 109,
+    "permits": 109,
+    "restaurants": 31,
+    "bars": 27,
+    "stores": 51,
+    "late_hours": 14,
+    "top_cities": [
+      [
+        "Houston",
+        11
+      ],
+      [
+        "Austin",
+        7
+      ],
+      [
+        "Humble",
+        4
+      ],
+      [
+        "Dallas",
+        3
+      ],
+      [
+        "Corpus Christi",
+        3
+      ]
+    ],
+    "top_counties": [
+      [
+        "Harris",
+        16
+      ],
+      [
+        "Travis",
+        12
+      ],
+      [
+        "Collin",
+        7
+      ],
+      [
+        "Dallas",
+        5
+      ],
+      [
+        "Tarrant",
+        4
+      ]
+    ],
+    "by_kind": [
+      [
+        "convenience or grocery store",
+        39
+      ],
+      [
+        "restaurant",
+        31
+      ],
+      [
+        "bar or cafe",
+        15
+      ],
+      [
+        "liquor store",
+        12
+      ],
+      [
+        "bar",
+        12
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        109
+      ],
+      [
+        "Restaurants",
+        31
+      ],
+      [
+        "Bars and cafes",
+        27
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        51
+      ],
+      [
+        "Asking for late hours",
+        14
+      ],
+      [
+        "Top cities",
+        "Houston (11), Austin (7), Humble (4)"
+      ]
+    ],
+    "log": {
+      "new": 109,
+      "detail": "31 restaurants, 27 bars",
+      "largest": "Insurgent (Dallas)"
+    }
+  },
+  "last_30_days": {
+    "from": "2026-11-21",
+    "to": "2026-12-21",
+    "count": 370,
+    "permits": 370,
+    "restaurants": 147,
+    "bars": 83,
+    "stores": 140,
+    "late_hours": 52,
+    "top_cities": [
+      [
+        "Houston",
+        42
+      ],
+      [
+        "Dallas",
+        20
+      ],
+      [
+        "Austin",
+        17
+      ],
+      [
+        "San Antonio",
+        15
+      ],
+      [
+        "Fort Worth",
+        11
+      ]
+    ],
+    "top_counties": [
+      [
+        "Harris",
+        61
+      ],
+      [
+        "Dallas",
+        28
+      ],
+      [
+        "Travis",
+        22
+      ],
+      [
+        "Tarrant",
+        21
+      ],
+      [
+        "Bexar",
+        16
+      ]
+    ],
+    "by_kind": [
+      [
+        "restaurant",
+        147
+      ],
+      [
+        "convenience or grocery store",
+        117
+      ],
+      [
+        "bar or cafe",
+        43
+      ],
+      [
+        "bar",
+        40
+      ],
+      [
+        "liquor store",
+        23
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        370
+      ],
+      [
+        "Restaurants",
+        147
+      ],
+      [
+        "Bars and cafes",
+        83
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        140
+      ],
+      [
+        "Asking for late hours",
+        52
+      ],
+      [
+        "Top cities",
+        "Houston (42), Dallas (20), Austin (17)"
+      ]
+    ],
+    "log": {
+      "new": 370,
+      "detail": "147 restaurants, 83 bars",
+      "largest": "Insurgent (Dallas)"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-20",
+    "to": "2026-12-21",
+    "count": 4,
+    "permits": 4,
+    "restaurants": 2,
+    "bars": 0,
+    "stores": 2,
+    "late_hours": 0,
+    "top_cities": [
+      [
+        "Houston",
+        3
+      ],
+      [
+        "Dallas",
+        1
+      ]
+    ],
+    "top_counties": [
+      [
+        "Harris",
+        3
+      ],
+      [
+        "Dallas",
+        1
+      ]
+    ],
+    "by_kind": [
+      [
+        "restaurant",
+        2
+      ],
+      [
+        "liquor store",
+        1
+      ],
+      [
+        "convenience or grocery store",
+        1
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        4
+      ],
+      [
+        "Restaurants",
+        2
+      ],
+      [
+        "Bars and cafes",
+        0
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        2
+      ],
+      [
+        "Asking for late hours",
+        0
+      ],
+      [
+        "Top cities",
+        "Houston (3), Dallas (1)"
+      ]
+    ],
+    "log": {
+      "new": 4,
+      "detail": "2 restaurants, 0 bars",
+      "largest": "Insurgent (Dallas)"
+    }
+  },
+  "samples": [
+    {
+      "cells": [
+        "Insurgent",
+        "restaurant",
+        "Dallas 75201",
+        "2026-12-20",
+        "Insurgent Food LLC"
+      ]
+    },
+    {
+      "cells": [
+        "LA SIPOTA ICE CREAM FRUIT AND SMOOTHIE",
+        "restaurant",
+        "Houston 77045",
+        "2026-12-20",
+        "owner on file"
+      ]
+    },
+    {
+      "cells": [
+        "LA CASITA MEXICAN RESTAURANT",
+        "restaurant",
+        "Pflugerville 78660",
+        "2026-12-19",
+        "LA CASITA MEXICAN RESTAURANT PFLUGERVILLE, LLC"
+      ]
+    },
+    {
+      "cells": [
+        "Freeport Tavern",
+        "bar",
+        "Freeport 77541",
+        "2026-12-18",
+        "Freeport Tavern LLC"
+      ]
+    },
+    {
+      "cells": [
+        "GALLO DE ORO BAR AND GRILL",
+        "restaurant",
+        "Corpus Christi 78415",
+        "2026-12-18",
+        "GTZ 1978, INC."
+      ]
+    }
+  ],
+  "changes": {
+    "note": "no trend comparisons: approved applications leave the state file"
+  }
+}

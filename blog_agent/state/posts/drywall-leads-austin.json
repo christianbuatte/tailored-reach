@@ -1,0 +1,50 @@
+{
+  "slug": "drywall-leads-austin",
+  "type": "lead-gen-guide",
+  "machine": "austin-office-floors",
+  "facts": "blog_agent/state/facts/austin-office-floors-2026-12-21.json",
+  "table": "last_30_days",
+  "trade": "drywall",
+  "title": "Drywall leads in Austin: 19 commercial build-outs permitted Nov 21 to Dec 21, and who is building them (Dec 2026 data)",
+  "description": "Austin permitted 19 office build-outs between Nov 21 and Dec 21, 2026, covering 199,409 sq ft. Each one needs new walls framed and hung. Here are the contractors pulling the permits and how drywall subs can get on their bid lists.",
+  "answer": "The best commercial drywall leads in Austin are office build-out permits, because each one names the general contractor who will hire the drywall sub. Between Nov 21 and Dec 21, 2026, Austin permitted 19 of them, covering 199,409 sq ft with a median job of 9,705 sq ft. Over the last four months it permitted 89, and Novo Construction pulled 12.",
+  "sections": [
+    {
+      "heading": "Who actually hands out commercial drywall work",
+      "body": [
+        "On an office build-out, the tenant does not hire the drywall crew. The general contractor does. So a drywall lead is really a general contractor with a job starting soon and a sub list to fill.",
+        "The permit tells you exactly that. Austin's build-out permits name the address, the floor, the square footage and the contractor. A 9,705 sq ft suite is a few weeks of framing, board, tape and finish. A full floor is a lot more."
+      ]
+    },
+    {
+      "heading": "Why drywall lead services miss this",
+      "body": [
+        "Most paid drywall leads are homeowners asking for patch and repair quotes, sold to several companies at once. Commercial work does not come through those forms. It comes through bid invitations from general contractors, and you only get those once you are on their list.",
+        "The permit file is how you find the contractors worth getting on a list with. Our machine read 881 Austin permit records and kept 89 office build-outs from the last four months. Roofs, signs, fences and finished jobs are dropped."
+      ]
+    },
+    {
+      "heading": "What Austin looks like right now",
+      "body": [
+        "Between Nov 21 and Dec 21, 2026, Austin permitted 19 office build-outs in 19 buildings, 199,409 sq ft in total. The month before had 27 permits and 424,094 sq ft, so this month is down 30% in count and 53% in floor space. Fewer full floors, more single suites.",
+        "Downtown 78701 had 5 of the 19. The largest job is 38,995 sq ft at 3001 Oak Springs Dr, permitted Nov 24 with Pavillion Construction TX, LLC.",
+        "Over the last four months, Austin permitted 89 build-outs covering 1,182,901 sq ft. The busiest contractors were Novo Construction with 12, OGH Development with 7, and Maloba Builders and Services and Harvey-Cleary Builders with 5 each."
+      ]
+    },
+    {
+      "heading": "How to turn permits into bid invitations",
+      "body": [
+        "Start with the contractors who pull the most permits. Novo Construction alone had 12 jobs in four months. Getting on one busy GC's bid list is worth more than chasing single jobs.",
+        "Call the GC's estimator or project manager, not the front desk. Mention the job you saw by address, say you hang and finish commercial interiors at that size, and ask to be added to their sub list for the next one. Send your insurance certificate and a reference job the same day.",
+        "Then work the current permits. A build-out permitted this week usually frames within a few weeks. If the GC already has a drywall sub, ask who handles their overflow. Busy contractors often need a second crew."
+      ]
+    },
+    {
+      "heading": "Get the new permits every morning",
+      "body": [
+        "Our Austin Office Floors machine pulls the city permits daily and sends you each new build-out with the address, floor, size and the general contractor's company, contact and phone."
+      ]
+    }
+  ],
+  "date": "2026-12-21"
+}

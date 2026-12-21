@@ -1,0 +1,57 @@
+{
+  "slug": "staffing-agency-leads-recently-funded-companies",
+  "type": "lead-gen-guide",
+  "machine": "sec-new-funding",
+  "facts": "blog_agent/state/facts/sec-new-funding-2026-12-21.json",
+  "table": "last_30_days",
+  "trade": "staffing-agencies",
+  "title": "How to get clients for a staffing agency: 695 US companies just raised money and are about to hire (Dec 2026 data)",
+  "description": "695 US operating companies reported raising money in SEC Form D filings between Nov 21 and Dec 21, 2026. 338 raised $1M or more. Here is how staffing agencies and recruiters can find them before the job posts go up.",
+  "answer": "The best staffing agency leads are companies that just raised money, because a new round pays for a hiring plan weeks before the job posts go up. Between Nov 21 and Dec 21, 2026, 695 US operating companies filed SEC Form D notices reporting money raised. 338 raised $1M or more and 108 raised $10M or more.",
+  "sections": [
+    {
+      "heading": "Why funding beats job boards for staffing leads",
+      "body": [
+        "By the time a role is posted on a job board, the company has usually already called the recruiters it knows. You are competing with them and with every other agency that scrapes the same postings.",
+        "A funding round comes first. When a company closes a round, it has a budget and a plan for who to hire with it. The first conversations about those roles happen in the weeks right after the money lands. That is when a cold call from a recruiter is welcome instead of annoying."
+      ]
+    },
+    {
+      "heading": "Where to see who just raised",
+      "body": [
+        "In the US, a company raising a private round files a Form D with the SEC. It is public the day it is filed. It names the company, its address, its industry, the amount sold so far and the executives and directors on the filing.",
+        "The catch is volume and noise. Our machine read 3,432 Form D filings in the last month. Most were investment funds, trusts, insurance accounts and real estate partnerships, none of which hire. It kept 695 US operating companies, one row per company."
+      ]
+    },
+    {
+      "heading": "What the last month looks like",
+      "body": [
+        "695 companies reported raising money between Nov 21 and Dec 21, 2026. The median raise was $875,000. 338 raised $1M or more, and 108 raised $10M or more.",
+        "California had 158 of them, New York 61, Texas 58, Florida 32 and Massachusetts 30. By city, New York had 36, San Francisco 33, Austin 19 and Atlanta 11.",
+        "Technology companies were 274 of the 695, health care 61, biotech 38 and manufacturing 33. In the last week alone, 204 companies filed, up 28% on the week before."
+      ]
+    },
+    {
+      "heading": "Which raises to call first",
+      "body": [
+        "Skip the giant rounds unless you already have a way in. A company that just raised hundreds of millions gets calls from every large agency in the country and usually has an in-house recruiting team.",
+        "The sweet spot for most agencies is $1M to $10M. That is a company going from a handful of people to its first real team: an engineering lead, a first sales hire, an operations manager, a controller. They rarely have a recruiter on staff and they need to move fast.",
+        "Match your desk to the industry. A health care raise needs clinical and regulatory people. A manufacturing raise needs plant and supply chain roles. A software raise needs engineers and sales."
+      ]
+    },
+    {
+      "heading": "What to say",
+      "body": [
+        "Call the founder or the executive named on the filing within two weeks. Keep it short: you saw the round, congratulations, you place the exact roles companies at this stage hire first, and you can send three candidates this week. Offer something concrete, not a capabilities deck.",
+        "If they say they are not hiring yet, ask when the plan starts and call back then. The round tells you they will."
+      ]
+    },
+    {
+      "heading": "Get the new filings every morning",
+      "body": [
+        "Our New Funding Rounds machine pulls SEC Form D filings daily, drops funds, trusts and real estate vehicles and sends you each new operating company with the amount raised, industry, location and the people named on the filing."
+      ]
+    }
+  ],
+  "date": "2026-12-21"
+}
