@@ -1,0 +1,391 @@
+{
+  "machine": "tx-new-bars",
+  "city": "Texas",
+  "record": "new liquor-license applications",
+  "run_date": "2026-12-22",
+  "source": [
+    "TABC Pending Original License Applications",
+    "https://data.texas.gov/d/mxm5-tdpj"
+  ],
+  "pipeline": {
+    "read": 739,
+    "kept": 461
+  },
+  "kind": "tabc",
+  "sample_cols": [
+    "Business",
+    "Type",
+    "City",
+    "Filed",
+    "Owner company"
+  ],
+  "samples_title": "Newest bar and restaurant applications",
+  "method": "applications for new licenses at a location that does not have one yet. Renewals, temporary event permits and transfers are left out, and the several license types one place files are rolled into one location. The state file only keeps applications still under review, so approved ones drop out and every count here is a minimum.",
+  "cta": [
+    "Get the full Texas list",
+    "Every new application with business name, address, license types and the owner's contact, delivered daily."
+  ],
+  "last_7_days": {
+    "from": "2026-12-15",
+    "to": "2026-12-22",
+    "count": 103,
+    "permits": 103,
+    "restaurants": 34,
+    "bars": 25,
+    "stores": 44,
+    "late_hours": 12,
+    "top_cities": [
+      [
+        "Houston",
+        10
+      ],
+      [
+        "Austin",
+        7
+      ],
+      [
+        "Dallas",
+        6
+      ],
+      [
+        "Corpus Christi",
+        4
+      ],
+      [
+        "Humble",
+        4
+      ]
+    ],
+    "top_counties": [
+      [
+        "Harris",
+        15
+      ],
+      [
+        "Travis",
+        13
+      ],
+      [
+        "Dallas",
+        9
+      ],
+      [
+        "Collin",
+        6
+      ],
+      [
+        "Nueces",
+        4
+      ]
+    ],
+    "by_kind": [
+      [
+        "restaurant",
+        34
+      ],
+      [
+        "convenience or grocery store",
+        33
+      ],
+      [
+        "bar or cafe",
+        14
+      ],
+      [
+        "liquor store",
+        11
+      ],
+      [
+        "bar",
+        11
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        103
+      ],
+      [
+        "Restaurants",
+        34
+      ],
+      [
+        "Bars and cafes",
+        25
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        44
+      ],
+      [
+        "Asking for late hours",
+        12
+      ],
+      [
+        "Top cities",
+        "Houston (10), Austin (7), Dallas (6)"
+      ]
+    ],
+    "log": {
+      "new": 103,
+      "detail": "34 restaurants, 25 bars",
+      "largest": "Haute Tea (Pearland)"
+    }
+  },
+  "last_30_days": {
+    "from": "2026-11-22",
+    "to": "2026-12-22",
+    "count": 367,
+    "permits": 367,
+    "restaurants": 149,
+    "bars": 83,
+    "stores": 135,
+    "late_hours": 48,
+    "top_cities": [
+      [
+        "Houston",
+        40
+      ],
+      [
+        "Dallas",
+        22
+      ],
+      [
+        "Austin",
+        17
+      ],
+      [
+        "San Antonio",
+        15
+      ],
+      [
+        "Fort Worth",
+        11
+      ]
+    ],
+    "top_counties": [
+      [
+        "Harris",
+        59
+      ],
+      [
+        "Dallas",
+        30
+      ],
+      [
+        "Travis",
+        23
+      ],
+      [
+        "Tarrant",
+        21
+      ],
+      [
+        "Bexar",
+        15
+      ]
+    ],
+    "by_kind": [
+      [
+        "restaurant",
+        149
+      ],
+      [
+        "convenience or grocery store",
+        114
+      ],
+      [
+        "bar or cafe",
+        44
+      ],
+      [
+        "bar",
+        39
+      ],
+      [
+        "liquor store",
+        21
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        367
+      ],
+      [
+        "Restaurants",
+        149
+      ],
+      [
+        "Bars and cafes",
+        83
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        135
+      ],
+      [
+        "Asking for late hours",
+        48
+      ],
+      [
+        "Top cities",
+        "Houston (40), Dallas (22), Austin (17)"
+      ]
+    ],
+    "log": {
+      "new": 367,
+      "detail": "149 restaurants, 83 bars",
+      "largest": "Haute Tea (Pearland)"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-21",
+    "to": "2026-12-22",
+    "count": 17,
+    "permits": 17,
+    "restaurants": 11,
+    "bars": 2,
+    "stores": 4,
+    "late_hours": 0,
+    "top_cities": [
+      [
+        "Dallas",
+        3
+      ],
+      [
+        "Pearland",
+        1
+      ],
+      [
+        "Mineral Wells",
+        1
+      ],
+      [
+        "Nada",
+        1
+      ],
+      [
+        "Abilene",
+        1
+      ]
+    ],
+    "top_counties": [
+      [
+        "Dallas",
+        4
+      ],
+      [
+        "Brazoria",
+        1
+      ],
+      [
+        "Palo Pinto",
+        1
+      ],
+      [
+        "Colorado",
+        1
+      ],
+      [
+        "Taylor",
+        1
+      ]
+    ],
+    "by_kind": [
+      [
+        "restaurant",
+        11
+      ],
+      [
+        "convenience or grocery store",
+        4
+      ],
+      [
+        "bar or cafe",
+        2
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        17
+      ],
+      [
+        "Restaurants",
+        11
+      ],
+      [
+        "Bars and cafes",
+        2
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        4
+      ],
+      [
+        "Asking for late hours",
+        0
+      ],
+      [
+        "Top cities",
+        "Dallas (3), Pearland (1), Mineral Wells (1)"
+      ]
+    ],
+    "log": {
+      "new": 17,
+      "detail": "11 restaurants, 2 bars",
+      "largest": "Haute Tea (Pearland)"
+    }
+  },
+  "samples": [
+    {
+      "cells": [
+        "Haute Tea",
+        "restaurant",
+        "Pearland 77584",
+        "2026-12-22",
+        "Texas Tea Company LLC"
+      ]
+    },
+    {
+      "cells": [
+        "TIMEOUT BY THE BAKER",
+        "restaurant",
+        "Mineral Wells 76067",
+        "2026-12-22",
+        "TIMEOUT BY THE BAKER LLC"
+      ]
+    },
+    {
+      "cells": [
+        "CILANTRO'S MEXICAN FOOD LLC",
+        "restaurant",
+        "Abilene 79603",
+        "2026-12-21",
+        "CILANTRO'S MEXICAN FOOD LLC"
+      ]
+    },
+    {
+      "cells": [
+        "Gator Bait bar and grill",
+        "restaurant",
+        "Lott 76656",
+        "2026-12-21",
+        "owner on file"
+      ]
+    },
+    {
+      "cells": [
+        "Hudson House",
+        "restaurant",
+        "Katy 77494",
+        "2026-12-21",
+        "Hudson House Katy LC, LLC"
+      ]
+    }
+  ],
+  "changes": {
+    "note": "no trend comparisons: approved applications leave the state file"
+  }
+}

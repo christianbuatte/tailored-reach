@@ -1,0 +1,57 @@
+{
+  "slug": "msp-leads-recently-funded-companies",
+  "type": "lead-gen-guide",
+  "machine": "sec-new-funding",
+  "facts": "blog_agent/state/facts/sec-new-funding-2026-12-22.json",
+  "table": "last_30_days",
+  "trade": "managed-it",
+  "title": "MSP leads: 722 US companies raised money in the last month and are about to need IT (Dec 2026 data)",
+  "description": "722 US operating companies reported new funding in SEC Form D filings between Nov 22 and Dec 22, 2026, 349 of them $1M or more. Here is why a new round is the moment a company outgrows DIY IT, and how MSPs can reach them first.",
+  "answer": "A company that just raised money is the best MSP lead there is, because new hires need laptops, accounts and security set up within weeks and the founder is still doing IT on the side. Between Nov 22 and Dec 22, 2026, 722 US operating companies filed SEC Form D notices reporting a raise. 349 raised $1M or more, and 64 were health care companies with compliance rules to meet.",
+  "sections": [
+    {
+      "heading": "The moment a company stops doing its own IT",
+      "body": [
+        "Most small companies run IT the same way: a founder or an office manager buys laptops on a credit card, sets up email and hopes nothing breaks. That works for five people.",
+        "A funding round breaks it. The company is about to double, investors start asking about security, and somebody has to onboard and offboard people properly. That is the window for a managed service provider, and it opens the week the money lands."
+      ]
+    },
+    {
+      "heading": "Why most MSP lead lists are stale",
+      "body": [
+        "The usual MSP leads are firmographic lists: small companies in your area sorted by headcount. Most of them already have an IT provider and a contract that runs another year.",
+        "A Form D filing shows you who is changing right now. It is public the day it is filed and lists the company, its address, industry and the executives on the round. Our machine read 3,599 of them in the last month and kept 722 US operating companies after dropping funds, trusts, insurance accounts and real estate partnerships."
+      ]
+    },
+    {
+      "heading": "What the last month looks like",
+      "body": [
+        "722 companies reported $9,110,166,308 raised between Nov 22 and Dec 22, 2026. The median raise was $870,947. 349 raised $1M or more and 114 raised $10M or more.",
+        "California had 163, New York 62, Texas 62, Massachusetts 33 and Florida 33. By city: New York 37, San Francisco 35, Austin 21, Atlanta 12.",
+        "Technology companies were 285 of the 722. Health care was 64, biotech 39 and manufacturing 34. In the last week, 199 companies filed, up 20% on the week before."
+      ]
+    },
+    {
+      "heading": "Which ones to call",
+      "body": [
+        "Local first. An MSP sells best within driving distance, so filter to your metro. Austin alone had 21 in a month.",
+        "Health care and biotech next. Those companies need HIPAA-ready setups, access controls and audit trails, and they cannot fake it for long. A new round is usually when someone tells them to fix it.",
+        "Then the $1M to $10M range. Big rounds hire an IT director. Small rounds hire an MSP."
+      ]
+    },
+    {
+      "heading": "What to say",
+      "body": [
+        "Call the executive named on the filing within two weeks. Skip the service catalog. Say you saw the round, you set up companies at exactly this stage, and you can have every new hire's laptop, accounts and security ready on their first day. Offer a short security check as the first step.",
+        "If they already have someone, ask who handles onboarding when they hire a batch of people in one month. That question usually finds the gap."
+      ]
+    },
+    {
+      "heading": "Get the new filings every morning",
+      "body": [
+        "Our New Funding Rounds machine pulls SEC Form D filings daily and sends you each new operating company with the amount raised, industry, address and the people named on the filing."
+      ]
+    }
+  ],
+  "date": "2026-12-22"
+}

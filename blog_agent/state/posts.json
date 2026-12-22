@@ -1,5 +1,27 @@
 [
   {
+    "slug": "msp-leads-recently-funded-companies",
+    "title": "MSP leads: 722 US companies raised money in the last month and are about to need IT (Dec 2026 data)",
+    "description": "722 US operating companies reported new funding in SEC Form D filings between Nov 22 and Dec 22, 2026, 349 of them $1M or more. Here is why a new round is the moment a company outgrows DIY IT, and how MSPs can reach them first.",
+    "date": "2026-12-22",
+    "machine": "sec-new-funding",
+    "city": "United States",
+    "type": "lead-gen-guide",
+    "trade": "managed-it",
+    "status": "published"
+  },
+  {
+    "slug": "restaurant-supplier-leads-houston",
+    "title": "New restaurant openings in Houston: where food and beverage suppliers find them first (Dec 2026 data)",
+    "description": "Houston had 40 new liquor-license applications between Nov 22 and Dec 22, 2026, and Harris County 59. Statewide, at least 149 Texas restaurants and 83 bars applied. Here is how food, beverage and equipment suppliers can reach them before opening day.",
+    "date": "2026-12-22",
+    "machine": "tx-new-bars",
+    "city": "Texas",
+    "type": "lead-gen-guide",
+    "trade": "restaurant-suppliers",
+    "status": "published"
+  },
+  {
     "slug": "staffing-agency-leads-recently-funded-companies",
     "title": "How to get clients for a staffing agency: 695 US companies just raised money and are about to hire (Dec 2026 data)",
     "description": "695 US operating companies reported raising money in SEC Form D filings between Nov 21 and Dec 21, 2026. 338 raised $1M or more. Here is how staffing agencies and recruiters can find them before the job posts go up.",

@@ -41,18 +41,18 @@
         "Owner names that are people, not companies, stay off the public site."
       ],
       "last_run": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "stats": [
           [
-            "755",
+            "739",
             "records read"
           ],
           [
-            "370",
+            "367",
             "kept, last 30 days"
           ],
           [
-            "147",
+            "149",
             "restaurants"
           ],
           [
@@ -61,51 +61,51 @@
           ]
         ]
       },
-      "headline": "370 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
+      "headline": "367 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
       "sample_leads": [
         {
           "cells": [
-            "Insurgent",
+            "Haute Tea",
             "restaurant",
-            "Dallas 75201",
-            "2026-12-20",
-            "Insurgent Food LLC"
+            "Pearland 77584",
+            "2026-12-22",
+            "Texas Tea Company LLC"
           ]
         },
         {
           "cells": [
-            "LA SIPOTA ICE CREAM FRUIT AND SMOOTHIE",
+            "TIMEOUT BY THE BAKER",
             "restaurant",
-            "Houston 77045",
-            "2026-12-20",
+            "Mineral Wells 76067",
+            "2026-12-22",
+            "TIMEOUT BY THE BAKER LLC"
+          ]
+        },
+        {
+          "cells": [
+            "CILANTRO'S MEXICAN FOOD LLC",
+            "restaurant",
+            "Abilene 79603",
+            "2026-12-21",
+            "CILANTRO'S MEXICAN FOOD LLC"
+          ]
+        },
+        {
+          "cells": [
+            "Gator Bait bar and grill",
+            "restaurant",
+            "Lott 76656",
+            "2026-12-21",
             "owner on file"
           ]
         },
         {
           "cells": [
-            "LA CASITA MEXICAN RESTAURANT",
+            "Hudson House",
             "restaurant",
-            "Pflugerville 78660",
-            "2026-12-19",
-            "LA CASITA MEXICAN RESTAURANT PFLUGERVILLE, LLC"
-          ]
-        },
-        {
-          "cells": [
-            "Freeport Tavern",
-            "bar",
-            "Freeport 77541",
-            "2026-12-18",
-            "Freeport Tavern LLC"
-          ]
-        },
-        {
-          "cells": [
-            "GALLO DE ORO BAR AND GRILL",
-            "restaurant",
-            "Corpus Christi 78415",
-            "2026-12-18",
-            "GTZ 1978, INC."
+            "Katy 77494",
+            "2026-12-21",
+            "Hudson House Katy LC, LLC"
           ]
         }
       ]
@@ -148,24 +148,24 @@
         "Hedge, private equity, venture and real estate funds are left out: we keep companies that will spend the money.",
         "Some companies file late or report $0 sold; those are skipped until they report a raise."
       ],
-      "headline": "699 US companies reported raising money in the last 30 days",
+      "headline": "722 US companies reported raising money in the last 30 days",
       "last_run": {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "stats": [
           [
-            "3,432",
+            "3,599",
             "records read"
           ],
           [
-            "699",
+            "722",
             "kept, last 30 days"
           ],
           [
-            "$8.59B",
+            "$9.11B",
             "raised"
           ],
           [
-            "112",
+            "114",
             "raised $10M or more"
           ]
         ]
@@ -191,6 +191,15 @@
         },
         {
           "cells": [
+            "Exa Labs Inc.",
+            "Other Technology",
+            "San Francisco, CA",
+            "$464,101,170",
+            "2026-12-21"
+          ]
+        },
+        {
+          "cells": [
             "SignSplit PBC",
             "Other Technology",
             "New York, NY",
@@ -205,15 +214,6 @@
             "Austin, TX",
             "$260,967,813",
             "2026-11-24"
-          ]
-        },
-        {
-          "cells": [
-            "Brown Advisory Group Holdings LLC",
-            "Other",
-            "Baltimore, MD",
-            "$208,961,316",
-            "2026-12-09"
           ]
         }
       ]

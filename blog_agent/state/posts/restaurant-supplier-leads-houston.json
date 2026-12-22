@@ -1,0 +1,50 @@
+{
+  "slug": "restaurant-supplier-leads-houston",
+  "type": "lead-gen-guide",
+  "machine": "tx-new-bars",
+  "facts": "blog_agent/state/facts/tx-new-bars-2026-12-22.json",
+  "table": "last_30_days",
+  "trade": "restaurant-suppliers",
+  "title": "New restaurant openings in Houston: where food and beverage suppliers find them first (Dec 2026 data)",
+  "description": "Houston had 40 new liquor-license applications between Nov 22 and Dec 22, 2026, and Harris County 59. Statewide, at least 149 Texas restaurants and 83 bars applied. Here is how food, beverage and equipment suppliers can reach them before opening day.",
+  "answer": "New restaurant openings in Houston show up first in the Texas liquor-license file, weeks before the doors open. Between Nov 22 and Dec 22, 2026, Houston had 40 new applications and Harris County 59, the most of any county. Statewide, at least 149 restaurants, 83 bars and 135 stores applied.",
+  "sections": [
+    {
+      "heading": "When a new restaurant picks its suppliers",
+      "body": [
+        "A restaurant sets up its food distributor, beverage reps, smallwares, ice machine and equipment lease before it opens, not after. Once the first menu is printed and the walk-in is stocked, switching is a hassle the owner avoids for a year or more.",
+        "So the window for a supplier is the build-out: after the lease is signed, before the opening date. In Texas, that is also when the owner files for a liquor license at the new address."
+      ]
+    },
+    {
+      "heading": "What the TABC file tells you",
+      "body": [
+        "Each application names the business, the company that owns it and the address. The license types tell you what kind of place it is. A food and beverage certificate means a full restaurant. A mixed beverage permit means a full bar. A late-hours request means it stays open past midnight.",
+        "The raw file mixes in convenience stores, nonprofit event permits and existing places changing paperwork. Our machine read 739 application records and kept 461 new locations statewide, one row per place."
+      ]
+    },
+    {
+      "heading": "Houston and the rest of Texas right now",
+      "body": [
+        "Between Nov 22 and Dec 22, 2026, Houston had 40 new applications. Harris County had 59, ahead of Dallas County with 30, Travis with 23, Tarrant with 21 and Bexar with 15.",
+        "Across Texas, 367 new locations applied: 149 restaurants, 83 bars and cafes and 135 beer, wine and liquor stores. 48 asked for late hours.",
+        "These are minimums. The state file only keeps applications still under review, so places approved quickly drop out before anyone counts them."
+      ]
+    },
+    {
+      "heading": "How suppliers should work these leads",
+      "body": [
+        "Sort by type. A food and beverage certificate is a kitchen that needs a broadline distributor, produce, smallwares and equipment. A bar with late hours needs beer, wine and spirits reps, glassware and ice.",
+        "Visit before you call. A new restaurant under construction usually has the owner or GM on site most days. Bring a one-page opening order with prices and a delivery day, and ask what they have not lined up yet.",
+        "Keep the county view in mind if you run routes. Harris County alone had 59 new locations, enough to justify a dedicated opening-accounts rep."
+      ]
+    },
+    {
+      "heading": "Get the new applications every morning",
+      "body": [
+        "Our Texas New Bars and Restaurants machine pulls the TABC file every day and sends you each new location with the business name, owning company, address, type and filing date."
+      ]
+    }
+  ],
+  "date": "2026-12-22"
+}

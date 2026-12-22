@@ -1,0 +1,259 @@
+{
+  "machine": "la-office-floors",
+  "city": "Los Angeles",
+  "record": "office tenant-improvement permits",
+  "run_date": "2026-12-22",
+  "source": [
+    "LADBS Building Permits Submitted",
+    "https://data.lacity.org/d/gwh9-jnip"
+  ],
+  "pipeline": {
+    "read": 371,
+    "kept": 46
+  },
+  "last_7_days": {
+    "from": "2026-12-15",
+    "to": "2026-12-22",
+    "permits": 0,
+    "total_sqft": 0,
+    "median_sqft": 0,
+    "buildings": 0,
+    "multi_floor_buildings": 0,
+    "grade_a": 0,
+    "top_contractors": [],
+    "top_areas": []
+  },
+  "prior_7_days": {
+    "from": "2026-12-08",
+    "to": "2026-12-14",
+    "permits": 3,
+    "total_sqft": 0,
+    "median_sqft": 0,
+    "buildings": 2,
+    "multi_floor_buildings": 1,
+    "grade_a": 0,
+    "top_contractors": [],
+    "top_areas": [
+      [
+        "WESTSIDE NC",
+        2
+      ],
+      [
+        "CENTRAL HOLLYWOOD NC",
+        1
+      ]
+    ],
+    "total_valuation": 2605934,
+    "plan_check": 3,
+    "largest": {
+      "address": "1999 S Avenue Of The Stars",
+      "floor": "",
+      "sqft": 0,
+      "contractor": "",
+      "date": "2026-12-09",
+      "valuation": 1068000,
+      "status": "Corrections Issued",
+      "permit": "26016-10000-33966"
+    }
+  },
+  "last_30_days": {
+    "from": "2026-11-22",
+    "to": "2026-12-22",
+    "permits": 7,
+    "total_sqft": 0,
+    "median_sqft": 0,
+    "buildings": 6,
+    "multi_floor_buildings": 2,
+    "grade_a": 0,
+    "top_contractors": [],
+    "top_areas": [
+      [
+        "WESTSIDE NC",
+        3
+      ],
+      [
+        "CENTRAL HOLLYWOOD NC",
+        2
+      ],
+      [
+        "DOWNTOWN LOS ANGELES",
+        1
+      ],
+      [
+        "SHERMAN OAKS NC",
+        1
+      ]
+    ],
+    "total_valuation": 5521134,
+    "plan_check": 7,
+    "largest": {
+      "address": "1200 N Cahuenga Blvd 2A",
+      "floor": "",
+      "sqft": 0,
+      "contractor": "",
+      "date": "2026-11-23",
+      "valuation": 1400000,
+      "status": "Quality Review Completed",
+      "permit": "26016-10000-31666"
+    }
+  },
+  "prior_30_days": {
+    "from": "2026-10-23",
+    "to": "2026-11-21",
+    "permits": 13,
+    "total_sqft": 13453,
+    "median_sqft": 6726,
+    "buildings": 13,
+    "multi_floor_buildings": 2,
+    "grade_a": 0,
+    "top_contractors": [],
+    "top_areas": [
+      [
+        "DOWNTOWN LOS ANGELES",
+        3
+      ],
+      [
+        "EAST HOLLYWOOD NC",
+        2
+      ],
+      [
+        "WESTSIDE NC",
+        2
+      ],
+      [
+        "GLASSELL PARK NC",
+        1
+      ],
+      [
+        "CENTRAL HOLLYWOOD NC",
+        1
+      ]
+    ],
+    "total_valuation": 9285025,
+    "plan_check": 12,
+    "largest": {
+      "address": "11355 W Olympic Blvd 600W",
+      "floor": "",
+      "sqft": 10750,
+      "contractor": "",
+      "date": "2026-11-02",
+      "valuation": 400000,
+      "status": "Quality Review Completed",
+      "permit": "26016-10000-30562"
+    }
+  },
+  "last_120_days": {
+    "from": "2026-08-24",
+    "to": "2026-12-22",
+    "permits": 46,
+    "total_sqft": 73227,
+    "median_sqft": 11592,
+    "buildings": 43,
+    "multi_floor_buildings": 13,
+    "grade_a": 3,
+    "top_contractors": [],
+    "top_areas": [
+      [
+        "WESTSIDE NC",
+        18
+      ],
+      [
+        "DOWNTOWN LOS ANGELES",
+        5
+      ],
+      [
+        "CENTRAL HOLLYWOOD NC",
+        3
+      ],
+      [
+        "DEL REY NC",
+        2
+      ],
+      [
+        "EAST HOLLYWOOD NC",
+        2
+      ]
+    ],
+    "total_valuation": 41233639,
+    "plan_check": 31,
+    "largest": {
+      "address": "2049 S Century Park East 2300",
+      "floor": "",
+      "sqft": 24129,
+      "contractor": "",
+      "date": "2026-09-04",
+      "valuation": 1568385,
+      "status": "Issued",
+      "permit": "26016-10000-23888"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-21",
+    "to": "2026-12-22",
+    "permits": 0,
+    "total_sqft": 0,
+    "median_sqft": 0,
+    "buildings": 0,
+    "multi_floor_buildings": 0,
+    "grade_a": 0,
+    "top_contractors": [],
+    "top_areas": []
+  },
+  "samples": [
+    {
+      "address": "2049 S Century Park East 2300",
+      "floor": "",
+      "sqft": 24129,
+      "contractor": "",
+      "date": "2026-09-04",
+      "grade": "B",
+      "valuation": 1568385,
+      "stage": "issued"
+    },
+    {
+      "address": "2049 S Century Park East",
+      "floor": "",
+      "sqft": 15210,
+      "contractor": "",
+      "date": "2026-10-09",
+      "grade": "B",
+      "valuation": 988650,
+      "stage": "issued"
+    },
+    {
+      "address": "5300 S Mcconnell Ave 225 / 250",
+      "floor": "2",
+      "sqft": 12435,
+      "contractor": "",
+      "date": "2026-09-18",
+      "grade": "B",
+      "valuation": 1861075,
+      "stage": "issued"
+    },
+    {
+      "address": "11355 W Olympic Blvd 600W",
+      "floor": "",
+      "sqft": 10750,
+      "contractor": "",
+      "date": "2026-11-02",
+      "grade": "B",
+      "valuation": 400000,
+      "stage": "plan check"
+    },
+    {
+      "address": "12121 W Bluff Creek Dr 510",
+      "floor": "",
+      "sqft": 8000,
+      "contractor": "",
+      "date": "2026-10-22",
+      "grade": "B",
+      "valuation": 581620,
+      "stage": "plan check"
+    }
+  ],
+  "changes": {
+    "permits_week_over_week_pct": -100,
+    "permits_month_over_month_pct": -46,
+    "sqft_month_over_month_pct": -100
+  }
+}
