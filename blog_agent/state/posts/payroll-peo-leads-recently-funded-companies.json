@@ -1,0 +1,57 @@
+{
+  "slug": "payroll-peo-leads-recently-funded-companies",
+  "type": "lead-gen-guide",
+  "machine": "sec-new-funding",
+  "facts": "blog_agent/state/facts/sec-new-funding-2026-12-23.json",
+  "table": "last_30_days",
+  "trade": "payroll-peo",
+  "title": "Payroll leads: 769 US companies just raised money and are about to run a real payroll (Dec 2026 data)",
+  "description": "769 US operating companies reported new funding in SEC Form D filings between Nov 23 and Dec 23, 2026. 373 raised $1M or more. Here is why the weeks after a round are when payroll, PEO and benefits decisions get made.",
+  "answer": "The best payroll and PEO leads are companies that just raised money, because the first hires after a round force a decision on payroll, benefits and HR that the founder has been putting off. Between Nov 23 and Dec 23, 2026, 769 US operating companies filed SEC Form D notices reporting a raise. The median was $871,895, and 373 raised $1M or more.",
+  "sections": [
+    {
+      "heading": "Why the round is the trigger",
+      "body": [
+        "Before a round, a lot of small companies pay a few people through a starter payroll app, or pay contractors and skip benefits entirely. It is cheap and nobody complains.",
+        "After a round, three things change at once. The company hires employees in new states, candidates ask about health insurance, and investors ask whether payroll taxes and filings are handled properly. That is when a founder starts comparing payroll providers and PEOs."
+      ]
+    },
+    {
+      "heading": "How to see who just raised",
+      "body": [
+        "Every private round in the US comes with a Form D filed with the SEC. It is public on the day it is filed and lists the company, address, industry, amount sold and the executives on the round.",
+        "Most Form D filings are funds and real estate vehicles that never run a payroll. Our machine read 3,888 filings in the last month and kept 769 US operating companies, one row per company."
+      ]
+    },
+    {
+      "heading": "What the last month looks like",
+      "body": [
+        "769 companies reported $9,539,055,255 raised between Nov 23 and Dec 23, 2026. The median raise was $871,895. 373 raised $1M or more and 123 raised $10M or more.",
+        "California had 171, Texas 69, New York 66, Massachusetts 36 and Florida 34. By city: New York 39, San Francisco 38, Austin 22 and Atlanta 13.",
+        "In the last week, 217 companies filed, up 36% on the week before. Year-end is busy: many rounds close before the calendar flips."
+      ]
+    },
+    {
+      "heading": "Which raises to go after",
+      "body": [
+        "For a PEO, the sweet spot is a company that raised $1M to $10M and is hiring its first real team. Big enough to need benefits, too small to build an HR team.",
+        "For payroll-only providers, look at companies hiring outside their home state. A Delaware company with an address in Austin or Atlanta is about to deal with multi-state payroll taxes, and most starter tools handle that badly.",
+        "Health care and biotech companies are worth a separate pitch. They hire specialized staff who expect strong benefits from day one."
+      ]
+    },
+    {
+      "heading": "What to say",
+      "body": [
+        "Reach the founder or the finance lead named on the filing within the first few weeks. Mention the round, then ask one question: how are you handling benefits for the people you are about to hire? Most founders have not decided yet.",
+        "Offer a side-by-side cost comparison for their headcount plan, not a demo. Founders who just raised are counting runway and will read numbers before they read features."
+      ]
+    },
+    {
+      "heading": "Get the new filings every morning",
+      "body": [
+        "Our New Funding Rounds machine pulls SEC Form D filings daily and sends you each new operating company with the amount raised, industry, address and the people named on the filing."
+      ]
+    }
+  ],
+  "date": "2026-12-23"
+}

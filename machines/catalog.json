@@ -41,28 +41,55 @@
         "Owner names that are people, not companies, stay off the public site."
       ],
       "last_run": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "stats": [
           [
-            "739",
+            "717",
             "records read"
           ],
           [
-            "367",
+            "363",
             "kept, last 30 days"
           ],
           [
-            "149",
+            "145",
             "restaurants"
           ],
           [
-            "83",
+            "82",
             "bars and cafes"
           ]
         ]
       },
-      "headline": "367 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
+      "headline": "363 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
       "sample_leads": [
+        {
+          "cells": [
+            "Brute",
+            "bar",
+            "Dallas 75206",
+            "2026-12-23",
+            "Salt Steel Service LLC"
+          ]
+        },
+        {
+          "cells": [
+            "Buffalo Joe\u2019s",
+            "restaurant",
+            "Paris 75460",
+            "2026-12-22",
+            "Dash Eight Management LLC"
+          ]
+        },
+        {
+          "cells": [
+            "Happy Family Chinese Buffet",
+            "restaurant",
+            "Humble 77338",
+            "2026-12-22",
+            "1960 CL LLC"
+          ]
+        },
         {
           "cells": [
             "Haute Tea",
@@ -74,38 +101,11 @@
         },
         {
           "cells": [
-            "TIMEOUT BY THE BAKER",
-            "restaurant",
-            "Mineral Wells 76067",
+            "The Sapphire Lounge Hookah and Bar",
+            "bar",
+            "Richmond 77407",
             "2026-12-22",
-            "TIMEOUT BY THE BAKER LLC"
-          ]
-        },
-        {
-          "cells": [
-            "CILANTRO'S MEXICAN FOOD LLC",
-            "restaurant",
-            "Abilene 79603",
-            "2026-12-21",
-            "CILANTRO'S MEXICAN FOOD LLC"
-          ]
-        },
-        {
-          "cells": [
-            "Gator Bait bar and grill",
-            "restaurant",
-            "Lott 76656",
-            "2026-12-21",
-            "owner on file"
-          ]
-        },
-        {
-          "cells": [
-            "Hudson House",
-            "restaurant",
-            "Katy 77494",
-            "2026-12-21",
-            "Hudson House Katy LC, LLC"
+            "Sapphire Sugarland, LLC"
           ]
         }
       ]
@@ -148,24 +148,24 @@
         "Hedge, private equity, venture and real estate funds are left out: we keep companies that will spend the money.",
         "Some companies file late or report $0 sold; those are skipped until they report a raise."
       ],
-      "headline": "722 US companies reported raising money in the last 30 days",
+      "headline": "769 US companies reported raising money in the last 30 days",
       "last_run": {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "stats": [
           [
-            "3,599",
+            "3,888",
             "records read"
           ],
           [
-            "722",
+            "769",
             "kept, last 30 days"
           ],
           [
-            "$9.11B",
+            "$9.54B",
             "raised"
           ],
           [
-            "114",
+            "123",
             "raised $10M or more"
           ]
         ]

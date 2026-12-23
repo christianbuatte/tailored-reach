@@ -1,0 +1,399 @@
+{
+  "machine": "tx-new-bars",
+  "city": "Texas",
+  "record": "new liquor-license applications",
+  "run_date": "2026-12-23",
+  "source": [
+    "TABC Pending Original License Applications",
+    "https://data.texas.gov/d/mxm5-tdpj"
+  ],
+  "pipeline": {
+    "read": 717,
+    "kept": 443
+  },
+  "kind": "tabc",
+  "sample_cols": [
+    "Business",
+    "Type",
+    "City",
+    "Filed",
+    "Owner company"
+  ],
+  "samples_title": "Newest bar and restaurant applications",
+  "method": "applications for new licenses at a location that does not have one yet. Renewals, temporary event permits and transfers are left out, and the several license types one place files are rolled into one location. The state file only keeps applications still under review, so approved ones drop out and every count here is a minimum.",
+  "cta": [
+    "Get the full Texas list",
+    "Every new application with business name, address, license types and the owner's contact, delivered daily."
+  ],
+  "last_7_days": {
+    "from": "2026-12-16",
+    "to": "2026-12-23",
+    "count": 96,
+    "permits": 96,
+    "restaurants": 31,
+    "bars": 25,
+    "stores": 40,
+    "late_hours": 9,
+    "top_cities": [
+      [
+        "Houston",
+        10
+      ],
+      [
+        "Dallas",
+        9
+      ],
+      [
+        "Corpus Christi",
+        4
+      ],
+      [
+        "Humble",
+        3
+      ],
+      [
+        "Austin",
+        3
+      ]
+    ],
+    "top_counties": [
+      [
+        "Harris",
+        13
+      ],
+      [
+        "Dallas",
+        12
+      ],
+      [
+        "Travis",
+        9
+      ],
+      [
+        "Collin",
+        6
+      ],
+      [
+        "Nueces",
+        4
+      ]
+    ],
+    "by_kind": [
+      [
+        "convenience or grocery store",
+        31
+      ],
+      [
+        "restaurant",
+        31
+      ],
+      [
+        "bar or cafe",
+        14
+      ],
+      [
+        "bar",
+        11
+      ],
+      [
+        "liquor store",
+        9
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        96
+      ],
+      [
+        "Restaurants",
+        31
+      ],
+      [
+        "Bars and cafes",
+        25
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        40
+      ],
+      [
+        "Asking for late hours",
+        9
+      ],
+      [
+        "Top cities",
+        "Houston (10), Dallas (9), Corpus Christi (4)"
+      ]
+    ],
+    "log": {
+      "new": 96,
+      "detail": "31 restaurants, 25 bars",
+      "largest": "Brute (Dallas)"
+    }
+  },
+  "last_30_days": {
+    "from": "2026-11-23",
+    "to": "2026-12-23",
+    "count": 363,
+    "permits": 363,
+    "restaurants": 145,
+    "bars": 82,
+    "stores": 136,
+    "late_hours": 48,
+    "top_cities": [
+      [
+        "Houston",
+        38
+      ],
+      [
+        "Dallas",
+        24
+      ],
+      [
+        "San Antonio",
+        16
+      ],
+      [
+        "Austin",
+        16
+      ],
+      [
+        "Fort Worth",
+        11
+      ]
+    ],
+    "top_counties": [
+      [
+        "Harris",
+        58
+      ],
+      [
+        "Dallas",
+        32
+      ],
+      [
+        "Travis",
+        23
+      ],
+      [
+        "Tarrant",
+        20
+      ],
+      [
+        "Bexar",
+        16
+      ]
+    ],
+    "by_kind": [
+      [
+        "restaurant",
+        145
+      ],
+      [
+        "convenience or grocery store",
+        112
+      ],
+      [
+        "bar or cafe",
+        44
+      ],
+      [
+        "bar",
+        38
+      ],
+      [
+        "liquor store",
+        24
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        363
+      ],
+      [
+        "Restaurants",
+        145
+      ],
+      [
+        "Bars and cafes",
+        82
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        136
+      ],
+      [
+        "Asking for late hours",
+        48
+      ],
+      [
+        "Top cities",
+        "Houston (38), Dallas (24), San Antonio (16)"
+      ]
+    ],
+    "log": {
+      "new": 363,
+      "detail": "145 restaurants, 82 bars",
+      "largest": "Brute (Dallas)"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-22",
+    "to": "2026-12-23",
+    "count": 22,
+    "permits": 22,
+    "restaurants": 5,
+    "bars": 4,
+    "stores": 13,
+    "late_hours": 2,
+    "top_cities": [
+      [
+        "Dallas",
+        3
+      ],
+      [
+        "Waco",
+        1
+      ],
+      [
+        "Tyler",
+        1
+      ],
+      [
+        "Canyon",
+        1
+      ],
+      [
+        "Amarillo",
+        1
+      ]
+    ],
+    "top_counties": [
+      [
+        "Dallas",
+        3
+      ],
+      [
+        "Mclennan",
+        2
+      ],
+      [
+        "Randall",
+        2
+      ],
+      [
+        "Harris",
+        2
+      ],
+      [
+        "Smith",
+        1
+      ]
+    ],
+    "by_kind": [
+      [
+        "convenience or grocery store",
+        10
+      ],
+      [
+        "restaurant",
+        5
+      ],
+      [
+        "liquor store",
+        3
+      ],
+      [
+        "bar",
+        2
+      ],
+      [
+        "bar or cafe",
+        2
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        22
+      ],
+      [
+        "Restaurants",
+        5
+      ],
+      [
+        "Bars and cafes",
+        4
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        13
+      ],
+      [
+        "Asking for late hours",
+        2
+      ],
+      [
+        "Top cities",
+        "Dallas (3), Waco (1), Tyler (1)"
+      ]
+    ],
+    "log": {
+      "new": 22,
+      "detail": "5 restaurants, 4 bars",
+      "largest": "Brute (Dallas)"
+    }
+  },
+  "samples": [
+    {
+      "cells": [
+        "Brute",
+        "bar",
+        "Dallas 75206",
+        "2026-12-23",
+        "Salt Steel Service LLC"
+      ]
+    },
+    {
+      "cells": [
+        "Buffalo Joe\u2019s",
+        "restaurant",
+        "Paris 75460",
+        "2026-12-22",
+        "Dash Eight Management LLC"
+      ]
+    },
+    {
+      "cells": [
+        "Happy Family Chinese Buffet",
+        "restaurant",
+        "Humble 77338",
+        "2026-12-22",
+        "1960 CL LLC"
+      ]
+    },
+    {
+      "cells": [
+        "Haute Tea",
+        "restaurant",
+        "Pearland 77584",
+        "2026-12-22",
+        "Texas Tea Company LLC"
+      ]
+    },
+    {
+      "cells": [
+        "The Sapphire Lounge Hookah and Bar",
+        "bar",
+        "Richmond 77407",
+        "2026-12-22",
+        "Sapphire Sugarland, LLC"
+      ]
+    }
+  ],
+  "changes": {
+    "note": "no trend comparisons: approved applications leave the state file"
+  }
+}

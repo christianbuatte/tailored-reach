@@ -1,5 +1,27 @@
 [
   {
+    "slug": "payroll-peo-leads-recently-funded-companies",
+    "title": "Payroll leads: 769 US companies just raised money and are about to run a real payroll (Dec 2026 data)",
+    "description": "769 US operating companies reported new funding in SEC Form D filings between Nov 23 and Dec 23, 2026. 373 raised $1M or more. Here is why the weeks after a round are when payroll, PEO and benefits decisions get made.",
+    "date": "2026-12-23",
+    "machine": "sec-new-funding",
+    "city": "United States",
+    "type": "lead-gen-guide",
+    "trade": "payroll-peo",
+    "status": "published"
+  },
+  {
+    "slug": "flooring-leads-austin",
+    "title": "Commercial flooring leads in Austin: 20 office build-outs, 207,608 sq ft of new floor (Dec 2026 data)",
+    "description": "Austin permitted 20 office build-outs between Nov 23 and Dec 23, 2026, covering 207,608 sq ft. Nearly every one gets new carpet tile, LVT or polished concrete. Here is how commercial flooring contractors can find them and who to call.",
+    "date": "2026-12-23",
+    "machine": "austin-office-floors",
+    "city": "Austin",
+    "type": "lead-gen-guide",
+    "trade": "flooring",
+    "status": "published"
+  },
+  {
     "slug": "msp-leads-recently-funded-companies",
     "title": "MSP leads: 722 US companies raised money in the last month and are about to need IT (Dec 2026 data)",
     "description": "722 US operating companies reported new funding in SEC Form D filings between Nov 22 and Dec 22, 2026, 349 of them $1M or more. Here is why a new round is the moment a company outgrows DIY IT, and how MSPs can reach them first.",

@@ -1,0 +1,56 @@
+{
+  "slug": "flooring-leads-austin",
+  "type": "lead-gen-guide",
+  "machine": "austin-office-floors",
+  "facts": "blog_agent/state/facts/austin-office-floors-2026-12-23.json",
+  "table": "last_30_days",
+  "trade": "flooring",
+  "title": "Commercial flooring leads in Austin: 20 office build-outs, 207,608 sq ft of new floor (Dec 2026 data)",
+  "description": "Austin permitted 20 office build-outs between Nov 23 and Dec 23, 2026, covering 207,608 sq ft. Nearly every one gets new carpet tile, LVT or polished concrete. Here is how commercial flooring contractors can find them and who to call.",
+  "answer": "The best commercial flooring leads in Austin are office build-out permits, because almost every build-out replaces the floor and the permit names the general contractor who buys it. Between Nov 23 and Dec 23, 2026, Austin permitted 20 of them, covering 207,608 sq ft. The newest is 8,199 sq ft at 303 Colorado St, permitted Dec 21 with Rand Construction Corporation.",
+  "sections": [
+    {
+      "heading": "Square footage is the number that matters",
+      "body": [
+        "For a flooring contractor, a permit's square footage is close to a takeoff. An office build-out usually replaces most of the floor: carpet tile in open areas and offices, LVT or tile in break rooms and restrooms, sealed or polished concrete in some downtown spaces.",
+        "Austin's permits list the size of each job. This month the median was 8,952 sq ft and the total 207,608 sq ft. That is the floor area being finished out right now, not a guess from a market report."
+      ]
+    },
+    {
+      "heading": "Why flooring lead sites send the wrong jobs",
+      "body": [
+        "Paid flooring leads are mostly homeowners comparing quotes for a kitchen or a bedroom, shared with several installers. Commercial interiors are bought differently: a general contractor gets three flooring bids, usually from subs already on its list.",
+        "That makes the GC the lead, and the permit is how you find the ones with work coming. Our machine read 881 Austin permit records and kept 88 office build-outs from the last four months."
+      ]
+    },
+    {
+      "heading": "Austin this month",
+      "body": [
+        "Between Nov 23 and Dec 23, 2026, Austin permitted 20 office build-outs in 20 buildings, 5% more permits than the month before. Downtown 78701 had 6 of them.",
+        "The largest is 38,995 sq ft at 3001 Oak Springs Dr with Pavillion Construction TX, LLC. The newest, from Dec 21, is 8,199 sq ft at 303 Colorado St with Rand Construction Corporation.",
+        "Over four months, Austin permitted 88 build-outs and 1,177,200 sq ft. Novo Construction pulled 12, OGH Development 7, Maloba Builders and Services and Harvey-Cleary Builders 5 each, and Rand Construction Corporation 4."
+      ]
+    },
+    {
+      "heading": "Timing your bid",
+      "body": [
+        "Flooring goes in near the end of a build-out, after walls, paint and ceilings. That gives you more lead time than most trades. A permit issued this week usually means flooring gets bought in the following weeks, once the GC finalizes finishes with the tenant.",
+        "Call the GC's estimator early anyway. Finishes get chosen early, and a flooring sub who helps with samples and lead times often ends up writing the spec."
+      ]
+    },
+    {
+      "heading": "What to bring",
+      "body": [
+        "Ask for the finish schedule on the specific job, offer pricing by area type, and mention any stock you can deliver quickly. Lead times on carpet tile and LVT decide a lot of these bids.",
+        "Then ask to get on the bid list for the GC's next job. The contractors pulling the most permits are where steady work comes from."
+      ]
+    },
+    {
+      "heading": "Get the new permits every morning",
+      "body": [
+        "Our Austin Office Floors machine pulls the city permits daily and sends you each new build-out with the address, floor, square footage and the general contractor's company, contact and phone."
+      ]
+    }
+  ],
+  "date": "2026-12-23"
+}

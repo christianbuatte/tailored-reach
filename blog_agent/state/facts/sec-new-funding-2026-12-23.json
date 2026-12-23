@@ -1,0 +1,554 @@
+{
+  "machine": "sec-new-funding",
+  "city": "United States",
+  "record": "Form D filings from operating companies",
+  "run_date": "2026-12-23",
+  "source": [
+    "SEC EDGAR Form D filings",
+    "https://efts.sec.gov/LATEST/search-index?forms=D"
+  ],
+  "pipeline": {
+    "read": 3888,
+    "kept": 769
+  },
+  "kind": "formd",
+  "sample_cols": [
+    "Company",
+    "Industry",
+    "City",
+    "Raised",
+    "Filed"
+  ],
+  "samples_title": "Largest raises in the current pull",
+  "method": "new Form D notices (not amendments) from operating companies that reported money raised. Hedge, private equity, venture and real estate funds are left out.",
+  "cta": [
+    "Get the full funding list",
+    "Every company that just raised, with industry, location, amount and the people named on the filing, delivered daily."
+  ],
+  "last_7_days": {
+    "from": "2026-12-16",
+    "to": "2026-12-23",
+    "count": 217,
+    "permits": 217,
+    "total_raised": 2274238157,
+    "median_raised": 500000,
+    "over_1m": 98,
+    "over_10m": 32,
+    "top_states": [
+      [
+        "CA",
+        46
+      ],
+      [
+        "TX",
+        22
+      ],
+      [
+        "FL",
+        17
+      ],
+      [
+        "NY",
+        14
+      ],
+      [
+        "MA",
+        12
+      ]
+    ],
+    "top_cities": [
+      [
+        "San Francisco, CA",
+        14
+      ],
+      [
+        "New York, NY",
+        8
+      ],
+      [
+        "Austin, TX",
+        6
+      ],
+      [
+        "Boston, MA",
+        5
+      ],
+      [
+        "Los Angeles, CA",
+        5
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        87
+      ],
+      [
+        "Other",
+        48
+      ],
+      [
+        "Other Health Care",
+        20
+      ],
+      [
+        "Biotechnology",
+        10
+      ],
+      [
+        "Manufacturing",
+        10
+      ]
+    ],
+    "largest": {
+      "company": "Exa Labs Inc.",
+      "raised": 464101170,
+      "city": "San Francisco",
+      "state": "CA",
+      "industry": "Other Technology",
+      "date": "2026-12-21"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        217
+      ],
+      [
+        "Total raised",
+        "$2,274,238,157"
+      ],
+      [
+        "Median raise",
+        "$500,000"
+      ],
+      [
+        "Raised $1M or more",
+        98
+      ],
+      [
+        "Raised $10M or more",
+        32
+      ],
+      [
+        "Top states",
+        "CA (46), TX (22), FL (17)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (87), Other (48), Other Health Care (20)"
+      ]
+    ],
+    "log": {
+      "new": 217,
+      "detail": "$2,274,238,157 raised",
+      "largest": "Exa Labs Inc. ($464,101,170, San Francisco, CA)"
+    }
+  },
+  "prior_7_days": {
+    "from": "2026-12-09",
+    "to": "2026-12-15",
+    "count": 160,
+    "permits": 160,
+    "total_raised": 1423824272,
+    "median_raised": 589384,
+    "over_1m": 72,
+    "over_10m": 23,
+    "top_states": [
+      [
+        "CA",
+        33
+      ],
+      [
+        "NY",
+        23
+      ],
+      [
+        "TX",
+        10
+      ],
+      [
+        "GA",
+        7
+      ],
+      [
+        "CO",
+        7
+      ]
+    ],
+    "top_cities": [
+      [
+        "New York, NY",
+        13
+      ],
+      [
+        "San Francisco, CA",
+        8
+      ],
+      [
+        "Los Angeles, CA",
+        5
+      ],
+      [
+        "Denver, CO",
+        4
+      ],
+      [
+        "Baltimore, MD",
+        3
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        62
+      ],
+      [
+        "Other",
+        38
+      ],
+      [
+        "Other Health Care",
+        14
+      ],
+      [
+        "Manufacturing",
+        8
+      ],
+      [
+        "Business Services",
+        7
+      ]
+    ],
+    "largest": {
+      "company": "SignSplit PBC",
+      "raised": 400000000,
+      "city": "New York",
+      "state": "NY",
+      "industry": "Other Technology",
+      "date": "2026-12-10"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        160
+      ],
+      [
+        "Total raised",
+        "$1,423,824,272"
+      ],
+      [
+        "Median raise",
+        "$589,384"
+      ],
+      [
+        "Raised $1M or more",
+        72
+      ],
+      [
+        "Raised $10M or more",
+        23
+      ],
+      [
+        "Top states",
+        "CA (33), NY (23), TX (10)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (62), Other (38), Other Health Care (14)"
+      ]
+    ],
+    "log": {
+      "new": 160,
+      "detail": "$1,423,824,272 raised",
+      "largest": "SignSplit PBC ($400,000,000, New York, NY)"
+    }
+  },
+  "last_30_days": {
+    "from": "2026-11-23",
+    "to": "2026-12-23",
+    "count": 769,
+    "permits": 769,
+    "total_raised": 9539055255,
+    "median_raised": 871895,
+    "over_1m": 373,
+    "over_10m": 123,
+    "top_states": [
+      [
+        "CA",
+        171
+      ],
+      [
+        "TX",
+        69
+      ],
+      [
+        "NY",
+        66
+      ],
+      [
+        "MA",
+        36
+      ],
+      [
+        "FL",
+        34
+      ]
+    ],
+    "top_cities": [
+      [
+        "New York, NY",
+        39
+      ],
+      [
+        "San Francisco, CA",
+        38
+      ],
+      [
+        "Austin, TX",
+        22
+      ],
+      [
+        "Dover, DE",
+        14
+      ],
+      [
+        "Atlanta, GA",
+        13
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        303
+      ],
+      [
+        "Other",
+        172
+      ],
+      [
+        "Other Health Care",
+        66
+      ],
+      [
+        "Biotechnology",
+        42
+      ],
+      [
+        "Manufacturing",
+        37
+      ]
+    ],
+    "largest": {
+      "company": "Stoke Space Technologies, Inc.",
+      "raised": 1128408026,
+      "city": "Kent",
+      "state": "WA",
+      "industry": "Other Technology",
+      "date": "2026-12-01"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        769
+      ],
+      [
+        "Total raised",
+        "$9,539,055,255"
+      ],
+      [
+        "Median raise",
+        "$871,895"
+      ],
+      [
+        "Raised $1M or more",
+        373
+      ],
+      [
+        "Raised $10M or more",
+        123
+      ],
+      [
+        "Top states",
+        "CA (171), TX (69), NY (66)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (303), Other (172), Other Health Care (66)"
+      ]
+    ],
+    "log": {
+      "new": 769,
+      "detail": "$9,539,055,255 raised",
+      "largest": "Stoke Space Technologies, Inc. ($1,128,408,026, Kent, WA)"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-22",
+    "to": "2026-12-23",
+    "count": 57,
+    "permits": 57,
+    "total_raised": 447012022,
+    "median_raised": 855000,
+    "over_1m": 27,
+    "over_10m": 9,
+    "top_states": [
+      [
+        "CA",
+        11
+      ],
+      [
+        "TX",
+        9
+      ],
+      [
+        "NY",
+        4
+      ],
+      [
+        "CO",
+        4
+      ],
+      [
+        "MA",
+        3
+      ]
+    ],
+    "top_cities": [
+      [
+        "Boerne, TX",
+        3
+      ],
+      [
+        "San Francisco, CA",
+        3
+      ],
+      [
+        "New York, NY",
+        2
+      ],
+      [
+        "San Diego, CA",
+        2
+      ],
+      [
+        "Boston, MA",
+        2
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        22
+      ],
+      [
+        "Other",
+        11
+      ],
+      [
+        "Business Services",
+        5
+      ],
+      [
+        "Biotechnology",
+        4
+      ],
+      [
+        "Manufacturing",
+        3
+      ]
+    ],
+    "largest": {
+      "company": "HIG Holdings, LLC",
+      "raised": 246104744,
+      "city": "Fort Worth",
+      "state": "TX",
+      "industry": "Insurance",
+      "date": "2026-12-23"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        57
+      ],
+      [
+        "Total raised",
+        "$447,012,022"
+      ],
+      [
+        "Median raise",
+        "$855,000"
+      ],
+      [
+        "Raised $1M or more",
+        27
+      ],
+      [
+        "Raised $10M or more",
+        9
+      ],
+      [
+        "Top states",
+        "CA (11), TX (9), NY (4)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (22), Other (11), Business Services (5)"
+      ]
+    ],
+    "log": {
+      "new": 57,
+      "detail": "$447,012,022 raised",
+      "largest": "HIG Holdings, LLC ($246,104,744, Fort Worth, TX)"
+    }
+  },
+  "samples": [
+    {
+      "cells": [
+        "Stoke Space Technologies, Inc.",
+        "Other Technology",
+        "Kent, WA",
+        "$1,128,408,026",
+        "2026-12-01"
+      ]
+    },
+    {
+      "cells": [
+        "SambaNova Systems, Inc.",
+        "Other Technology",
+        "San Jose, CA",
+        "$969,528,887",
+        "2026-12-04"
+      ]
+    },
+    {
+      "cells": [
+        "Exa Labs Inc.",
+        "Other Technology",
+        "San Francisco, CA",
+        "$464,101,170",
+        "2026-12-21"
+      ]
+    },
+    {
+      "cells": [
+        "SignSplit PBC",
+        "Other Technology",
+        "New York, NY",
+        "$400,000,000",
+        "2026-12-10"
+      ]
+    },
+    {
+      "cells": [
+        "INKIND CARDS INC",
+        "Other Technology",
+        "Austin, TX",
+        "$260,967,813",
+        "2026-11-24"
+      ]
+    }
+  ],
+  "changes": {
+    "week_over_week_pct": 36
+  }
+}
