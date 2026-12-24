@@ -1,0 +1,49 @@
+{
+  "slug": "restaurant-pos-leads-dallas",
+  "type": "lead-gen-guide",
+  "machine": "tx-new-bars",
+  "facts": "blog_agent/state/facts/tx-new-bars-2026-12-24.json",
+  "table": "last_30_days",
+  "trade": "restaurant-pos",
+  "title": "New restaurant openings in Dallas: how POS companies reach them before opening day (Dec 2026 data)",
+  "description": "Dallas County had 30 new TABC liquor-license applications between Nov 24 and Dec 24, 2026, and the city of Dallas 23. Here is how restaurant POS and payment sellers can use those filings to get in before the system is chosen.",
+  "answer": "New restaurant openings in Dallas appear in the TABC liquor-license file weeks before the doors open, which is when the owner is still choosing a POS. Between Nov 24 and Dec 24, 2026, Dallas County had 30 new applications and the city of Dallas 23. In the last week alone, Dallas County had 11, more than any county but Harris.",
+  "sections": [
+    {
+      "heading": "When a restaurant chooses its POS",
+      "body": [
+        "The POS gets picked during the build-out, because it has to be wired, configured and tested before the first service. Menu, printers, kitchen screens, online ordering and payments all hang off it. Once it is running, owners rarely switch until the contract ends.",
+        "So the sale happens in the weeks before opening. The TABC application is one of the earliest public records of those weeks, filed as soon as the owner has an address and an entity."
+      ]
+    },
+    {
+      "heading": "What a Dallas filing tells you",
+      "body": [
+        "Each application lists the business name, the owning company, the address and the license types. A food and beverage certificate means a full restaurant. A mixed beverage permit means a full bar. A late-hours request means it runs past midnight and needs fast tabs and high-volume card processing.",
+        "This week's Dallas filings include Brute, a bar in 75206. Just north, Cascadia Pizza Co filed in Frisco."
+      ]
+    },
+    {
+      "heading": "Dallas and North Texas right now",
+      "body": [
+        "Between Nov 24 and Dec 24, 2026, Dallas County had 30 new applications, second only to Harris County with 54. The city of Dallas had 23. Tarrant County, across the metro, had 17.",
+        "Statewide, at least 351 new locations applied in that window: 140 restaurants, 77 bars and cafes and 134 stores. 46 asked for late hours. These counts are minimums because approved applications leave the state file."
+      ]
+    },
+    {
+      "heading": "How to work a Dallas lead",
+      "body": [
+        "Go in person if you can. A restaurant in build-out usually has the owner or GM on site, and a POS rep who walks in with a quote for their exact setup beats an email.",
+        "Match the pitch to the license. Restaurants with a food certificate care about kitchen display screens, online ordering and table turns. Bars with late hours care about tabs, speed at the rail and processing rates.",
+        "Ask about the opening date, then work back: hardware ordered, menu built, staff trained. If you can show a schedule that gets them live before the inspection, you are solving their real problem."
+      ]
+    },
+    {
+      "heading": "Get the new applications every morning",
+      "body": [
+        "Our Texas New Bars and Restaurants machine pulls the TABC file daily and sends you each new Dallas and Texas location with the business name, owning company, address, type and filing date."
+      ]
+    }
+  ],
+  "date": "2026-12-24"
+}

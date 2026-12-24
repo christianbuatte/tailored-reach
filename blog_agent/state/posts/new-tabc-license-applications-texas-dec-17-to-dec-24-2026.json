@@ -1,0 +1,47 @@
+{
+  "slug": "new-tabc-license-applications-texas-dec-17-to-dec-24-2026",
+  "type": "weekly-recap",
+  "machine": "tx-new-bars",
+  "facts": "blog_agent/state/facts/tx-new-bars-2026-12-24.json",
+  "table": "last_7_days",
+  "trade": "restaurant-pos",
+  "title": "New TABC license applications in Texas, Dec 17 to Dec 24, 2026: 90 new locations, 33 restaurants",
+  "description": "At least 90 new Texas locations filed TABC liquor-license applications between Dec 17 and Dec 24, 2026: 33 restaurants, 19 bars and cafes and 38 stores. Harris and Dallas counties led. Here is the week, and who should call.",
+  "answer": "Between Dec 17 and Dec 24, 2026, at least 90 new locations filed TABC liquor-license applications in Texas: 33 restaurants, 19 bars and cafes and 38 beer, wine and liquor stores. Harris County had 12 and Dallas County 11. Houston led cities with 9, then Dallas with 8.",
+  "sections": [
+    {
+      "heading": "This week in the TABC file",
+      "body": [
+        "The Texas Alcoholic Beverage Commission publishes every pending application for a new license, updated daily. A new application at a new address almost always means a business that has not opened yet.",
+        "This week, at least 90 new locations applied. 33 were restaurants, 19 were bars and cafes, and 38 were stores selling beer, wine or liquor to go. Only 6 asked for late hours, a quiet week for nightlife filings, which is normal right before the holidays."
+      ]
+    },
+    {
+      "heading": "Where they are",
+      "body": [
+        "By county, Harris had 12, Dallas 11, Travis 7, Nueces 4 and Hidalgo 3. By city, Houston had 9, Dallas 8 and Corpus Christi 4.",
+        "Over the last month the pattern holds: Harris County 54, Dallas County 30, Travis 23, Tarrant 17 and Bexar 15, out of at least 351 new locations statewide."
+      ]
+    },
+    {
+      "heading": "A few of the newest filings",
+      "body": [
+        "Recent applications include Brute, a bar in Dallas 75206, Cascadia Pizza Co in Frisco, Jalisco Restaurant in Bastrop and La Cabana VIP Cantina in Pharr. Each lists the owning company, which is how vendors reach a place that has no phone number yet."
+      ]
+    },
+    {
+      "heading": "How to read these numbers",
+      "body": [
+        "The state file only keeps applications still under review. Places approved quickly leave the file, so every count here is a minimum, and week-to-week comparisons say more about approval speed than about openings. We log each application the day it appears so nothing is lost."
+      ]
+    },
+    {
+      "heading": "Who should call this week's list",
+      "body": [
+        "POS and payment companies, food and beverage distributors, beer, wine and spirits reps, linen and hood cleaning, security and insurance. All of them are trying to sign a new restaurant before opening day, and the application is usually the first public sign it exists.",
+        "Our Texas New Bars and Restaurants machine sends the new filings every morning with the business name, owning company, address, type and filing date."
+      ]
+    }
+  ],
+  "date": "2026-12-24"
+}

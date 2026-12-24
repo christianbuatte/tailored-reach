@@ -41,27 +41,27 @@
         "Owner names that are people, not companies, stay off the public site."
       ],
       "last_run": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "stats": [
           [
-            "717",
+            "709",
             "records read"
           ],
           [
-            "363",
+            "351",
             "kept, last 30 days"
           ],
           [
-            "145",
+            "140",
             "restaurants"
           ],
           [
-            "82",
+            "77",
             "bars and cafes"
           ]
         ]
       },
-      "headline": "363 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
+      "headline": "351 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
       "sample_leads": [
         {
           "cells": [
@@ -74,38 +74,38 @@
         },
         {
           "cells": [
-            "Buffalo Joe\u2019s",
+            "Cascadia Pizza Co",
             "restaurant",
-            "Paris 75460",
-            "2026-12-22",
-            "Dash Eight Management LLC"
+            "Frisco 75034",
+            "2026-12-23",
+            "HNA PIZZA VENTURES LLC"
           ]
         },
         {
           "cells": [
-            "Happy Family Chinese Buffet",
-            "restaurant",
-            "Humble 77338",
-            "2026-12-22",
-            "1960 CL LLC"
-          ]
-        },
-        {
-          "cells": [
-            "Haute Tea",
-            "restaurant",
-            "Pearland 77584",
-            "2026-12-22",
-            "Texas Tea Company LLC"
-          ]
-        },
-        {
-          "cells": [
-            "The Sapphire Lounge Hookah and Bar",
+            "J's Party Place",
             "bar",
-            "Richmond 77407",
-            "2026-12-22",
-            "Sapphire Sugarland, LLC"
+            "Roma 78584",
+            "2026-12-23",
+            "owner on file"
+          ]
+        },
+        {
+          "cells": [
+            "JALISCO RESTAURANT",
+            "restaurant",
+            "Bastrop 78602",
+            "2026-12-23",
+            "MR. J.TM, LLC"
+          ]
+        },
+        {
+          "cells": [
+            "La Cabana VIP Cantina",
+            "restaurant",
+            "Pharr 78577",
+            "2026-12-23",
+            "VC Foods LLC"
           ]
         }
       ]
@@ -148,20 +148,20 @@
         "Hedge, private equity, venture and real estate funds are left out: we keep companies that will spend the money.",
         "Some companies file late or report $0 sold; those are skipped until they report a raise."
       ],
-      "headline": "769 US companies reported raising money in the last 30 days",
+      "headline": "770 US companies reported raising money in the last 30 days",
       "last_run": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "stats": [
           [
-            "3,888",
+            "3,832",
             "records read"
           ],
           [
-            "769",
+            "770",
             "kept, last 30 days"
           ],
           [
-            "$9.54B",
+            "$9.66B",
             "raised"
           ],
           [
