@@ -1,0 +1,50 @@
+{
+  "slug": "commercial-painting-leads-austin",
+  "type": "lead-gen-guide",
+  "machine": "austin-office-floors",
+  "facts": "blog_agent/state/facts/austin-office-floors-2026-12-25.json",
+  "table": "last_30_days",
+  "trade": "painting",
+  "title": "How to get commercial painting contracts in Austin: 17 office build-outs permitted this month (Dec 2026 data)",
+  "description": "Austin permitted 17 office build-outs between Nov 25 and Dec 25, 2026, covering 151,597 sq ft of space that needs new paint. Here is who is building them and how commercial painting contractors get on their bid lists.",
+  "answer": "Commercial painting contracts in Austin start with office build-out permits, because every build-out gets painted and the permit names the general contractor who hires the painter. Between Nov 25 and Dec 25, 2026, Austin permitted 17 of them, covering 151,597 sq ft. The largest is 24,412 sq ft at 10535 Boyer Blvd, permitted Dec 1 with Jahn Construction LLC.",
+  "sections": [
+    {
+      "heading": "Where commercial painting work comes from",
+      "body": [
+        "Repaints for existing offices come from property managers on a cycle. New interiors come from general contractors, on every tenant build-out. That second stream is steadier and easier to find, because each job starts with a public permit.",
+        "An Austin build-out permit lists the address, the floor, the square footage and the contractor. Square footage gives you a rough sense of wall area. The contractor tells you who to call."
+      ]
+    },
+    {
+      "heading": "Why painting lead services rarely send commercial work",
+      "body": [
+        "Most painting leads you can buy are homeowners asking for a quote on a few rooms, sent to several painters at once. Commercial interiors are bid by invitation from general contractors, and the invitations go to painters already on their list.",
+        "The permit file shows which contractors have work starting. Our machine read 872 Austin permit records and kept 88 office build-outs from the last four months."
+      ]
+    },
+    {
+      "heading": "Austin this month",
+      "body": [
+        "Between Nov 25 and Dec 25, 2026, Austin permitted 17 office build-outs in 17 buildings, 151,597 sq ft in total, with a median job of 8,199 sq ft. The month before had 22 permits and 287,109 sq ft. December is slow, which is normal around the holidays.",
+        "Downtown 78701 had 5. The largest is 24,412 sq ft at 10535 Boyer Blvd with Jahn Construction LLC. The most recent, from Dec 21, is 8,199 sq ft at 303 Colorado St with Rand Construction Corporation.",
+        "Over four months, Austin permitted 88 build-outs covering 1,177,200 sq ft. Novo Construction pulled 12, OGH Development 7, and Maloba Builders and Services and Harvey-Cleary Builders 5 each."
+      ]
+    },
+    {
+      "heading": "How to get on the bid list",
+      "body": [
+        "Pick the five contractors who pull the most permits and call each estimator. Name a job of theirs you saw, say you paint commercial interiors at that size, and ask what it takes to be added to their painting bids. Send your insurance certificate and two reference jobs the same day.",
+        "Painting comes late in a build-out, after drywall and ceilings, so a permit issued now is often painted weeks later. That gives you time to get in front of the GC on a live job, not just the next one.",
+        "Be easy to schedule. GCs get squeezed at the end of a job, and the painter who shows up on the right night to finish before move-in gets invited back."
+      ]
+    },
+    {
+      "heading": "Get the new permits every morning",
+      "body": [
+        "Our Austin Office Floors machine pulls the city permits daily and sends you each new build-out with the address, floor, square footage and the general contractor's company, contact and phone."
+      ]
+    }
+  ],
+  "date": "2026-12-25"
+}

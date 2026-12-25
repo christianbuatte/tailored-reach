@@ -41,28 +41,46 @@
         "Owner names that are people, not companies, stay off the public site."
       ],
       "last_run": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "stats": [
           [
-            "709",
+            "714",
             "records read"
           ],
           [
-            "351",
+            "342",
             "kept, last 30 days"
           ],
           [
-            "140",
+            "131",
             "restaurants"
           ],
           [
-            "77",
+            "76",
             "bars and cafes"
           ]
         ]
       },
-      "headline": "351 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
+      "headline": "342 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
       "sample_leads": [
+        {
+          "cells": [
+            "Mr D's Just Slushin It",
+            "restaurant",
+            "Conroe 77302",
+            "2026-12-24",
+            "MR. D's Just Slushin It, LLC"
+          ]
+        },
+        {
+          "cells": [
+            "Rusty Axe",
+            "bar",
+            "Lufkin 75904",
+            "2026-12-24",
+            "Rusty Axe LLC"
+          ]
+        },
         {
           "cells": [
             "Brute",
@@ -88,24 +106,6 @@
             "Roma 78584",
             "2026-12-23",
             "owner on file"
-          ]
-        },
-        {
-          "cells": [
-            "JALISCO RESTAURANT",
-            "restaurant",
-            "Bastrop 78602",
-            "2026-12-23",
-            "MR. J.TM, LLC"
-          ]
-        },
-        {
-          "cells": [
-            "La Cabana VIP Cantina",
-            "restaurant",
-            "Pharr 78577",
-            "2026-12-23",
-            "VC Foods LLC"
           ]
         }
       ]
@@ -148,24 +148,24 @@
         "Hedge, private equity, venture and real estate funds are left out: we keep companies that will spend the money.",
         "Some companies file late or report $0 sold; those are skipped until they report a raise."
       ],
-      "headline": "770 US companies reported raising money in the last 30 days",
+      "headline": "736 US companies reported raising money in the last 30 days",
       "last_run": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "stats": [
           [
-            "3,832",
+            "3,662",
             "records read"
           ],
           [
-            "770",
+            "736",
             "kept, last 30 days"
           ],
           [
-            "$9.66B",
+            "$9.12B",
             "raised"
           ],
           [
-            "123",
+            "117",
             "raised $10M or more"
           ]
         ]
@@ -209,11 +209,11 @@
         },
         {
           "cells": [
-            "INKIND CARDS INC",
-            "Other Technology",
-            "Austin, TX",
-            "$260,967,813",
-            "2026-11-24"
+            "HIG Holdings, LLC",
+            "Insurance",
+            "Fort Worth, TX",
+            "$246,104,744",
+            "2026-12-23"
           ]
         }
       ]

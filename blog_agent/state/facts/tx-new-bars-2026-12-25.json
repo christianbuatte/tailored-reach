@@ -1,0 +1,387 @@
+{
+  "machine": "tx-new-bars",
+  "city": "Texas",
+  "record": "new liquor-license applications",
+  "run_date": "2026-12-25",
+  "source": [
+    "TABC Pending Original License Applications",
+    "https://data.texas.gov/d/mxm5-tdpj"
+  ],
+  "pipeline": {
+    "read": 714,
+    "kept": 445
+  },
+  "kind": "tabc",
+  "sample_cols": [
+    "Business",
+    "Type",
+    "City",
+    "Filed",
+    "Owner company"
+  ],
+  "samples_title": "Newest bar and restaurant applications",
+  "method": "applications for new licenses at a location that does not have one yet. Renewals, temporary event permits and transfers are left out, and the several license types one place files are rolled into one location. The state file only keeps applications still under review, so approved ones drop out and every count here is a minimum.",
+  "cta": [
+    "Get the full Texas list",
+    "Every new application with business name, address, license types and the owner's contact, delivered daily."
+  ],
+  "last_7_days": {
+    "from": "2026-12-18",
+    "to": "2026-12-25",
+    "count": 77,
+    "permits": 77,
+    "restaurants": 27,
+    "bars": 16,
+    "stores": 34,
+    "late_hours": 3,
+    "top_cities": [
+      [
+        "Dallas",
+        8
+      ],
+      [
+        "Houston",
+        6
+      ],
+      [
+        "San Antonio",
+        2
+      ],
+      [
+        "Austin",
+        2
+      ],
+      [
+        "Amarillo",
+        2
+      ]
+    ],
+    "top_counties": [
+      [
+        "Dallas",
+        10
+      ],
+      [
+        "Harris",
+        9
+      ],
+      [
+        "Tarrant",
+        4
+      ],
+      [
+        "Travis",
+        4
+      ],
+      [
+        "Randall",
+        3
+      ]
+    ],
+    "by_kind": [
+      [
+        "restaurant",
+        27
+      ],
+      [
+        "convenience or grocery store",
+        24
+      ],
+      [
+        "liquor store",
+        10
+      ],
+      [
+        "bar or cafe",
+        8
+      ],
+      [
+        "bar",
+        8
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        77
+      ],
+      [
+        "Restaurants",
+        27
+      ],
+      [
+        "Bars and cafes",
+        16
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        34
+      ],
+      [
+        "Asking for late hours",
+        3
+      ],
+      [
+        "Top cities",
+        "Dallas (8), Houston (6), San Antonio (2)"
+      ]
+    ],
+    "log": {
+      "new": 77,
+      "detail": "27 restaurants, 16 bars",
+      "largest": "Buy N Bye (Brenham)"
+    }
+  },
+  "last_30_days": {
+    "from": "2026-11-25",
+    "to": "2026-12-25",
+    "count": 342,
+    "permits": 342,
+    "restaurants": 131,
+    "bars": 76,
+    "stores": 135,
+    "late_hours": 44,
+    "top_cities": [
+      [
+        "Houston",
+        32
+      ],
+      [
+        "Dallas",
+        23
+      ],
+      [
+        "Austin",
+        17
+      ],
+      [
+        "San Antonio",
+        16
+      ],
+      [
+        "Fort Worth",
+        10
+      ]
+    ],
+    "top_counties": [
+      [
+        "Harris",
+        51
+      ],
+      [
+        "Dallas",
+        30
+      ],
+      [
+        "Travis",
+        23
+      ],
+      [
+        "Tarrant",
+        18
+      ],
+      [
+        "Bexar",
+        15
+      ]
+    ],
+    "by_kind": [
+      [
+        "restaurant",
+        131
+      ],
+      [
+        "convenience or grocery store",
+        109
+      ],
+      [
+        "bar or cafe",
+        41
+      ],
+      [
+        "bar",
+        35
+      ],
+      [
+        "liquor store",
+        26
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        342
+      ],
+      [
+        "Restaurants",
+        131
+      ],
+      [
+        "Bars and cafes",
+        76
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        135
+      ],
+      [
+        "Asking for late hours",
+        44
+      ],
+      [
+        "Top cities",
+        "Houston (32), Dallas (23), Austin (17)"
+      ]
+    ],
+    "log": {
+      "new": 342,
+      "detail": "131 restaurants, 76 bars",
+      "largest": "Buy N Bye (Brenham)"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-24",
+    "to": "2026-12-25",
+    "count": 4,
+    "permits": 4,
+    "restaurants": 1,
+    "bars": 2,
+    "stores": 1,
+    "late_hours": 0,
+    "top_cities": [
+      [
+        "Brenham",
+        1
+      ],
+      [
+        "Lake Worth",
+        1
+      ],
+      [
+        "Conroe",
+        1
+      ],
+      [
+        "Lufkin",
+        1
+      ]
+    ],
+    "top_counties": [
+      [
+        "Washington",
+        1
+      ],
+      [
+        "Tarrant",
+        1
+      ],
+      [
+        "Montgomery",
+        1
+      ],
+      [
+        "Angelina",
+        1
+      ]
+    ],
+    "by_kind": [
+      [
+        "bar or cafe",
+        1
+      ],
+      [
+        "convenience or grocery store",
+        1
+      ],
+      [
+        "restaurant",
+        1
+      ],
+      [
+        "bar",
+        1
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        4
+      ],
+      [
+        "Restaurants",
+        1
+      ],
+      [
+        "Bars and cafes",
+        2
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        1
+      ],
+      [
+        "Asking for late hours",
+        0
+      ],
+      [
+        "Top cities",
+        "Brenham (1), Lake Worth (1), Conroe (1)"
+      ]
+    ],
+    "log": {
+      "new": 4,
+      "detail": "1 restaurant, 2 bars",
+      "largest": "Buy N Bye (Brenham)"
+    }
+  },
+  "samples": [
+    {
+      "cells": [
+        "Mr D's Just Slushin It",
+        "restaurant",
+        "Conroe 77302",
+        "2026-12-24",
+        "MR. D's Just Slushin It, LLC"
+      ]
+    },
+    {
+      "cells": [
+        "Rusty Axe",
+        "bar",
+        "Lufkin 75904",
+        "2026-12-24",
+        "Rusty Axe LLC"
+      ]
+    },
+    {
+      "cells": [
+        "Brute",
+        "bar",
+        "Dallas 75206",
+        "2026-12-23",
+        "Salt Steel Service LLC"
+      ]
+    },
+    {
+      "cells": [
+        "Cascadia Pizza Co",
+        "restaurant",
+        "Frisco 75034",
+        "2026-12-23",
+        "HNA PIZZA VENTURES LLC"
+      ]
+    },
+    {
+      "cells": [
+        "J's Party Place",
+        "bar",
+        "Roma 78584",
+        "2026-12-23",
+        "owner on file"
+      ]
+    }
+  ],
+  "changes": {
+    "note": "no trend comparisons: approved applications leave the state file"
+  }
+}
