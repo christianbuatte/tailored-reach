@@ -1,0 +1,339 @@
+{
+  "machine": "austin-office-floors",
+  "city": "Austin",
+  "record": "office fit-out permits",
+  "run_date": "2026-12-26",
+  "source": [
+    "City of Austin Issued Construction Permits",
+    "https://datahub.austintexas.gov/d/3syk-w9eu"
+  ],
+  "pipeline": {
+    "read": 863,
+    "kept": 87
+  },
+  "last_7_days": {
+    "from": "2026-12-19",
+    "to": "2026-12-26",
+    "permits": 1,
+    "total_sqft": 8199,
+    "median_sqft": 8199,
+    "buildings": 1,
+    "multi_floor_buildings": 0,
+    "grade_a": 0,
+    "top_contractors": [
+      [
+        "Rand Construction Corporation",
+        1
+      ]
+    ],
+    "top_areas": [
+      [
+        "78701",
+        1
+      ]
+    ],
+    "largest": {
+      "address": "303 Colorado St",
+      "floor": "",
+      "sqft": 8199,
+      "contractor": "Rand Construction Corporation",
+      "date": "2026-12-21",
+      "valuation": 0,
+      "status": "Active",
+      "permit": "2026-159203 BP"
+    }
+  },
+  "prior_7_days": {
+    "from": "2026-12-12",
+    "to": "2026-12-18",
+    "permits": 1,
+    "total_sqft": 9762,
+    "median_sqft": 9762,
+    "buildings": 1,
+    "multi_floor_buildings": 0,
+    "grade_a": 0,
+    "top_contractors": [
+      [
+        "RE CRAWFORD CONSTRUCTION LLC",
+        1
+      ]
+    ],
+    "top_areas": [
+      [
+        "78617",
+        1
+      ]
+    ],
+    "largest": {
+      "address": "3500 S Sh 130 Svrd",
+      "floor": "",
+      "sqft": 9762,
+      "contractor": "RE CRAWFORD CONSTRUCTION LLC",
+      "date": "2026-12-15",
+      "valuation": 0,
+      "status": "Active",
+      "permit": "2026-161628 BP"
+    }
+  },
+  "last_30_days": {
+    "from": "2026-11-26",
+    "to": "2026-12-26",
+    "permits": 15,
+    "total_sqft": 143863,
+    "median_sqft": 9705,
+    "buildings": 15,
+    "multi_floor_buildings": 0,
+    "grade_a": 1,
+    "top_contractors": [
+      [
+        "C Brooks Construction",
+        2
+      ],
+      [
+        "The Burt Group",
+        2
+      ],
+      [
+        "Jahn Construction LLC",
+        1
+      ],
+      [
+        "Hensel Phelps Construction Co.",
+        1
+      ],
+      [
+        "S.Watts Group Inc.",
+        1
+      ]
+    ],
+    "top_areas": [
+      [
+        "78701",
+        4
+      ],
+      [
+        "78705",
+        2
+      ],
+      [
+        "78704",
+        2
+      ],
+      [
+        "78758",
+        1
+      ],
+      [
+        "78730",
+        1
+      ]
+    ],
+    "largest": {
+      "address": "10535 Boyer Blvd",
+      "floor": "1",
+      "sqft": 24412,
+      "contractor": "Jahn Construction LLC",
+      "date": "2026-12-01",
+      "valuation": 0,
+      "status": "Active",
+      "permit": "2026-155150 BP"
+    }
+  },
+  "prior_30_days": {
+    "from": "2026-10-27",
+    "to": "2026-11-25",
+    "permits": 23,
+    "total_sqft": 291826,
+    "median_sqft": 7589,
+    "buildings": 18,
+    "multi_floor_buildings": 5,
+    "grade_a": 0,
+    "top_contractors": [
+      [
+        "Gallant Commercial",
+        3
+      ],
+      [
+        "Rand Construction Corporation",
+        3
+      ],
+      [
+        "Turner Construction",
+        2
+      ],
+      [
+        "CM Constructors",
+        2
+      ],
+      [
+        "Maloba Builders and Services",
+        1
+      ]
+    ],
+    "top_areas": [
+      [
+        "78701",
+        12
+      ],
+      [
+        "78731",
+        2
+      ],
+      [
+        "78735",
+        2
+      ],
+      [
+        "78749",
+        1
+      ],
+      [
+        "78702",
+        1
+      ]
+    ],
+    "largest": {
+      "address": "5700 S Mopac Expy",
+      "floor": "1",
+      "sqft": 51096,
+      "contractor": "Maloba Builders and Services",
+      "date": "2026-10-30",
+      "valuation": 0,
+      "status": "Active",
+      "permit": "2026-143620 BP"
+    }
+  },
+  "last_120_days": {
+    "from": "2026-08-28",
+    "to": "2026-12-26",
+    "permits": 87,
+    "total_sqft": 1166900,
+    "median_sqft": 9705,
+    "buildings": 67,
+    "multi_floor_buildings": 12,
+    "grade_a": 8,
+    "top_contractors": [
+      [
+        "Novo Construction",
+        12
+      ],
+      [
+        "OGH Development",
+        7
+      ],
+      [
+        "Maloba Builders and Services",
+        5
+      ],
+      [
+        "Harvey-Cleary Builders",
+        5
+      ],
+      [
+        "Rand Construction Corporation",
+        4
+      ]
+    ],
+    "top_areas": [
+      [
+        "78701",
+        24
+      ],
+      [
+        "78705",
+        9
+      ],
+      [
+        "78758",
+        8
+      ],
+      [
+        "78753",
+        7
+      ],
+      [
+        "78750",
+        4
+      ]
+    ],
+    "largest": {
+      "address": "13929 Center Lake Dr",
+      "floor": "3",
+      "sqft": 65468,
+      "contractor": "Austin Commercial, LP",
+      "date": "2026-10-22",
+      "valuation": 0,
+      "status": "Active",
+      "permit": "2026-137759 BP"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-25",
+    "to": "2026-12-26",
+    "permits": 0,
+    "total_sqft": 0,
+    "median_sqft": 0,
+    "buildings": 0,
+    "multi_floor_buildings": 0,
+    "grade_a": 0,
+    "top_contractors": [],
+    "top_areas": []
+  },
+  "samples": [
+    {
+      "address": "13929 Center Lake Dr",
+      "floor": "3",
+      "sqft": 65468,
+      "contractor": "Austin Commercial, LP",
+      "date": "2026-10-22",
+      "grade": "A",
+      "valuation": 0,
+      "stage": ""
+    },
+    {
+      "address": "5700 S Mopac Expy",
+      "floor": "1",
+      "sqft": 51096,
+      "contractor": "Maloba Builders and Services",
+      "date": "2026-10-30",
+      "grade": "B",
+      "valuation": 0,
+      "stage": ""
+    },
+    {
+      "address": "3443 Ed Bluestein Blvd",
+      "floor": "",
+      "sqft": 44757,
+      "contractor": "RIC (Austin) LLC",
+      "date": "2026-10-01",
+      "grade": "B",
+      "valuation": 0,
+      "stage": ""
+    },
+    {
+      "address": "3001 Oak Springs Dr",
+      "floor": "",
+      "sqft": 38995,
+      "contractor": "Pavillion Construction TX, LLC",
+      "date": "2026-11-24",
+      "grade": "B",
+      "valuation": 0,
+      "stage": ""
+    },
+    {
+      "address": "210 W 6th St",
+      "floor": "",
+      "sqft": 38623,
+      "contractor": "RCC Associates",
+      "date": "2026-11-13",
+      "grade": "B",
+      "valuation": 0,
+      "stage": ""
+    }
+  ],
+  "changes": {
+    "permits_week_over_week_pct": 0,
+    "permits_month_over_month_pct": -35,
+    "sqft_month_over_month_pct": -51
+  }
+}
