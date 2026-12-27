@@ -41,18 +41,18 @@
         "Owner names that are people, not companies, stay off the public site."
       ],
       "last_run": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "stats": [
           [
-            "715",
+            "716",
             "records read"
           ],
           [
-            "339",
+            "338",
             "kept, last 30 days"
           ],
           [
-            "130",
+            "129",
             "restaurants"
           ],
           [
@@ -61,7 +61,7 @@
           ]
         ]
       },
-      "headline": "339 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
+      "headline": "338 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
       "sample_leads": [
         {
           "cells": [
@@ -150,7 +150,7 @@
       ],
       "headline": "693 US companies reported raising money in the last 30 days",
       "last_run": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "stats": [
           [
             "3,466",
