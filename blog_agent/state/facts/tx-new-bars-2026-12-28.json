@@ -1,0 +1,351 @@
+{
+  "machine": "tx-new-bars",
+  "city": "Texas",
+  "record": "new liquor-license applications",
+  "run_date": "2026-12-28",
+  "source": [
+    "TABC Pending Original License Applications",
+    "https://data.texas.gov/d/mxm5-tdpj"
+  ],
+  "pipeline": {
+    "read": 717,
+    "kept": 446
+  },
+  "kind": "tabc",
+  "sample_cols": [
+    "Business",
+    "Type",
+    "City",
+    "Filed",
+    "Owner company"
+  ],
+  "samples_title": "Newest bar and restaurant applications",
+  "method": "applications for new licenses at a location that does not have one yet. Renewals, temporary event permits and transfers are left out, and the several license types one place files are rolled into one location. The state file only keeps applications still under review, so approved ones drop out and every count here is a minimum.",
+  "cta": [
+    "Get the full Texas list",
+    "Every new application with business name, address, license types and the owner's contact, delivered daily."
+  ],
+  "last_7_days": {
+    "from": "2026-12-21",
+    "to": "2026-12-28",
+    "count": 56,
+    "permits": 56,
+    "restaurants": 22,
+    "bars": 11,
+    "stores": 23,
+    "late_hours": 2,
+    "top_cities": [
+      [
+        "Dallas",
+        6
+      ],
+      [
+        "Abilene",
+        2
+      ],
+      [
+        "San Antonio",
+        2
+      ],
+      [
+        "Austin",
+        2
+      ],
+      [
+        "Houston",
+        2
+      ]
+    ],
+    "top_counties": [
+      [
+        "Dallas",
+        7
+      ],
+      [
+        "Harris",
+        4
+      ],
+      [
+        "Travis",
+        3
+      ],
+      [
+        "Randall",
+        3
+      ],
+      [
+        "Taylor",
+        2
+      ]
+    ],
+    "by_kind": [
+      [
+        "restaurant",
+        22
+      ],
+      [
+        "convenience or grocery store",
+        17
+      ],
+      [
+        "bar or cafe",
+        7
+      ],
+      [
+        "liquor store",
+        6
+      ],
+      [
+        "bar",
+        4
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        56
+      ],
+      [
+        "Restaurants",
+        22
+      ],
+      [
+        "Bars and cafes",
+        11
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        23
+      ],
+      [
+        "Asking for late hours",
+        2
+      ],
+      [
+        "Top cities",
+        "Dallas (6), Abilene (2), San Antonio (2)"
+      ]
+    ],
+    "log": {
+      "new": 56,
+      "detail": "22 restaurants, 11 bars",
+      "largest": "The Gym Diner (Abilene)"
+    }
+  },
+  "last_30_days": {
+    "from": "2026-11-28",
+    "to": "2026-12-28",
+    "count": 335,
+    "permits": 335,
+    "restaurants": 128,
+    "bars": 73,
+    "stores": 134,
+    "late_hours": 42,
+    "top_cities": [
+      [
+        "Houston",
+        32
+      ],
+      [
+        "Dallas",
+        21
+      ],
+      [
+        "Austin",
+        17
+      ],
+      [
+        "San Antonio",
+        15
+      ],
+      [
+        "Fort Worth",
+        10
+      ]
+    ],
+    "top_counties": [
+      [
+        "Harris",
+        51
+      ],
+      [
+        "Dallas",
+        28
+      ],
+      [
+        "Travis",
+        23
+      ],
+      [
+        "Tarrant",
+        18
+      ],
+      [
+        "Bexar",
+        14
+      ]
+    ],
+    "by_kind": [
+      [
+        "restaurant",
+        128
+      ],
+      [
+        "convenience or grocery store",
+        108
+      ],
+      [
+        "bar or cafe",
+        39
+      ],
+      [
+        "bar",
+        34
+      ],
+      [
+        "liquor store",
+        26
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        335
+      ],
+      [
+        "Restaurants",
+        128
+      ],
+      [
+        "Bars and cafes",
+        73
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        134
+      ],
+      [
+        "Asking for late hours",
+        42
+      ],
+      [
+        "Top cities",
+        "Houston (32), Dallas (21), Austin (17)"
+      ]
+    ],
+    "log": {
+      "new": 335,
+      "detail": "128 restaurants, 73 bars",
+      "largest": "The Gym Diner (Abilene)"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-27",
+    "to": "2026-12-28",
+    "count": 1,
+    "permits": 1,
+    "restaurants": 1,
+    "bars": 0,
+    "stores": 0,
+    "late_hours": 0,
+    "top_cities": [
+      [
+        "Abilene",
+        1
+      ]
+    ],
+    "top_counties": [
+      [
+        "Taylor",
+        1
+      ]
+    ],
+    "by_kind": [
+      [
+        "restaurant",
+        1
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        1
+      ],
+      [
+        "Restaurants",
+        1
+      ],
+      [
+        "Bars and cafes",
+        0
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        0
+      ],
+      [
+        "Asking for late hours",
+        0
+      ],
+      [
+        "Top cities",
+        "Abilene (1)"
+      ]
+    ],
+    "log": {
+      "new": 1,
+      "detail": "1 restaurant, 0 bars",
+      "largest": "The Gym Diner (Abilene)"
+    }
+  },
+  "samples": [
+    {
+      "cells": [
+        "The Gym Diner",
+        "restaurant",
+        "Abilene 79601",
+        "2026-12-27",
+        "owner on file"
+      ]
+    },
+    {
+      "cells": [
+        "Waterstone Restaurant LLC",
+        "restaurant",
+        "Rosharon 77583",
+        "2026-12-26",
+        "Waterstone Ranch Restaurant LLC"
+      ]
+    },
+    {
+      "cells": [
+        "Mr D's Just Slushin It",
+        "restaurant",
+        "Conroe 77302",
+        "2026-12-24",
+        "MR. D's Just Slushin It, LLC"
+      ]
+    },
+    {
+      "cells": [
+        "Rusty Axe",
+        "bar",
+        "Lufkin 75904",
+        "2026-12-24",
+        "Rusty Axe LLC"
+      ]
+    },
+    {
+      "cells": [
+        "Brute",
+        "bar",
+        "Dallas 75206",
+        "2026-12-23",
+        "Salt Steel Service LLC"
+      ]
+    }
+  ],
+  "changes": {
+    "note": "no trend comparisons: approved applications leave the state file"
+  }
+}

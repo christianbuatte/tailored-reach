@@ -1,0 +1,554 @@
+{
+  "machine": "sec-new-funding",
+  "city": "United States",
+  "record": "Form D filings from operating companies",
+  "run_date": "2026-12-28",
+  "source": [
+    "SEC EDGAR Form D filings",
+    "https://efts.sec.gov/LATEST/search-index?forms=D"
+  ],
+  "pipeline": {
+    "read": 3468,
+    "kept": 709
+  },
+  "kind": "formd",
+  "sample_cols": [
+    "Company",
+    "Industry",
+    "City",
+    "Raised",
+    "Filed"
+  ],
+  "samples_title": "Largest raises in the current pull",
+  "method": "new Form D notices (not amendments) from operating companies that reported money raised. Hedge, private equity, venture and real estate funds are left out.",
+  "cta": [
+    "Get the full funding list",
+    "Every company that just raised, with industry, location, amount and the people named on the filing, delivered daily."
+  ],
+  "last_7_days": {
+    "from": "2026-12-21",
+    "to": "2026-12-28",
+    "count": 167,
+    "permits": 167,
+    "total_raised": 1772667071,
+    "median_raised": 535000,
+    "over_1m": 73,
+    "over_10m": 25,
+    "top_states": [
+      [
+        "CA",
+        32
+      ],
+      [
+        "TX",
+        18
+      ],
+      [
+        "FL",
+        14
+      ],
+      [
+        "NY",
+        12
+      ],
+      [
+        "MA",
+        9
+      ]
+    ],
+    "top_cities": [
+      [
+        "San Francisco, CA",
+        8
+      ],
+      [
+        "Auburndale, FL",
+        7
+      ],
+      [
+        "Boston, MA",
+        5
+      ],
+      [
+        "Austin, TX",
+        5
+      ],
+      [
+        "New York, NY",
+        5
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        68
+      ],
+      [
+        "Other",
+        34
+      ],
+      [
+        "Manufacturing",
+        14
+      ],
+      [
+        "Biotechnology",
+        11
+      ],
+      [
+        "Other Health Care",
+        10
+      ]
+    ],
+    "largest": {
+      "company": "Exa Labs Inc.",
+      "raised": 464101170,
+      "city": "San Francisco",
+      "state": "CA",
+      "industry": "Other Technology",
+      "date": "2026-12-21"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        167
+      ],
+      [
+        "Total raised",
+        "$1,772,667,071"
+      ],
+      [
+        "Median raise",
+        "$535,000"
+      ],
+      [
+        "Raised $1M or more",
+        73
+      ],
+      [
+        "Raised $10M or more",
+        25
+      ],
+      [
+        "Top states",
+        "CA (32), TX (18), FL (14)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (68), Other (34), Manufacturing (14)"
+      ]
+    ],
+    "log": {
+      "new": 167,
+      "detail": "$1,772,667,071 raised",
+      "largest": "Exa Labs Inc. ($464,101,170, San Francisco, CA)"
+    }
+  },
+  "prior_7_days": {
+    "from": "2026-12-14",
+    "to": "2026-12-20",
+    "count": 180,
+    "permits": 180,
+    "total_raised": 1415396689,
+    "median_raised": 500000,
+    "over_1m": 79,
+    "over_10m": 21,
+    "top_states": [
+      [
+        "CA",
+        39
+      ],
+      [
+        "TX",
+        15
+      ],
+      [
+        "NY",
+        14
+      ],
+      [
+        "FL",
+        14
+      ],
+      [
+        "CO",
+        9
+      ]
+    ],
+    "top_cities": [
+      [
+        "New York, NY",
+        10
+      ],
+      [
+        "San Francisco, CA",
+        9
+      ],
+      [
+        "Seattle, WA",
+        4
+      ],
+      [
+        "Dover, DE",
+        4
+      ],
+      [
+        "Las Vegas, NV",
+        3
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        68
+      ],
+      [
+        "Other",
+        40
+      ],
+      [
+        "Other Health Care",
+        21
+      ],
+      [
+        "Manufacturing",
+        8
+      ],
+      [
+        "Biotechnology",
+        7
+      ]
+    ],
+    "largest": {
+      "company": "OVERLAND AI INC.",
+      "raised": 199999985,
+      "city": "Seattle",
+      "state": "WA",
+      "industry": "Other Technology",
+      "date": "2026-12-16"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        180
+      ],
+      [
+        "Total raised",
+        "$1,415,396,689"
+      ],
+      [
+        "Median raise",
+        "$500,000"
+      ],
+      [
+        "Raised $1M or more",
+        79
+      ],
+      [
+        "Raised $10M or more",
+        21
+      ],
+      [
+        "Top states",
+        "CA (39), TX (15), NY (14)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (68), Other (40), Other Health Care (21)"
+      ]
+    ],
+    "log": {
+      "new": 180,
+      "detail": "$1,415,396,689 raised",
+      "largest": "OVERLAND AI INC. ($199,999,985, Seattle, WA)"
+    }
+  },
+  "last_30_days": {
+    "from": "2026-11-28",
+    "to": "2026-12-28",
+    "count": 709,
+    "permits": 709,
+    "total_raised": 9089497521,
+    "median_raised": 850000,
+    "over_1m": 343,
+    "over_10m": 117,
+    "top_states": [
+      [
+        "CA",
+        156
+      ],
+      [
+        "TX",
+        63
+      ],
+      [
+        "NY",
+        57
+      ],
+      [
+        "FL",
+        36
+      ],
+      [
+        "MA",
+        35
+      ]
+    ],
+    "top_cities": [
+      [
+        "New York, NY",
+        34
+      ],
+      [
+        "San Francisco, CA",
+        33
+      ],
+      [
+        "Austin, TX",
+        21
+      ],
+      [
+        "Atlanta, GA",
+        14
+      ],
+      [
+        "Los Angeles, CA",
+        13
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        277
+      ],
+      [
+        "Other",
+        157
+      ],
+      [
+        "Other Health Care",
+        57
+      ],
+      [
+        "Biotechnology",
+        40
+      ],
+      [
+        "Manufacturing",
+        39
+      ]
+    ],
+    "largest": {
+      "company": "Stoke Space Technologies, Inc.",
+      "raised": 1128408026,
+      "city": "Kent",
+      "state": "WA",
+      "industry": "Other Technology",
+      "date": "2026-12-01"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        709
+      ],
+      [
+        "Total raised",
+        "$9,089,497,521"
+      ],
+      [
+        "Median raise",
+        "$850,000"
+      ],
+      [
+        "Raised $1M or more",
+        343
+      ],
+      [
+        "Raised $10M or more",
+        117
+      ],
+      [
+        "Top states",
+        "CA (156), TX (63), NY (57)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (277), Other (157), Other Health Care (57)"
+      ]
+    ],
+    "log": {
+      "new": 709,
+      "detail": "$9,089,497,521 raised",
+      "largest": "Stoke Space Technologies, Inc. ($1,128,408,026, Kent, WA)"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-27",
+    "to": "2026-12-28",
+    "count": 29,
+    "permits": 29,
+    "total_raised": 152880563,
+    "median_raised": 567423,
+    "over_1m": 12,
+    "over_10m": 3,
+    "top_states": [
+      [
+        "CA",
+        11
+      ],
+      [
+        "FL",
+        4
+      ],
+      [
+        "VA",
+        2
+      ],
+      [
+        "TX",
+        2
+      ],
+      [
+        "NC",
+        2
+      ]
+    ],
+    "top_cities": [
+      [
+        "San Francisco, CA",
+        3
+      ],
+      [
+        "Auburndale, FL",
+        3
+      ],
+      [
+        "Los Angeles, CA",
+        2
+      ],
+      [
+        "San Mateo, CA",
+        1
+      ],
+      [
+        "Alexandria, VA",
+        1
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        13
+      ],
+      [
+        "Other",
+        8
+      ],
+      [
+        "Manufacturing",
+        3
+      ],
+      [
+        "Biotechnology",
+        2
+      ],
+      [
+        "Insurance",
+        1
+      ]
+    ],
+    "largest": {
+      "company": "CodeRabbit Inc.",
+      "raised": 53269947,
+      "city": "San Francisco",
+      "state": "CA",
+      "industry": "Other Technology",
+      "date": "2026-12-28"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        29
+      ],
+      [
+        "Total raised",
+        "$152,880,563"
+      ],
+      [
+        "Median raise",
+        "$567,423"
+      ],
+      [
+        "Raised $1M or more",
+        12
+      ],
+      [
+        "Raised $10M or more",
+        3
+      ],
+      [
+        "Top states",
+        "CA (11), FL (4), VA (2)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (13), Other (8), Manufacturing (3)"
+      ]
+    ],
+    "log": {
+      "new": 29,
+      "detail": "$152,880,563 raised",
+      "largest": "CodeRabbit Inc. ($53,269,947, San Francisco, CA)"
+    }
+  },
+  "samples": [
+    {
+      "cells": [
+        "Stoke Space Technologies, Inc.",
+        "Other Technology",
+        "Kent, WA",
+        "$1,128,408,026",
+        "2026-12-01"
+      ]
+    },
+    {
+      "cells": [
+        "SambaNova Systems, Inc.",
+        "Other Technology",
+        "San Jose, CA",
+        "$969,528,887",
+        "2026-12-04"
+      ]
+    },
+    {
+      "cells": [
+        "Exa Labs Inc.",
+        "Other Technology",
+        "San Francisco, CA",
+        "$464,101,170",
+        "2026-12-21"
+      ]
+    },
+    {
+      "cells": [
+        "SignSplit PBC",
+        "Other Technology",
+        "New York, NY",
+        "$400,000,000",
+        "2026-12-10"
+      ]
+    },
+    {
+      "cells": [
+        "HIG Holdings, LLC",
+        "Insurance",
+        "Fort Worth, TX",
+        "$246,104,744",
+        "2026-12-23"
+      ]
+    }
+  ],
+  "changes": {
+    "week_over_week_pct": -7
+  }
+}

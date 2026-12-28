@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-28",
+    "new": 29,
+    "new_sqft": "$152,880,563 raised",
+    "largest": "CodeRabbit Inc. ($53,269,947, San Francisco, CA)",
+    "last_30": 709
+  },
+  {
     "date": "2026-12-27",
     "new": 0,
     "new_sqft": "$0 raised",

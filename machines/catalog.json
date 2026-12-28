@@ -41,28 +41,37 @@
         "Owner names that are people, not companies, stay off the public site."
       ],
       "last_run": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "stats": [
           [
-            "716",
+            "717",
             "records read"
           ],
           [
-            "338",
+            "335",
             "kept, last 30 days"
           ],
           [
-            "129",
+            "128",
             "restaurants"
           ],
           [
-            "74",
+            "73",
             "bars and cafes"
           ]
         ]
       },
-      "headline": "338 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
+      "headline": "335 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
       "sample_leads": [
+        {
+          "cells": [
+            "The Gym Diner",
+            "restaurant",
+            "Abilene 79601",
+            "2026-12-27",
+            "owner on file"
+          ]
+        },
         {
           "cells": [
             "Waterstone Restaurant LLC",
@@ -97,15 +106,6 @@
             "Dallas 75206",
             "2026-12-23",
             "Salt Steel Service LLC"
-          ]
-        },
-        {
-          "cells": [
-            "Cascadia Pizza Co",
-            "restaurant",
-            "Frisco 75034",
-            "2026-12-23",
-            "HNA PIZZA VENTURES LLC"
           ]
         }
       ]
@@ -148,24 +148,24 @@
         "Hedge, private equity, venture and real estate funds are left out: we keep companies that will spend the money.",
         "Some companies file late or report $0 sold; those are skipped until they report a raise."
       ],
-      "headline": "693 US companies reported raising money in the last 30 days",
+      "headline": "709 US companies reported raising money in the last 30 days",
       "last_run": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "stats": [
           [
-            "3,466",
+            "3,468",
             "records read"
           ],
           [
-            "693",
+            "709",
             "kept, last 30 days"
           ],
           [
-            "$8.95B",
+            "$9.09B",
             "raised"
           ],
           [
-            "114",
+            "117",
             "raised $10M or more"
           ]
         ]

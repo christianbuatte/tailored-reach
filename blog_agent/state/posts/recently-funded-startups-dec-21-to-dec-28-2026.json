@@ -1,0 +1,49 @@
+{
+  "slug": "recently-funded-startups-dec-21-to-dec-28-2026",
+  "type": "weekly-recap",
+  "machine": "sec-new-funding",
+  "facts": "blog_agent/state/facts/sec-new-funding-2026-12-28.json",
+  "table": "last_7_days",
+  "trade": "staffing-agencies",
+  "title": "Recently funded startups, Dec 21 to Dec 28, 2026: 167 US companies raised $1.77 billion",
+  "description": "167 US operating companies filed SEC Form D notices between Dec 21 and Dec 28, 2026, reporting $1,772,667,071 raised. 73 raised $1M or more. California led, then Texas and Florida.",
+  "answer": "Between Dec 21 and Dec 28, 2026, 167 US operating companies filed SEC Form D notices reporting $1,772,667,071 in new funding. The median raise was $535,000, 73 companies raised $1M or more and 25 raised $10M or more. Filings were down 7% on the week before, a normal dip for Christmas week.",
+  "sections": [
+    {
+      "heading": "The week in Form D filings",
+      "body": [
+        "A Form D is the notice a company files with the SEC after selling shares or notes privately. It is public the day it is filed and lists the company, address, industry, amount sold and the executives on the round.",
+        "This week, 167 US operating companies filed, after we dropped funds, trusts, insurance accounts and real estate partnerships. Together they reported $1,772,667,071 raised. The median was $535,000. 73 raised $1M or more and 25 raised $10M or more."
+      ]
+    },
+    {
+      "heading": "Where the money went",
+      "body": [
+        "California had 32 companies, Texas 18, Florida 14, New York 12 and Massachusetts 9.",
+        "By city, San Francisco had 8, Auburndale, Florida 7, and Boston, Austin and New York 5 each.",
+        "Technology was the largest group with 68 companies. Manufacturing had 14, biotech 11 and other health care 10."
+      ]
+    },
+    {
+      "heading": "Over the last month",
+      "body": [
+        "Across the last month, 709 US operating companies filed, and 343 of them raised $1M or more. New York had 34, San Francisco 33, Austin 21, Atlanta 14 and Los Angeles 13.",
+        "The holidays slow filings down but do not stop them. Many rounds close in late December so the money lands before year-end."
+      ]
+    },
+    {
+      "heading": "Who should be calling these companies",
+      "body": [
+        "A company that just raised is about to hire, buy and set things up. That makes these filings useful to recruiters and staffing agencies, payroll and PEO providers, managed IT, accountants, office brokers and B2B software sellers.",
+        "The best time to reach them is the first few weeks after the filing, before the new hires start and the vendors are chosen."
+      ]
+    },
+    {
+      "heading": "Get the new filings every morning",
+      "body": [
+        "Our New Funding Rounds machine pulls SEC Form D filings daily and sends you each new operating company with the amount raised, industry, address and the people named on the filing."
+      ]
+    }
+  ],
+  "date": "2026-12-28"
+}
