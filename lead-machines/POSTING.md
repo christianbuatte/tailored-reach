@@ -101,3 +101,14 @@ Comment RESTORE and I'll send you this week's list.
 ## When someone comments the keyword
 DM: "Here's this week's list for [city]. Want me to set this up so it lands in your inbox every morning?"
 Lists live in each machine's `out/` folder. Send the top 10 rows, not the whole file.
+
+## 11. NYC HVAC: `nyc-hvac/video/nyc_hvac.mp4` (cover: `nyc-hvac/video/cover.png`)
+```
+HVAC companies are fighting over the same Google leads. Meanwhile NYC just permitted $541M of new HVAC equipment.
+
+The installer is already hired. The service contract isn't. Every permit names the building owner and the equipment: chillers, rooftop units, heat pumps.
+
+Comment HVAC and I'll send you this week's list.
+
+#hvac #newyork #commercialhvac
+```
