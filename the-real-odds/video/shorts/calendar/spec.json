@@ -1,0 +1,27 @@
+{
+ "title": "WHY IS DECEMBER|THE 12TH MONTH?",
+ "audio_dir": "public/audio_cal",
+ "speed": 1.25,
+ "beats": [
+  {
+   "img": "public/art/c1.png",
+   "call": "DECEMBER = TEN?"
+  },
+  {
+   "img": "public/art/c2.png",
+   "call": "THE YEAR STARTED IN MARCH"
+  },
+  {
+   "img": "public/art/c3.png",
+   "call": "153 BC: JANUARY 1"
+  },
+  {
+   "img": "public/art/c4.png",
+   "call": "OFF BY TWO. FOR 2,000 YEARS."
+  },
+  {
+   "img": "public/art/c5.png",
+   "call": "10 DAYS DELETED"
+  }
+ ]
+}
