@@ -1,0 +1,554 @@
+{
+  "machine": "sec-new-funding",
+  "city": "United States",
+  "record": "Form D filings from operating companies",
+  "run_date": "2026-12-29",
+  "source": [
+    "SEC EDGAR Form D filings",
+    "https://efts.sec.gov/LATEST/search-index?forms=D"
+  ],
+  "pipeline": {
+    "read": 3706,
+    "kept": 746
+  },
+  "kind": "formd",
+  "sample_cols": [
+    "Company",
+    "Industry",
+    "City",
+    "Raised",
+    "Filed"
+  ],
+  "samples_title": "Largest raises in the current pull",
+  "method": "new Form D notices (not amendments) from operating companies that reported money raised. Hedge, private equity, venture and real estate funds are left out.",
+  "cta": [
+    "Get the full funding list",
+    "Every company that just raised, with industry, location, amount and the people named on the filing, delivered daily."
+  ],
+  "last_7_days": {
+    "from": "2026-12-22",
+    "to": "2026-12-29",
+    "count": 159,
+    "permits": 159,
+    "total_raised": 1638259610,
+    "median_raised": 806000,
+    "over_1m": 74,
+    "over_10m": 24,
+    "top_states": [
+      [
+        "CA",
+        29
+      ],
+      [
+        "FL",
+        18
+      ],
+      [
+        "TX",
+        17
+      ],
+      [
+        "NY",
+        10
+      ],
+      [
+        "MA",
+        8
+      ]
+    ],
+    "top_cities": [
+      [
+        "Auburndale, FL",
+        11
+      ],
+      [
+        "San Francisco, CA",
+        7
+      ],
+      [
+        "Boston, MA",
+        4
+      ],
+      [
+        "Austin, TX",
+        4
+      ],
+      [
+        "New York, NY",
+        4
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        64
+      ],
+      [
+        "Other",
+        31
+      ],
+      [
+        "Manufacturing",
+        18
+      ],
+      [
+        "Biotechnology",
+        9
+      ],
+      [
+        "Business Services",
+        9
+      ]
+    ],
+    "largest": {
+      "company": "Rock Rail Boston AssetCo LLC",
+      "raised": 381253714,
+      "city": "Boston",
+      "state": "MA",
+      "industry": "Other",
+      "date": "2026-12-28"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        159
+      ],
+      [
+        "Total raised",
+        "$1,638,259,610"
+      ],
+      [
+        "Median raise",
+        "$806,000"
+      ],
+      [
+        "Raised $1M or more",
+        74
+      ],
+      [
+        "Raised $10M or more",
+        24
+      ],
+      [
+        "Top states",
+        "CA (29), FL (18), TX (17)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (64), Other (31), Manufacturing (18)"
+      ]
+    ],
+    "log": {
+      "new": 159,
+      "detail": "$1,638,259,610 raised",
+      "largest": "Rock Rail Boston AssetCo LLC ($381,253,714, Boston, MA)"
+    }
+  },
+  "prior_7_days": {
+    "from": "2026-12-15",
+    "to": "2026-12-21",
+    "count": 193,
+    "permits": 193,
+    "total_raised": 1943049100,
+    "median_raised": 500000,
+    "over_1m": 85,
+    "over_10m": 25,
+    "top_states": [
+      [
+        "CA",
+        38
+      ],
+      [
+        "TX",
+        18
+      ],
+      [
+        "FL",
+        17
+      ],
+      [
+        "NY",
+        15
+      ],
+      [
+        "MA",
+        10
+      ]
+    ],
+    "top_cities": [
+      [
+        "San Francisco, CA",
+        11
+      ],
+      [
+        "New York, NY",
+        10
+      ],
+      [
+        "Los Angeles, CA",
+        4
+      ],
+      [
+        "Austin, TX",
+        4
+      ],
+      [
+        "Seattle, WA",
+        3
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        73
+      ],
+      [
+        "Other",
+        44
+      ],
+      [
+        "Other Health Care",
+        22
+      ],
+      [
+        "Manufacturing",
+        9
+      ],
+      [
+        "Retailing",
+        7
+      ]
+    ],
+    "largest": {
+      "company": "Exa Labs Inc.",
+      "raised": 464101170,
+      "city": "San Francisco",
+      "state": "CA",
+      "industry": "Other Technology",
+      "date": "2026-12-21"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        193
+      ],
+      [
+        "Total raised",
+        "$1,943,049,100"
+      ],
+      [
+        "Median raise",
+        "$500,000"
+      ],
+      [
+        "Raised $1M or more",
+        85
+      ],
+      [
+        "Raised $10M or more",
+        25
+      ],
+      [
+        "Top states",
+        "CA (38), TX (18), FL (17)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (73), Other (44), Other Health Care (22)"
+      ]
+    ],
+    "log": {
+      "new": 193,
+      "detail": "$1,943,049,100 raised",
+      "largest": "Exa Labs Inc. ($464,101,170, San Francisco, CA)"
+    }
+  },
+  "last_30_days": {
+    "from": "2026-11-29",
+    "to": "2026-12-29",
+    "count": 746,
+    "permits": 746,
+    "total_raised": 9736127335,
+    "median_raised": 862500,
+    "over_1m": 362,
+    "over_10m": 123,
+    "top_states": [
+      [
+        "CA",
+        161
+      ],
+      [
+        "TX",
+        66
+      ],
+      [
+        "NY",
+        59
+      ],
+      [
+        "FL",
+        43
+      ],
+      [
+        "MA",
+        38
+      ]
+    ],
+    "top_cities": [
+      [
+        "New York, NY",
+        35
+      ],
+      [
+        "San Francisco, CA",
+        34
+      ],
+      [
+        "Austin, TX",
+        22
+      ],
+      [
+        "Atlanta, GA",
+        14
+      ],
+      [
+        "Los Angeles, CA",
+        14
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        290
+      ],
+      [
+        "Other",
+        164
+      ],
+      [
+        "Other Health Care",
+        58
+      ],
+      [
+        "Manufacturing",
+        46
+      ],
+      [
+        "Biotechnology",
+        40
+      ]
+    ],
+    "largest": {
+      "company": "Stoke Space Technologies, Inc.",
+      "raised": 1128408026,
+      "city": "Kent",
+      "state": "WA",
+      "industry": "Other Technology",
+      "date": "2026-12-01"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        746
+      ],
+      [
+        "Total raised",
+        "$9,736,127,335"
+      ],
+      [
+        "Median raise",
+        "$862,500"
+      ],
+      [
+        "Raised $1M or more",
+        362
+      ],
+      [
+        "Raised $10M or more",
+        123
+      ],
+      [
+        "Top states",
+        "CA (161), TX (66), NY (59)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (290), Other (164), Other Health Care (58)"
+      ]
+    ],
+    "log": {
+      "new": 746,
+      "detail": "$9,736,127,335 raised",
+      "largest": "Stoke Space Technologies, Inc. ($1,128,408,026, Kent, WA)"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-28",
+    "to": "2026-12-29",
+    "count": 66,
+    "permits": 66,
+    "total_raised": 799510377,
+    "median_raised": 907092,
+    "over_1m": 31,
+    "over_10m": 9,
+    "top_states": [
+      [
+        "CA",
+        16
+      ],
+      [
+        "FL",
+        11
+      ],
+      [
+        "TX",
+        5
+      ],
+      [
+        "MA",
+        4
+      ],
+      [
+        "NY",
+        3
+      ]
+    ],
+    "top_cities": [
+      [
+        "Auburndale, FL",
+        7
+      ],
+      [
+        "San Francisco, CA",
+        4
+      ],
+      [
+        "Los Angeles, CA",
+        3
+      ],
+      [
+        "Boston, MA",
+        2
+      ],
+      [
+        "San Mateo, CA",
+        2
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        26
+      ],
+      [
+        "Other",
+        15
+      ],
+      [
+        "Manufacturing",
+        10
+      ],
+      [
+        "Other Banking and Financial Services",
+        3
+      ],
+      [
+        "Business Services",
+        3
+      ]
+    ],
+    "largest": {
+      "company": "Rock Rail Boston AssetCo LLC",
+      "raised": 381253714,
+      "city": "Boston",
+      "state": "MA",
+      "industry": "Other",
+      "date": "2026-12-28"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        66
+      ],
+      [
+        "Total raised",
+        "$799,510,377"
+      ],
+      [
+        "Median raise",
+        "$907,092"
+      ],
+      [
+        "Raised $1M or more",
+        31
+      ],
+      [
+        "Raised $10M or more",
+        9
+      ],
+      [
+        "Top states",
+        "CA (16), FL (11), TX (5)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (26), Other (15), Manufacturing (10)"
+      ]
+    ],
+    "log": {
+      "new": 66,
+      "detail": "$799,510,377 raised",
+      "largest": "Rock Rail Boston AssetCo LLC ($381,253,714, Boston, MA)"
+    }
+  },
+  "samples": [
+    {
+      "cells": [
+        "Stoke Space Technologies, Inc.",
+        "Other Technology",
+        "Kent, WA",
+        "$1,128,408,026",
+        "2026-12-01"
+      ]
+    },
+    {
+      "cells": [
+        "SambaNova Systems, Inc.",
+        "Other Technology",
+        "San Jose, CA",
+        "$969,528,887",
+        "2026-12-04"
+      ]
+    },
+    {
+      "cells": [
+        "Exa Labs Inc.",
+        "Other Technology",
+        "San Francisco, CA",
+        "$464,101,170",
+        "2026-12-21"
+      ]
+    },
+    {
+      "cells": [
+        "SignSplit PBC",
+        "Other Technology",
+        "New York, NY",
+        "$400,000,000",
+        "2026-12-10"
+      ]
+    },
+    {
+      "cells": [
+        "Rock Rail Boston AssetCo LLC",
+        "Other",
+        "Boston, MA",
+        "$381,253,714",
+        "2026-12-28"
+      ]
+    }
+  ],
+  "changes": {
+    "week_over_week_pct": -18
+  }
+}

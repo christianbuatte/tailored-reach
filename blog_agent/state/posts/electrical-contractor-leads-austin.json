@@ -1,0 +1,51 @@
+{
+  "slug": "electrical-contractor-leads-austin",
+  "type": "lead-gen-guide",
+  "machine": "austin-office-floors",
+  "facts": "blog_agent/state/facts/austin-office-floors-2026-12-29.json",
+  "table": "last_120_days",
+  "trade": "electrical",
+  "title": "Electrical contractor leads in Austin: 84 office build-outs in four months, and the GCs behind them (Dec 2026 data)",
+  "description": "Austin permitted 84 office build-outs between Aug 31 and Dec 29, 2026, covering 1,132,964 sq ft. Every one needs lighting, power and data rough-in. Here is who is building them and how commercial electricians get on the bid list.",
+  "answer": "Commercial electrical leads in Austin come from office build-out permits, because every build-out rewires lighting and power and the permit names the general contractor who hires the electrician. Austin permitted 84 build-outs between Aug 31 and Dec 29, 2026, covering 1,132,964 sq ft. Novo Construction pulled 11 of them and OGH Development 7.",
+  "sections": [
+    {
+      "heading": "Why build-outs are the steady commercial electrical work",
+      "body": [
+        "A tenant build-out moves walls, so it moves outlets, switches, lighting and circuits too. New conference rooms need power and AV. Open offices need floor boxes or power poles. Break rooms need dedicated circuits. Most build-outs also replace lighting with LED fixtures and controls to meet energy code.",
+        "That work is bought by the general contractor running the job, usually from two or three electrical subs it trusts. If you are not on that list, you never see the bid."
+      ]
+    },
+    {
+      "heading": "Why most electrical lead services miss this",
+      "body": [
+        "Paid electrical leads are mostly homeowners: a panel upgrade, a ceiling fan, an EV charger, shared with several electricians. Commercial interiors almost never come through those sites.",
+        "The permit file is where commercial work shows up first. Our machine read 869 Austin permit records and kept 84 office build-outs from the last four months, each with the address, floor, square footage and contractor."
+      ]
+    },
+    {
+      "heading": "Austin over the last four months",
+      "body": [
+        "Between Aug 31 and Dec 29, 2026, Austin permitted 84 office build-outs in 64 buildings, 1,132,964 sq ft in total. The median job was 9,733 sq ft. 12 buildings had build-outs on more than one floor.",
+        "Downtown 78701 had 23. 78705 had 9, 78753 and 78758 had 7 each.",
+        "The largest is 65,468 sq ft on floor 3 at 13929 Center Lake Dr with Austin Commercial, LP. Novo Construction pulled 11 build-out permits, OGH Development 7, Maloba Builders and Services and Harvey-Cleary Builders 5 each, and Rand Construction Corporation 4.",
+        "December was slower: 15 permits and 143,863 sq ft since Nov 29, which is normal for the holidays."
+      ]
+    },
+    {
+      "heading": "How to get on the GC's list",
+      "body": [
+        "Electrical goes in early, right after framing, so timing matters more than for finish trades. If a permit was issued in the last couple of weeks, the electrical sub is probably picked already. Use it to start the relationship and ask for the next one.",
+        "Call the estimators at the five contractors with the most permits. Name one of their current jobs, say you do tenant improvement electrical at that size, and offer to price their next bid. Send your license, insurance and two comparable jobs the same day.",
+        "Make bidding easy. GCs want a clean number fast, with lighting and low voltage priced separately so they can compare."
+      ]
+    },
+    {
+      "heading": "Get the new permits every morning",
+      "body": [
+        "Our Austin Office Floors machine pulls the city permits daily and sends you each new build-out with the address, floor, square footage and the general contractor's company, contact and phone."
+      ]
+    }
+  ],
+  "date": "2026-12-29"
+}

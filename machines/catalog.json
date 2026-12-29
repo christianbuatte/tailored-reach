@@ -41,71 +41,71 @@
         "Owner names that are people, not companies, stay off the public site."
       ],
       "last_run": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "stats": [
           [
-            "717",
+            "659",
             "records read"
           ],
           [
-            "335",
+            "308",
             "kept, last 30 days"
           ],
           [
-            "128",
+            "117",
             "restaurants"
           ],
           [
-            "73",
+            "70",
             "bars and cafes"
           ]
         ]
       },
-      "headline": "335 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
+      "headline": "308 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
       "sample_leads": [
         {
           "cells": [
-            "The Gym Diner",
-            "restaurant",
-            "Abilene 79601",
-            "2026-12-27",
-            "owner on file"
-          ]
-        },
-        {
-          "cells": [
-            "Waterstone Restaurant LLC",
-            "restaurant",
-            "Rosharon 77583",
-            "2026-12-26",
-            "Waterstone Ranch Restaurant LLC"
-          ]
-        },
-        {
-          "cells": [
-            "Mr D's Just Slushin It",
-            "restaurant",
-            "Conroe 77302",
-            "2026-12-24",
-            "MR. D's Just Slushin It, LLC"
-          ]
-        },
-        {
-          "cells": [
-            "Rusty Axe",
+            "Aloft by Marriott Austin South",
             "bar",
-            "Lufkin 75904",
-            "2026-12-24",
-            "Rusty Axe LLC"
+            "Austin 78745",
+            "2026-12-28",
+            "THG South Austin LLC"
           ]
         },
         {
           "cells": [
-            "Brute",
-            "bar",
-            "Dallas 75206",
-            "2026-12-23",
-            "Salt Steel Service LLC"
+            "AY Mini Mart",
+            "restaurant",
+            "Desoto 75115",
+            "2026-12-28",
+            "Asif Yeasin LLC"
+          ]
+        },
+        {
+          "cells": [
+            "J ALEXANDER'S OF TEXAS LLC",
+            "restaurant",
+            "Cedar Park 78613",
+            "2026-12-28",
+            "J. ALEXANDER'S OF TEXAS LLC"
+          ]
+        },
+        {
+          "cells": [
+            "KICHI BAR",
+            "restaurant",
+            "Carrollton 75007",
+            "2026-12-28",
+            "KICHIBAR LLC"
+          ]
+        },
+        {
+          "cells": [
+            "LAKE SHARK COFFEE CO",
+            "restaurant",
+            "University Park 75225",
+            "2026-12-28",
+            "LAKE SHARK COFFEE CO."
           ]
         }
       ]
@@ -148,24 +148,24 @@
         "Hedge, private equity, venture and real estate funds are left out: we keep companies that will spend the money.",
         "Some companies file late or report $0 sold; those are skipped until they report a raise."
       ],
-      "headline": "709 US companies reported raising money in the last 30 days",
+      "headline": "746 US companies reported raising money in the last 30 days",
       "last_run": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "stats": [
           [
-            "3,468",
+            "3,706",
             "records read"
           ],
           [
-            "709",
+            "746",
             "kept, last 30 days"
           ],
           [
-            "$9.09B",
+            "$9.74B",
             "raised"
           ],
           [
-            "117",
+            "123",
             "raised $10M or more"
           ]
         ]
@@ -209,11 +209,11 @@
         },
         {
           "cells": [
-            "HIG Holdings, LLC",
-            "Insurance",
-            "Fort Worth, TX",
-            "$246,104,744",
-            "2026-12-23"
+            "Rock Rail Boston AssetCo LLC",
+            "Other",
+            "Boston, MA",
+            "$381,253,714",
+            "2026-12-28"
           ]
         }
       ]
