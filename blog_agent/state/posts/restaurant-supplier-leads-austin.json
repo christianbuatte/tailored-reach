@@ -1,0 +1,50 @@
+{
+  "slug": "restaurant-supplier-leads-austin",
+  "type": "lead-gen-guide",
+  "machine": "tx-new-bars",
+  "facts": "blog_agent/state/facts/tx-new-bars-2026-12-30.json",
+  "table": "last_30_days",
+  "trade": "restaurant-suppliers",
+  "title": "New restaurant openings in Austin: how suppliers find them before the walk-in is stocked (Dec 2026 data)",
+  "description": "Travis County had 21 new TABC liquor-license applications between Nov 30 and Dec 30, 2026, and the city of Austin 14. Here is how food, beverage and equipment suppliers can reach Austin's new restaurants and bars before they open.",
+  "answer": "New restaurant openings in Austin show up in the TABC liquor-license file weeks before opening day, while the owner is still choosing suppliers. Between Nov 30 and Dec 30, 2026, Travis County had 21 new applications and the city of Austin 14. Statewide, at least 109 restaurants and 72 bars and cafes applied in that month.",
+  "sections": [
+    {
+      "heading": "The supplier decision happens before opening",
+      "body": [
+        "A new restaurant lines up its broadline distributor, produce, coffee, beer and wine reps, smallwares and ice machine during the build-out. By the first service, the walk-in is stocked and the order guide is set. Most owners will not switch for months.",
+        "That makes the weeks before opening the only easy window. In Texas, one of the first public signs of those weeks is the liquor-license application, filed once the owner has an address and a company."
+      ]
+    },
+    {
+      "heading": "Reading an Austin application",
+      "body": [
+        "Each TABC application lists the business name, the owning company, the address and the license types. A food and beverage certificate means a real kitchen. A mixed beverage permit means a full bar. Late hours means it stays open past midnight.",
+        "The raw file also has convenience stores, event permits and existing places renewing paperwork. Our machine read 633 records and kept 399 new locations across Texas, one row per place."
+      ]
+    },
+    {
+      "heading": "Austin and Central Texas right now",
+      "body": [
+        "Between Nov 30 and Dec 30, 2026, Travis County had 21 new applications, behind only Harris with 38 and Dallas with 29. The city of Austin had 14. Tarrant County had 17 and Bexar 10.",
+        "Just south of Austin, Sabor Y Vida Mexican Food filed in San Marcos on Dec 30.",
+        "Statewide, at least 299 new locations applied: 109 restaurants, 72 bars and cafes and 118 stores. 33 asked for late hours. These are minimums, since approved applications drop out of the state file."
+      ]
+    },
+    {
+      "heading": "How to work them",
+      "body": [
+        "Sort by license type first. A kitchen needs a distributor, produce, proteins, paper goods and equipment. A bar needs beer, wine and spirits reps, glassware, ice and a POS that handles tabs.",
+        "Stop by the address. Austin build-outs usually have the owner or GM on site, and a rep who walks in with an opening order and a delivery day beats one who sends a catalog.",
+        "Ask what they have not lined up yet. Owners in build-out are juggling permits and hiring, and the supplier who saves them a phone call gets the account."
+      ]
+    },
+    {
+      "heading": "Get the new applications every morning",
+      "body": [
+        "Our Texas New Bars and Restaurants machine pulls the TABC file daily and sends you each new Austin and Texas location with the business name, owning company, address, type and filing date."
+      ]
+    }
+  ],
+  "date": "2026-12-30"
+}

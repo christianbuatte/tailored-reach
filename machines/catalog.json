@@ -41,71 +41,71 @@
         "Owner names that are people, not companies, stay off the public site."
       ],
       "last_run": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "stats": [
           [
-            "659",
+            "633",
             "records read"
           ],
           [
-            "308",
+            "299",
             "kept, last 30 days"
           ],
           [
-            "117",
+            "109",
             "restaurants"
           ],
           [
-            "70",
+            "72",
             "bars and cafes"
           ]
         ]
       },
-      "headline": "308 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
+      "headline": "299 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
       "sample_leads": [
         {
           "cells": [
-            "Aloft by Marriott Austin South",
+            "Sabor Y Vida Mexican Food",
+            "restaurant",
+            "San Marcos 78666",
+            "2026-12-30",
+            "Sabor Y Vida Mexican Food LLC"
+          ]
+        },
+        {
+          "cells": [
+            "727 BAR & GRILL EST 2026 LLC",
+            "restaurant",
+            "Odessa 79763",
+            "2026-12-29",
+            "727 BAR & GRILL EST. 2026 LLC"
+          ]
+        },
+        {
+          "cells": [
+            "Beer Thirty",
             "bar",
-            "Austin 78745",
-            "2026-12-28",
-            "THG South Austin LLC"
+            "Victoria 77901",
+            "2026-12-29",
+            "owner on file"
           ]
         },
         {
           "cells": [
-            "AY Mini Mart",
+            "DOCE MESAS",
             "restaurant",
-            "Desoto 75115",
-            "2026-12-28",
-            "Asif Yeasin LLC"
+            "Dallas 75231",
+            "2026-12-29",
+            "MICO44, LP"
           ]
         },
         {
           "cells": [
-            "J ALEXANDER'S OF TEXAS LLC",
+            "DOCE MESAS",
             "restaurant",
-            "Cedar Park 78613",
-            "2026-12-28",
-            "J. ALEXANDER'S OF TEXAS LLC"
-          ]
-        },
-        {
-          "cells": [
-            "KICHI BAR",
-            "restaurant",
-            "Carrollton 75007",
-            "2026-12-28",
-            "KICHIBAR LLC"
-          ]
-        },
-        {
-          "cells": [
-            "LAKE SHARK COFFEE CO",
-            "restaurant",
-            "University Park 75225",
-            "2026-12-28",
-            "LAKE SHARK COFFEE CO."
+            "Dallas 75205",
+            "2026-12-29",
+            "1 MICO 12 LP, LLP"
           ]
         }
       ]
@@ -148,29 +148,38 @@
         "Hedge, private equity, venture and real estate funds are left out: we keep companies that will spend the money.",
         "Some companies file late or report $0 sold; those are skipped until they report a raise."
       ],
-      "headline": "746 US companies reported raising money in the last 30 days",
+      "headline": "785 US companies reported raising money in the last 30 days",
       "last_run": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "stats": [
           [
-            "3,706",
+            "3,877",
             "records read"
           ],
           [
-            "746",
+            "785",
             "kept, last 30 days"
           ],
           [
-            "$9.74B",
+            "$11.61B",
             "raised"
           ],
           [
-            "123",
+            "124",
             "raised $10M or more"
           ]
         ]
       },
       "sample_leads": [
+        {
+          "cells": [
+            "Ramp Business Corp",
+            "Other Technology",
+            "New York, NY",
+            "$2,179,249,400",
+            "2026-12-29"
+          ]
+        },
         {
           "cells": [
             "Stoke Space Technologies, Inc.",
@@ -205,15 +214,6 @@
             "New York, NY",
             "$400,000,000",
             "2026-12-10"
-          ]
-        },
-        {
-          "cells": [
-            "Rock Rail Boston AssetCo LLC",
-            "Other",
-            "Boston, MA",
-            "$381,253,714",
-            "2026-12-28"
           ]
         }
       ]

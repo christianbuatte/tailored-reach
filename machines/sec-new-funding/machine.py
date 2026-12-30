@@ -16,7 +16,7 @@ CA = "/root/.ccr/ca-bundle.crt"
 CTX = ssl.create_default_context(cafile=CA) if os.path.exists(CA) else ssl.create_default_context()
 
 
-FUNDISH = re.compile(r"SEPARATE ACCOUNT|\bFUND\b|\bTRUST\b|\bESTATE\b|HOUSING PARTNERS|LIHTC|\bSPV\b|FEEDER|\bSERIES [A-Z0-9]+\b.*\b(LLC|LP)\b|CO-INVEST|\bA SERIES OF\b", re.I)
+FUNDISH = re.compile(r"SEPARATE ACCOUNT|\bFUND\b|\bTRUST\b|\bESTATE\b|HOUSING PARTNERS|LIHTC|\bSPV\b|FEEDER|\bSERIES [A-Z0-9]+\b.*\b(LLC|LP)\b|CO-INVEST|\bA SERIES OF\b|\b(ASSETCO|MIDCO|BIDCO|PROPCO|ISSUER)\b", re.I)
 
 
 US = set("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR "
@@ -131,6 +131,14 @@ def run(days=30, out_dir="out"):
              and not FUNDISH.search(c["company"]) and c["industry"] not in NOT_OPERATING
              and "partnership" not in c.get("entity_type", "").lower()]
     leads = [c for c in leads if c["state"] in US]  # US companies only
+    # One sponsor filing for many entities in the window (per-property LLCs, syndications) is not
+    # a company about to hire: drop any group where the same people signed for 3+ companies.
+    signers = {}
+    for c in leads:
+        sig = tuple(sorted(set(c.get("people") or [])))
+        if sig:
+            signers.setdefault(sig, set()).add(re.sub(r"\W+", "", c["company"].upper()))
+    leads = [c for c in leads if len(signers.get(tuple(sorted(set(c.get("people") or []))), ())) < 3]
     best = {}  # one row per company: its largest raise in the window
     for c in leads:
         k = re.sub(r"\W+", "", c["company"].upper())

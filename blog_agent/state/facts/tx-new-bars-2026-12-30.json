@@ -1,0 +1,399 @@
+{
+  "machine": "tx-new-bars",
+  "city": "Texas",
+  "record": "new liquor-license applications",
+  "run_date": "2026-12-30",
+  "source": [
+    "TABC Pending Original License Applications",
+    "https://data.texas.gov/d/mxm5-tdpj"
+  ],
+  "pipeline": {
+    "read": 633,
+    "kept": 399
+  },
+  "kind": "tabc",
+  "sample_cols": [
+    "Business",
+    "Type",
+    "City",
+    "Filed",
+    "Owner company"
+  ],
+  "samples_title": "Newest bar and restaurant applications",
+  "method": "applications for new licenses at a location that does not have one yet. Renewals, temporary event permits and transfers are left out, and the several license types one place files are rolled into one location. The state file only keeps applications still under review, so approved ones drop out and every count here is a minimum.",
+  "cta": [
+    "Get the full Texas list",
+    "Every new application with business name, address, license types and the owner's contact, delivered daily."
+  ],
+  "last_7_days": {
+    "from": "2026-12-23",
+    "to": "2026-12-30",
+    "count": 59,
+    "permits": 59,
+    "restaurants": 18,
+    "bars": 15,
+    "stores": 26,
+    "late_hours": 2,
+    "top_cities": [
+      [
+        "Dallas",
+        4
+      ],
+      [
+        "Houston",
+        4
+      ],
+      [
+        "Denton",
+        3
+      ],
+      [
+        "Amarillo",
+        3
+      ],
+      [
+        "Austin",
+        3
+      ]
+    ],
+    "top_counties": [
+      [
+        "Dallas",
+        8
+      ],
+      [
+        "Harris",
+        5
+      ],
+      [
+        "Denton",
+        4
+      ],
+      [
+        "Tarrant",
+        3
+      ],
+      [
+        "Hidalgo",
+        3
+      ]
+    ],
+    "by_kind": [
+      [
+        "convenience or grocery store",
+        20
+      ],
+      [
+        "restaurant",
+        18
+      ],
+      [
+        "bar",
+        9
+      ],
+      [
+        "bar or cafe",
+        6
+      ],
+      [
+        "liquor store",
+        6
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        59
+      ],
+      [
+        "Restaurants",
+        18
+      ],
+      [
+        "Bars and cafes",
+        15
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        26
+      ],
+      [
+        "Asking for late hours",
+        2
+      ],
+      [
+        "Top cities",
+        "Dallas (4), Houston (4), Denton (3)"
+      ]
+    ],
+    "log": {
+      "new": 59,
+      "detail": "18 restaurants, 15 bars",
+      "largest": "Sabor Y Vida Mexican Food (San Marcos)"
+    }
+  },
+  "last_30_days": {
+    "from": "2026-11-30",
+    "to": "2026-12-30",
+    "count": 299,
+    "permits": 299,
+    "restaurants": 109,
+    "bars": 72,
+    "stores": 118,
+    "late_hours": 33,
+    "top_cities": [
+      [
+        "Houston",
+        26
+      ],
+      [
+        "Dallas",
+        20
+      ],
+      [
+        "Austin",
+        14
+      ],
+      [
+        "San Antonio",
+        11
+      ],
+      [
+        "Fort Worth",
+        9
+      ]
+    ],
+    "top_counties": [
+      [
+        "Harris",
+        38
+      ],
+      [
+        "Dallas",
+        29
+      ],
+      [
+        "Travis",
+        21
+      ],
+      [
+        "Tarrant",
+        17
+      ],
+      [
+        "Bexar",
+        10
+      ]
+    ],
+    "by_kind": [
+      [
+        "restaurant",
+        109
+      ],
+      [
+        "convenience or grocery store",
+        92
+      ],
+      [
+        "bar or cafe",
+        37
+      ],
+      [
+        "bar",
+        35
+      ],
+      [
+        "liquor store",
+        26
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        299
+      ],
+      [
+        "Restaurants",
+        109
+      ],
+      [
+        "Bars and cafes",
+        72
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        118
+      ],
+      [
+        "Asking for late hours",
+        33
+      ],
+      [
+        "Top cities",
+        "Houston (26), Dallas (20), Austin (14)"
+      ]
+    ],
+    "log": {
+      "new": 299,
+      "detail": "109 restaurants, 72 bars",
+      "largest": "Sabor Y Vida Mexican Food (San Marcos)"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-29",
+    "to": "2026-12-30",
+    "count": 18,
+    "permits": 18,
+    "restaurants": 5,
+    "bars": 6,
+    "stores": 7,
+    "late_hours": 2,
+    "top_cities": [
+      [
+        "Dallas",
+        3
+      ],
+      [
+        "Denton",
+        2
+      ],
+      [
+        "Houston",
+        2
+      ],
+      [
+        "San Marcos",
+        1
+      ],
+      [
+        "Odessa",
+        1
+      ]
+    ],
+    "top_counties": [
+      [
+        "Dallas",
+        3
+      ],
+      [
+        "Denton",
+        2
+      ],
+      [
+        "Harris",
+        2
+      ],
+      [
+        "Hays",
+        1
+      ],
+      [
+        "Ector",
+        1
+      ]
+    ],
+    "by_kind": [
+      [
+        "convenience or grocery store",
+        6
+      ],
+      [
+        "restaurant",
+        5
+      ],
+      [
+        "bar or cafe",
+        3
+      ],
+      [
+        "bar",
+        3
+      ],
+      [
+        "liquor store",
+        1
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        18
+      ],
+      [
+        "Restaurants",
+        5
+      ],
+      [
+        "Bars and cafes",
+        6
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        7
+      ],
+      [
+        "Asking for late hours",
+        2
+      ],
+      [
+        "Top cities",
+        "Dallas (3), Denton (2), Houston (2)"
+      ]
+    ],
+    "log": {
+      "new": 18,
+      "detail": "5 restaurants, 6 bars",
+      "largest": "Sabor Y Vida Mexican Food (San Marcos)"
+    }
+  },
+  "samples": [
+    {
+      "cells": [
+        "Sabor Y Vida Mexican Food",
+        "restaurant",
+        "San Marcos 78666",
+        "2026-12-30",
+        "Sabor Y Vida Mexican Food LLC"
+      ]
+    },
+    {
+      "cells": [
+        "727 BAR & GRILL EST 2026 LLC",
+        "restaurant",
+        "Odessa 79763",
+        "2026-12-29",
+        "727 BAR & GRILL EST. 2026 LLC"
+      ]
+    },
+    {
+      "cells": [
+        "Beer Thirty",
+        "bar",
+        "Victoria 77901",
+        "2026-12-29",
+        "owner on file"
+      ]
+    },
+    {
+      "cells": [
+        "DOCE MESAS",
+        "restaurant",
+        "Dallas 75231",
+        "2026-12-29",
+        "MICO44, LP"
+      ]
+    },
+    {
+      "cells": [
+        "DOCE MESAS",
+        "restaurant",
+        "Dallas 75205",
+        "2026-12-29",
+        "1 MICO 12 LP, LLP"
+      ]
+    }
+  ],
+  "changes": {
+    "note": "no trend comparisons: approved applications leave the state file"
+  }
+}
