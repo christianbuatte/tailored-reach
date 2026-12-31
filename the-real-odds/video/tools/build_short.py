@@ -7,7 +7,7 @@ import json, os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 spec, out = json.load(open(sys.argv[1])), sys.argv[2]
-F = '/tmp/archivo.ttf'; tmp = tempfile.mkdtemp(); speed = spec.get('speed', 1.25)
+F = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts', 'ArchivoBlack-Regular.ttf'); tmp = tempfile.mkdtemp(); speed = spec.get('speed', 1.25)
 
 
 def fit(d, text, size, maxw):

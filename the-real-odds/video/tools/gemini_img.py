@@ -7,7 +7,13 @@ ratio = '16:9'; model = 'gemini-3.1-flash-image'
 if '--ratio' in args: i = args.index('--ratio'); ratio = args[i + 1]; del args[i:i + 2]
 if '--model' in args: i = args.index('--model'); model = args[i + 1]; del args[i:i + 2]
 out, prompt, refs = args[0], args[1], args[2:]
-KEY = open('/root/.secrets/gemini').read().strip()
+def _key(env, path):
+    """Env var first, then the old secrets file, else a placeholder the network proxy replaces."""
+    import os
+    if os.environ.get(env): return os.environ[env].strip()
+    if os.path.exists(path): return open(path).read().strip()
+    return 'proxy-injected'
+KEY = _key('GEMINI_API_KEY', '/root/.secrets/gemini')
 parts = [{'text': prompt}]
 for r in refs:
     parts.append({'inline_data': {'mime_type': mimetypes.guess_type(r)[0] or 'image/png', 'data': base64.b64encode(open(r, 'rb').read()).decode()}})

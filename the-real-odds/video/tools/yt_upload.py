@@ -24,8 +24,15 @@ REDIRECT = 'http://localhost'
 
 
 def client():
+    if os.environ.get('YT_CLIENT_ID'):
+        return {'client_id': os.environ['YT_CLIENT_ID'], 'client_secret': os.environ['YT_CLIENT_SECRET']}
     c = json.load(open(CLIENT))
     return c.get('installed') or c.get('web')
+
+
+def refresh_token():
+    if os.environ.get('YT_REFRESH_TOKEN'): return os.environ['YT_REFRESH_TOKEN'].strip()
+    return json.load(open(TOKEN))['refresh_token']
 
 
 def post_form(url, data):
@@ -37,10 +44,10 @@ def post_form(url, data):
 
 
 def access_token():
-    c, t = client(), json.load(open(TOKEN))
+    c = client()
     r = post_form('https://oauth2.googleapis.com/token', {
         'client_id': c['client_id'], 'client_secret': c['client_secret'],
-        'refresh_token': t['refresh_token'], 'grant_type': 'refresh_token'})
+        'refresh_token': refresh_token(), 'grant_type': 'refresh_token'})
     return r['access_token']
 
 
@@ -73,6 +80,7 @@ def cmd_code(pasted):
         'redirect_uri': REDIRECT, 'grant_type': 'authorization_code'})
     if 'refresh_token' not in r:
         sys.exit('No refresh token returned. Run auth again.')
+    os.makedirs(SEC, exist_ok=True)
     fd = os.open(TOKEN, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
     os.write(fd, json.dumps({'refresh_token': r['refresh_token']}).encode())
     os.close(fd)

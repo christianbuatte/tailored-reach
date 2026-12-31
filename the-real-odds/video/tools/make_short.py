@@ -6,7 +6,7 @@ import os, subprocess, sys, tempfile
 from PIL import Image, ImageDraw, ImageFont
 
 src, out, title, *segs = sys.argv[1:]
-F = '/tmp/archivo.ttf'
+F = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts', 'ArchivoBlack-Regular.ttf')
 tmp = tempfile.mkdtemp()
 E = ['-c:v', 'libx264', '-preset', 'fast', '-crf', '18', '-r', '30', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000']
 parts = []

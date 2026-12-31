@@ -4,7 +4,7 @@
 # DRY_RUN=1 only prints how many images (and roughly what) a run would cost.
 cd "$(dirname "$0")/.."
 MAX_IMAGES=${MAX_IMAGES:-60}
-REF=/home/user/ext/stickman-video-director/skills/directing-stickman-videos/assets/b6/reference/approved-character-v21b.png
+REF=${REF:-public/art/style_ref.png}
 STYLE="Style: a deliberately imperfect painted meme cartoon for layered 2D animation, matching the FIRST attached reference image's drawing style exactly: asymmetric slightly flattened white heads, heavy short eyelids and uneven brows, off-center expressive mouths, sparse slightly crooked bodies with simple single-stroke ink stick limbs, loose pressure-varying ink, broad matte paint, rich saturated colors, pale violet soft shadows, warm diffuse light. Scrappy and funny, readable at small size. No polished vector look, no 3D. Absolutely no text, letters, words, numbers or signage anywhere in the image. Do not copy that first reference character's identity or clothes; only its drawing style. Wide 16:9 composition."
 
 python3 tools/list_missing_art.py > /tmp/art_todo.tsv

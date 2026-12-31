@@ -7,7 +7,13 @@ import json, base64, sys, os, subprocess, urllib.request, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VOICE = sys.argv[1] if len(sys.argv) > 1 else 'iP95p4xoKVk53GoZ742B'  # Chris
 MODEL = sys.argv[2] if len(sys.argv) > 2 else 'eleven_v4'
-KEY = open('/root/.secrets/eleven').read().strip()
+def _key(env, path):
+    """Env var first, then the old secrets file, else a placeholder the network proxy replaces."""
+    import os
+    if os.environ.get(env): return os.environ[env].strip()
+    if os.path.exists(path): return open(path).read().strip()
+    return 'proxy-injected'
+KEY = _key('ELEVENLABS_API_KEY', '/root/.secrets/eleven')
 beats = json.load(open(os.path.join(ROOT, os.environ.get('BEATS', 'tools/beats.json'))))
 AUD = os.environ.get('AUDIO_DIR', 'audio'); out = os.path.join(ROOT, 'public', AUD); os.makedirs(out, exist_ok=True)
 mpath = os.path.join(out, 'manifest.json')
