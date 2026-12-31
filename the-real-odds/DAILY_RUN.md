@@ -31,8 +31,10 @@ twist, with the title stating the twist. "Pensioners Robbed a London Vault" (hea
 "Only 2 in 100 Burglars Go to Prison. But…" (1.3K), "GTA 6 Bank Heist in Real Life"
 (77% watched), "Sharks Killed 1, Stairs Killed 2,965". Flops: series titles with no
 surprise ("GTA 1-Star Wanted Level in Real Life", ~10 views).
-The owner is open to slowly moving toward "real history with a twist" (calendar, odd
-history) if crime keeps stalling. Let the numbers decide, about 50/50 for now.
+Lane (owner's call, Dec 31): **mini true stories with a twist**, on this same channel.
+Any topic: heists and scams, odd history, weird science, strange coincidences, business
+flops. The test is the twist, not the topic: one sentence that makes someone say "wait, what?"
+Keep crime as roughly a third while the numbers are still coming in; lean toward whatever wins.
 Open ideas: "The 10 Days That Never Happened" (1582, Oct 4 then Oct 15); the Cezanne taken
 from Oxford's Ashmolean during the millennium fireworks (verify).
 
