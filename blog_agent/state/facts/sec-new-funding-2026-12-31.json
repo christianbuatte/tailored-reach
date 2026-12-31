@@ -1,0 +1,554 @@
+{
+  "machine": "sec-new-funding",
+  "city": "United States",
+  "record": "Form D filings from operating companies",
+  "run_date": "2026-12-31",
+  "source": [
+    "SEC EDGAR Form D filings",
+    "https://efts.sec.gov/LATEST/search-index?forms=D"
+  ],
+  "pipeline": {
+    "read": 3977,
+    "kept": 777
+  },
+  "kind": "formd",
+  "sample_cols": [
+    "Company",
+    "Industry",
+    "City",
+    "Raised",
+    "Filed"
+  ],
+  "samples_title": "Largest raises in the current pull",
+  "method": "new Form D notices (not amendments) from operating companies that reported money raised. Hedge, private equity, venture and real estate funds are left out.",
+  "cta": [
+    "Get the full funding list",
+    "Every company that just raised, with industry, location, amount and the people named on the filing, delivered daily."
+  ],
+  "last_7_days": {
+    "from": "2026-12-24",
+    "to": "2026-12-31",
+    "count": 142,
+    "permits": 142,
+    "total_raised": 3082967458,
+    "median_raised": 907092,
+    "over_1m": 66,
+    "over_10m": 18,
+    "top_states": [
+      [
+        "CA",
+        30
+      ],
+      [
+        "NY",
+        17
+      ],
+      [
+        "TX",
+        13
+      ],
+      [
+        "FL",
+        7
+      ],
+      [
+        "GA",
+        6
+      ]
+    ],
+    "top_cities": [
+      [
+        "New York, NY",
+        11
+      ],
+      [
+        "San Francisco, CA",
+        8
+      ],
+      [
+        "Austin, TX",
+        4
+      ],
+      [
+        "Dallas, TX",
+        3
+      ],
+      [
+        "Atlanta, GA",
+        3
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        62
+      ],
+      [
+        "Other",
+        33
+      ],
+      [
+        "Biotechnology",
+        11
+      ],
+      [
+        "Other Banking and Financial Services",
+        7
+      ],
+      [
+        "Other Health Care",
+        6
+      ]
+    ],
+    "largest": {
+      "company": "Ramp Business Corp",
+      "raised": 2179249400,
+      "city": "New York",
+      "state": "NY",
+      "industry": "Other Technology",
+      "date": "2026-12-29"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        142
+      ],
+      [
+        "Total raised",
+        "$3,082,967,458"
+      ],
+      [
+        "Median raise",
+        "$907,092"
+      ],
+      [
+        "Raised $1M or more",
+        66
+      ],
+      [
+        "Raised $10M or more",
+        18
+      ],
+      [
+        "Top states",
+        "CA (30), NY (17), TX (13)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (62), Other (33), Biotechnology (11)"
+      ]
+    ],
+    "log": {
+      "new": 142,
+      "detail": "$3,082,967,458 raised",
+      "largest": "Ramp Business Corp ($2,179,249,400, New York, NY)"
+    }
+  },
+  "prior_7_days": {
+    "from": "2026-12-17",
+    "to": "2026-12-23",
+    "count": 208,
+    "permits": 208,
+    "total_raised": 2076100826,
+    "median_raised": 500000,
+    "over_1m": 92,
+    "over_10m": 32,
+    "top_states": [
+      [
+        "CA",
+        41
+      ],
+      [
+        "TX",
+        20
+      ],
+      [
+        "NY",
+        16
+      ],
+      [
+        "MA",
+        12
+      ],
+      [
+        "FL",
+        12
+      ]
+    ],
+    "top_cities": [
+      [
+        "San Francisco, CA",
+        9
+      ],
+      [
+        "New York, NY",
+        8
+      ],
+      [
+        "Boston, MA",
+        5
+      ],
+      [
+        "Austin, TX",
+        5
+      ],
+      [
+        "Los Angeles, CA",
+        5
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        84
+      ],
+      [
+        "Other",
+        41
+      ],
+      [
+        "Other Health Care",
+        20
+      ],
+      [
+        "Biotechnology",
+        13
+      ],
+      [
+        "Manufacturing",
+        9
+      ]
+    ],
+    "largest": {
+      "company": "Exa Labs Inc.",
+      "raised": 464101170,
+      "city": "San Francisco",
+      "state": "CA",
+      "industry": "Other Technology",
+      "date": "2026-12-21"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        208
+      ],
+      [
+        "Total raised",
+        "$2,076,100,826"
+      ],
+      [
+        "Median raise",
+        "$500,000"
+      ],
+      [
+        "Raised $1M or more",
+        92
+      ],
+      [
+        "Raised $10M or more",
+        32
+      ],
+      [
+        "Top states",
+        "CA (41), TX (20), NY (16)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (84), Other (41), Other Health Care (20)"
+      ]
+    ],
+    "log": {
+      "new": 208,
+      "detail": "$2,076,100,826 raised",
+      "largest": "Exa Labs Inc. ($464,101,170, San Francisco, CA)"
+    }
+  },
+  "last_30_days": {
+    "from": "2026-12-01",
+    "to": "2026-12-31",
+    "count": 777,
+    "permits": 777,
+    "total_raised": 11861675132,
+    "median_raised": 850000,
+    "over_1m": 371,
+    "over_10m": 127,
+    "top_states": [
+      [
+        "CA",
+        173
+      ],
+      [
+        "NY",
+        71
+      ],
+      [
+        "TX",
+        67
+      ],
+      [
+        "CO",
+        37
+      ],
+      [
+        "MA",
+        34
+      ]
+    ],
+    "top_cities": [
+      [
+        "New York, NY",
+        43
+      ],
+      [
+        "San Francisco, CA",
+        38
+      ],
+      [
+        "Austin, TX",
+        23
+      ],
+      [
+        "Atlanta, GA",
+        15
+      ],
+      [
+        "Los Angeles, CA",
+        14
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        319
+      ],
+      [
+        "Other",
+        167
+      ],
+      [
+        "Other Health Care",
+        60
+      ],
+      [
+        "Biotechnology",
+        45
+      ],
+      [
+        "Manufacturing",
+        34
+      ]
+    ],
+    "largest": {
+      "company": "Ramp Business Corp",
+      "raised": 2179249400,
+      "city": "New York",
+      "state": "NY",
+      "industry": "Other Technology",
+      "date": "2026-12-29"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        777
+      ],
+      [
+        "Total raised",
+        "$11,861,675,132"
+      ],
+      [
+        "Median raise",
+        "$850,000"
+      ],
+      [
+        "Raised $1M or more",
+        371
+      ],
+      [
+        "Raised $10M or more",
+        127
+      ],
+      [
+        "Top states",
+        "CA (173), NY (71), TX (67)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (319), Other (167), Other Health Care (60)"
+      ]
+    ],
+    "log": {
+      "new": 777,
+      "detail": "$11,861,675,132 raised",
+      "largest": "Ramp Business Corp ($2,179,249,400, New York, NY)"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-30",
+    "to": "2026-12-31",
+    "count": 60,
+    "permits": 60,
+    "total_raised": 455882677,
+    "median_raised": 1210000,
+    "over_1m": 31,
+    "over_10m": 7,
+    "top_states": [
+      [
+        "CA",
+        13
+      ],
+      [
+        "NY",
+        9
+      ],
+      [
+        "TX",
+        5
+      ],
+      [
+        "GA",
+        5
+      ],
+      [
+        "VA",
+        3
+      ]
+    ],
+    "top_cities": [
+      [
+        "New York, NY",
+        6
+      ],
+      [
+        "San Francisco, CA",
+        3
+      ],
+      [
+        "Atlanta, GA",
+        3
+      ],
+      [
+        "Austin, TX",
+        2
+      ],
+      [
+        "Menlo Park, CA",
+        1
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        21
+      ],
+      [
+        "Other",
+        17
+      ],
+      [
+        "Biotechnology",
+        6
+      ],
+      [
+        "Other Health Care",
+        4
+      ],
+      [
+        "Other Banking and Financial Services",
+        3
+      ]
+    ],
+    "largest": {
+      "company": "All Purpose AI Holdings, PBC",
+      "raised": 181978899,
+      "city": "Menlo Park",
+      "state": "CA",
+      "industry": "Other Technology",
+      "date": "2026-12-31"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        60
+      ],
+      [
+        "Total raised",
+        "$455,882,677"
+      ],
+      [
+        "Median raise",
+        "$1,210,000"
+      ],
+      [
+        "Raised $1M or more",
+        31
+      ],
+      [
+        "Raised $10M or more",
+        7
+      ],
+      [
+        "Top states",
+        "CA (13), NY (9), TX (5)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (21), Other (17), Biotechnology (6)"
+      ]
+    ],
+    "log": {
+      "new": 60,
+      "detail": "$455,882,677 raised",
+      "largest": "All Purpose AI Holdings, PBC ($181,978,899, Menlo Park, CA)"
+    }
+  },
+  "samples": [
+    {
+      "cells": [
+        "Ramp Business Corp",
+        "Other Technology",
+        "New York, NY",
+        "$2,179,249,400",
+        "2026-12-29"
+      ]
+    },
+    {
+      "cells": [
+        "Stoke Space Technologies, Inc.",
+        "Other Technology",
+        "Kent, WA",
+        "$1,128,408,026",
+        "2026-12-01"
+      ]
+    },
+    {
+      "cells": [
+        "SambaNova Systems, Inc.",
+        "Other Technology",
+        "San Jose, CA",
+        "$969,528,887",
+        "2026-12-04"
+      ]
+    },
+    {
+      "cells": [
+        "Exa Labs Inc.",
+        "Other Technology",
+        "San Francisco, CA",
+        "$464,101,170",
+        "2026-12-21"
+      ]
+    },
+    {
+      "cells": [
+        "SignSplit PBC",
+        "Other Technology",
+        "New York, NY",
+        "$400,000,000",
+        "2026-12-10"
+      ]
+    }
+  ],
+  "changes": {
+    "week_over_week_pct": -32
+  }
+}

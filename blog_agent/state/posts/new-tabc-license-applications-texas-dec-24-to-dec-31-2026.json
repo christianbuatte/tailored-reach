@@ -1,0 +1,47 @@
+{
+  "slug": "new-tabc-license-applications-texas-dec-24-to-dec-31-2026",
+  "type": "weekly-recap",
+  "machine": "tx-new-bars",
+  "facts": "blog_agent/state/facts/tx-new-bars-2026-12-31.json",
+  "table": "last_7_days",
+  "trade": "restaurant-pos",
+  "title": "New TABC license applications in Texas, Dec 24 to Dec 31, 2026: 59 new locations, 20 bars",
+  "description": "At least 59 new Texas locations filed TABC liquor-license applications between Dec 24 and Dec 31, 2026: 16 restaurants, 20 bars and cafes and 23 stores. Dallas County led with 10. Here is the week, and who should call.",
+  "answer": "Between Dec 24 and Dec 31, 2026, at least 59 new locations filed TABC liquor-license applications in Texas: 16 restaurants, 20 bars and cafes and 23 stores. Dallas County led with 10, then Harris with 6. Bars outnumbered restaurants this week, which is unusual.",
+  "sections": [
+    {
+      "heading": "This week in the TABC file",
+      "body": [
+        "The Texas Alcoholic Beverage Commission publishes every pending application for a new license, updated daily. A new application at a new address is usually a business that has not opened yet.",
+        "Christmas week still brought at least 59 new locations. 16 were restaurants, 20 were bars and cafes and 23 were stores selling beer, wine or liquor to go. 6 asked for late hours. Most weeks restaurants lead, but this week bars did, 13 full bars and 7 bars or cafes."
+      ]
+    },
+    {
+      "heading": "Where they are",
+      "body": [
+        "By county, Dallas had 10, Harris 6, and Travis, Denton and Tarrant 3 each. By city, Houston had 6, Dallas 5, and Austin and Denton 3 each.",
+        "Over the last month, at least 290 new locations applied statewide. Harris County had 39, Dallas 30, Travis 23, Tarrant 16 and Bexar 10."
+      ]
+    },
+    {
+      "heading": "A few of the newest filings",
+      "body": [
+        "Recent applications include Edison & Patton, a bar in Houston 77009, Fable in Fredericksburg, Flamingo Bar and Patio in Laredo and Taqueria Don Julio Bar & Grill in San Antonio. Each one lists the owning company or owner, which is how a vendor reaches a place that has no phone number yet."
+      ]
+    },
+    {
+      "heading": "How to read these numbers",
+      "body": [
+        "The state file only keeps applications still under review. Places approved quickly leave the file, so every count here is a minimum, and week-to-week swings say as much about approval speed as about openings. We log each application the day it appears."
+      ]
+    },
+    {
+      "heading": "Who should call this week's list",
+      "body": [
+        "A bar-heavy week is good news for beer, wine and spirits reps, glassware and ice suppliers, security companies and POS sellers with strong tab handling. The restaurants on the list need distributors, linen, hood cleaning and kitchen equipment.",
+        "Our Texas New Bars and Restaurants machine sends the new filings every morning with the business name, owning company, address, type and filing date."
+      ]
+    }
+  ],
+  "date": "2026-12-31"
+}
