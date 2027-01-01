@@ -41,28 +41,55 @@
         "Owner names that are people, not companies, stay off the public site."
       ],
       "last_run": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "stats": [
           [
-            "615",
+            "595",
             "records read"
           ],
           [
-            "290",
+            "281",
             "kept, last 30 days"
           ],
           [
-            "105",
+            "103",
             "restaurants"
           ],
           [
-            "75",
+            "69",
             "bars and cafes"
           ]
         ]
       },
-      "headline": "290 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
+      "headline": "281 new Texas bars, restaurants and stores applying for liquor licenses in the last 30 days",
       "sample_leads": [
+        {
+          "cells": [
+            "Carmella's Pizza Parlor",
+            "restaurant",
+            "Boerne 78006",
+            "2026-12-31",
+            "28 Songs Brewing Company LLC"
+          ]
+        },
+        {
+          "cells": [
+            "Hilton Garden Inn - Austin Cedar Park Lakeline",
+            "restaurant",
+            "Austin 78717",
+            "2026-12-31",
+            "SCA Cedar Park Two, LP"
+          ]
+        },
+        {
+          "cells": [
+            "Peachez Urban Taco",
+            "restaurant",
+            "Houston 77004",
+            "2026-12-31",
+            "PUT Concession Company LLC"
+          ]
+        },
         {
           "cells": [
             "TAQUERIA DON JULIO BAR & GRILL",
@@ -79,33 +106,6 @@
             "Houston 77009",
             "2026-12-30",
             "The Edison Houston LLC"
-          ]
-        },
-        {
-          "cells": [
-            "Fable",
-            "bar",
-            "Fredericksburg 78624",
-            "2026-12-30",
-            "FABLE BISTRO, LLC"
-          ]
-        },
-        {
-          "cells": [
-            "Flamingo Bar and Patio",
-            "bar",
-            "Laredo 78041",
-            "2026-12-30",
-            "OBG Entertainment LLC"
-          ]
-        },
-        {
-          "cells": [
-            "HEB Food Store #824 (BBQ)",
-            "restaurant",
-            "Fort Worth 76008",
-            "2026-12-30",
-            "HEB Beverage Company LLC"
           ]
         }
       ]
@@ -148,24 +148,24 @@
         "Hedge, private equity, venture and real estate funds are left out: we keep companies that will spend the money.",
         "Some companies file late or report $0 sold; those are skipped until they report a raise."
       ],
-      "headline": "778 US companies reported raising money in the last 30 days",
+      "headline": "745 US companies reported raising money in the last 30 days",
       "last_run": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "stats": [
           [
-            "3,977",
+            "3,840",
             "records read"
           ],
           [
-            "778",
+            "745",
             "kept, last 30 days"
           ],
           [
-            "$16.26B",
+            "$14.55B",
             "raised"
           ],
           [
-            "128",
+            "120",
             "raised $10M or more"
           ]
         ]
@@ -173,11 +173,11 @@
       "sample_leads": [
         {
           "cells": [
-            "LINCOLN LIFE FLEXIBLE PREMIUM VARIABLE LIFE ACCOUNT Z",
-            "Insurance",
-            "Fort Wayne, IN",
-            "$4,394,441,559",
-            "2026-12-30"
+            "Databricks, Inc.",
+            "Other Technology",
+            "San Francisco, CA",
+            "$4,260,423,000",
+            "2026-12-31"
           ]
         },
         {
@@ -187,15 +187,6 @@
             "New York, NY",
             "$2,179,249,400",
             "2026-12-29"
-          ]
-        },
-        {
-          "cells": [
-            "Stoke Space Technologies, Inc.",
-            "Other Technology",
-            "Kent, WA",
-            "$1,128,408,026",
-            "2026-12-01"
           ]
         },
         {
@@ -214,6 +205,15 @@
             "San Francisco, CA",
             "$464,101,170",
             "2026-12-21"
+          ]
+        },
+        {
+          "cells": [
+            "SignSplit PBC",
+            "Other Technology",
+            "New York, NY",
+            "$400,000,000",
+            "2026-12-10"
           ]
         }
       ]

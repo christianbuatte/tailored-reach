@@ -1,0 +1,58 @@
+{
+  "slug": "recently-funded-startups-december-2026",
+  "type": "monthly",
+  "machine": "sec-new-funding",
+  "facts": "blog_agent/state/facts/sec-new-funding-2027-01-01.json",
+  "table": "last_30_days",
+  "trade": "staffing-agencies",
+  "title": "Recently funded startups, December 2026: 745 US companies filed SEC Form D notices for new money",
+  "description": "745 US operating companies filed SEC Form D notices between Dec 2, 2026 and Jan 1, 2027, reporting $14,546,745,313 raised. Databricks, Ramp and SambaNova led. Here is the month by state, city and industry, and what it means for companies that sell to newly funded businesses.",
+  "answer": "Between Dec 2, 2026 and Jan 1, 2027, 745 US operating companies filed SEC Form D notices reporting $14,546,745,313 in new funding. The median raise was $806,000. 353 companies raised $1M or more and 120 raised $10M or more. The largest filings were Databricks at $4,260,423,000, Ramp at $2,179,249,400 and SambaNova Systems at $969,528,887.",
+  "sections": [
+    {
+      "heading": "December in one paragraph",
+      "body": [
+        "December is usually read as a dead month for fundraising. The filings say otherwise. 745 US operating companies reported new money in the month, after we removed funds, trusts, insurance accounts, financing vehicles and sponsors filing for many property LLCs at once. Our machine read 3,840 Form D filings to find them.",
+        "The last week of the year was one of the busiest. 162 companies filed between Dec 25 and Jan 1, reporting $7,388,244,066, half of the month's total in a single week. Year-end closes are real: many rounds are timed so the money lands before the books close."
+      ]
+    },
+    {
+      "heading": "The big rounds",
+      "body": [
+        "Databricks filed for $4,260,423,000 on Dec 31. Ramp Business Corp filed for $2,179,249,400 on Dec 29. SambaNova Systems filed for $969,528,887 on Dec 4, Exa Labs for $464,101,170 on Dec 21 and SignSplit PBC for $400,000,000 on Dec 10.",
+        "Those five are headline rounds, and they pull the total up. The median tells the more useful story for most sellers: $806,000. The typical company on this list is a small business raising its first or second round, not a household name."
+      ]
+    },
+    {
+      "heading": "Where the companies are",
+      "body": [
+        "California had 165 companies, New York 69, Texas 59, Florida 36 and Colorado 35.",
+        "By city, New York had 40, San Francisco 39, Austin 19, Atlanta 15 and Los Angeles 14. Austin keeps showing up in third place, ahead of much larger metros."
+      ]
+    },
+    {
+      "heading": "What they do",
+      "body": [
+        "Technology companies were 311 of the 745. The SEC's catch-all category had 158. Health care had 58, biotech 43 and manufacturing 31.",
+        "Industry on a Form D is self-reported and broad, so treat it as a first filter. The company name and address usually tell you more."
+      ]
+    },
+    {
+      "heading": "Who should be working this list",
+      "body": [
+        "A company that just raised is about to spend it, mostly on people and the things people need. That makes Form D filings useful to recruiters and staffing agencies, payroll and PEO providers, managed IT, accountants and fractional CFOs, office brokers and furniture dealers, and B2B software sellers.",
+        "We have written guides for several of them: staffing agencies, MSPs and payroll and PEO providers. Each covers which raises to call first and what to say."
+      ]
+    },
+    {
+      "heading": "How to use the filings",
+      "body": [
+        "Move in the first few weeks. The filing goes public soon after the money is committed, and hiring plans and vendor choices follow quickly.",
+        "Filter by size and place. $1M to $10M rounds are the sweet spot for most service businesses: enough money to buy, not enough to build everything in-house. Then filter to the metros you can serve.",
+        "Reach the people named on the filing. The Form D lists the executives and directors on the round, which saves a round of guessing who runs the company.",
+        "Our New Funding Rounds machine pulls the filings daily and sends each new operating company with the amount raised, industry, address and the people named."
+      ]
+    }
+  ],
+  "date": "2027-01-01"
+}

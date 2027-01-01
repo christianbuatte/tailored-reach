@@ -1,0 +1,554 @@
+{
+  "machine": "sec-new-funding",
+  "city": "United States",
+  "record": "Form D filings from operating companies",
+  "run_date": "2027-01-01",
+  "source": [
+    "SEC EDGAR Form D filings",
+    "https://efts.sec.gov/LATEST/search-index?forms=D"
+  ],
+  "pipeline": {
+    "read": 3840,
+    "kept": 745
+  },
+  "kind": "formd",
+  "sample_cols": [
+    "Company",
+    "Industry",
+    "City",
+    "Raised",
+    "Filed"
+  ],
+  "samples_title": "Largest raises in the current pull",
+  "method": "new Form D notices (not amendments) from operating companies that reported money raised. Hedge, private equity, venture and real estate funds are left out.",
+  "cta": [
+    "Get the full funding list",
+    "Every company that just raised, with industry, location, amount and the people named on the filing, delivered daily."
+  ],
+  "last_7_days": {
+    "from": "2026-12-25",
+    "to": "2027-01-01",
+    "count": 162,
+    "permits": 162,
+    "total_raised": 7388244066,
+    "median_raised": 907092,
+    "over_1m": 76,
+    "over_10m": 20,
+    "top_states": [
+      [
+        "CA",
+        34
+      ],
+      [
+        "NY",
+        19
+      ],
+      [
+        "TX",
+        13
+      ],
+      [
+        "FL",
+        10
+      ],
+      [
+        "GA",
+        6
+      ]
+    ],
+    "top_cities": [
+      [
+        "San Francisco, CA",
+        12
+      ],
+      [
+        "New York, NY",
+        12
+      ],
+      [
+        "Brooklyn, NY",
+        4
+      ],
+      [
+        "Austin, TX",
+        4
+      ],
+      [
+        "Dallas, TX",
+        3
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        73
+      ],
+      [
+        "Other",
+        36
+      ],
+      [
+        "Biotechnology",
+        12
+      ],
+      [
+        "Other Banking and Financial Services",
+        8
+      ],
+      [
+        "Other Health Care",
+        6
+      ]
+    ],
+    "largest": {
+      "company": "Databricks, Inc.",
+      "raised": 4260423000,
+      "city": "San Francisco",
+      "state": "CA",
+      "industry": "Other Technology",
+      "date": "2026-12-31"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        162
+      ],
+      [
+        "Total raised",
+        "$7,388,244,066"
+      ],
+      [
+        "Median raise",
+        "$907,092"
+      ],
+      [
+        "Raised $1M or more",
+        76
+      ],
+      [
+        "Raised $10M or more",
+        20
+      ],
+      [
+        "Top states",
+        "CA (34), NY (19), TX (13)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (73), Other (36), Biotechnology (12)"
+      ]
+    ],
+    "log": {
+      "new": 162,
+      "detail": "$7,388,244,066 raised",
+      "largest": "Databricks, Inc. ($4,260,423,000, San Francisco, CA)"
+    }
+  },
+  "prior_7_days": {
+    "from": "2026-12-18",
+    "to": "2026-12-24",
+    "count": 173,
+    "permits": 173,
+    "total_raised": 1868036829,
+    "median_raised": 500000,
+    "over_1m": 74,
+    "over_10m": 29,
+    "top_states": [
+      [
+        "CA",
+        32
+      ],
+      [
+        "TX",
+        15
+      ],
+      [
+        "NY",
+        13
+      ],
+      [
+        "MA",
+        11
+      ],
+      [
+        "FL",
+        11
+      ]
+    ],
+    "top_cities": [
+      [
+        "New York, NY",
+        7
+      ],
+      [
+        "San Francisco, CA",
+        6
+      ],
+      [
+        "Boston, MA",
+        5
+      ],
+      [
+        "Austin, TX",
+        5
+      ],
+      [
+        "Los Angeles, CA",
+        5
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        72
+      ],
+      [
+        "Other",
+        32
+      ],
+      [
+        "Other Health Care",
+        17
+      ],
+      [
+        "Biotechnology",
+        12
+      ],
+      [
+        "Business Services",
+        8
+      ]
+    ],
+    "largest": {
+      "company": "Exa Labs Inc.",
+      "raised": 464101170,
+      "city": "San Francisco",
+      "state": "CA",
+      "industry": "Other Technology",
+      "date": "2026-12-21"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        173
+      ],
+      [
+        "Total raised",
+        "$1,868,036,829"
+      ],
+      [
+        "Median raise",
+        "$500,000"
+      ],
+      [
+        "Raised $1M or more",
+        74
+      ],
+      [
+        "Raised $10M or more",
+        29
+      ],
+      [
+        "Top states",
+        "CA (32), TX (15), NY (13)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (72), Other (32), Other Health Care (17)"
+      ]
+    ],
+    "log": {
+      "new": 173,
+      "detail": "$1,868,036,829 raised",
+      "largest": "Exa Labs Inc. ($464,101,170, San Francisco, CA)"
+    }
+  },
+  "last_30_days": {
+    "from": "2026-12-02",
+    "to": "2027-01-01",
+    "count": 745,
+    "permits": 745,
+    "total_raised": 14546745313,
+    "median_raised": 806000,
+    "over_1m": 353,
+    "over_10m": 120,
+    "top_states": [
+      [
+        "CA",
+        165
+      ],
+      [
+        "NY",
+        69
+      ],
+      [
+        "TX",
+        59
+      ],
+      [
+        "FL",
+        36
+      ],
+      [
+        "CO",
+        35
+      ]
+    ],
+    "top_cities": [
+      [
+        "New York, NY",
+        40
+      ],
+      [
+        "San Francisco, CA",
+        39
+      ],
+      [
+        "Austin, TX",
+        19
+      ],
+      [
+        "Atlanta, GA",
+        15
+      ],
+      [
+        "Los Angeles, CA",
+        14
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        311
+      ],
+      [
+        "Other",
+        158
+      ],
+      [
+        "Other Health Care",
+        58
+      ],
+      [
+        "Biotechnology",
+        43
+      ],
+      [
+        "Manufacturing",
+        31
+      ]
+    ],
+    "largest": {
+      "company": "Databricks, Inc.",
+      "raised": 4260423000,
+      "city": "San Francisco",
+      "state": "CA",
+      "industry": "Other Technology",
+      "date": "2026-12-31"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        745
+      ],
+      [
+        "Total raised",
+        "$14,546,745,313"
+      ],
+      [
+        "Median raise",
+        "$806,000"
+      ],
+      [
+        "Raised $1M or more",
+        353
+      ],
+      [
+        "Raised $10M or more",
+        120
+      ],
+      [
+        "Top states",
+        "CA (165), NY (69), TX (59)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (311), Other (158), Other Health Care (58)"
+      ]
+    ],
+    "log": {
+      "new": 745,
+      "detail": "$14,546,745,313 raised",
+      "largest": "Databricks, Inc. ($4,260,423,000, San Francisco, CA)"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-31",
+    "to": "2027-01-01",
+    "count": 34,
+    "permits": 34,
+    "total_raised": 4551580785,
+    "median_raised": 1254750,
+    "over_1m": 17,
+    "over_10m": 5,
+    "top_states": [
+      [
+        "CA",
+        7
+      ],
+      [
+        "VA",
+        3
+      ],
+      [
+        "FL",
+        3
+      ],
+      [
+        "NY",
+        3
+      ],
+      [
+        "SC",
+        2
+      ]
+    ],
+    "top_cities": [
+      [
+        "San Francisco, CA",
+        4
+      ],
+      [
+        "Menlo Park, CA",
+        1
+      ],
+      [
+        "Placentia, CA",
+        1
+      ],
+      [
+        "Dumfries, VA",
+        1
+      ],
+      [
+        "Hobbs, NM",
+        1
+      ]
+    ],
+    "top_industries": [
+      [
+        "Other Technology",
+        15
+      ],
+      [
+        "Other",
+        6
+      ],
+      [
+        "Biotechnology",
+        4
+      ],
+      [
+        "Environmental Services",
+        2
+      ],
+      [
+        "Construction",
+        1
+      ]
+    ],
+    "largest": {
+      "company": "Databricks, Inc.",
+      "raised": 4260423000,
+      "city": "San Francisco",
+      "state": "CA",
+      "industry": "Other Technology",
+      "date": "2026-12-31"
+    },
+    "rows": [
+      [
+        "Companies that raised money",
+        34
+      ],
+      [
+        "Total raised",
+        "$4,551,580,785"
+      ],
+      [
+        "Median raise",
+        "$1,254,750"
+      ],
+      [
+        "Raised $1M or more",
+        17
+      ],
+      [
+        "Raised $10M or more",
+        5
+      ],
+      [
+        "Top states",
+        "CA (7), VA (3), FL (3)"
+      ],
+      [
+        "Top industries",
+        "Other Technology (15), Other (6), Biotechnology (4)"
+      ]
+    ],
+    "log": {
+      "new": 34,
+      "detail": "$4,551,580,785 raised",
+      "largest": "Databricks, Inc. ($4,260,423,000, San Francisco, CA)"
+    }
+  },
+  "samples": [
+    {
+      "cells": [
+        "Databricks, Inc.",
+        "Other Technology",
+        "San Francisco, CA",
+        "$4,260,423,000",
+        "2026-12-31"
+      ]
+    },
+    {
+      "cells": [
+        "Ramp Business Corp",
+        "Other Technology",
+        "New York, NY",
+        "$2,179,249,400",
+        "2026-12-29"
+      ]
+    },
+    {
+      "cells": [
+        "SambaNova Systems, Inc.",
+        "Other Technology",
+        "San Jose, CA",
+        "$969,528,887",
+        "2026-12-04"
+      ]
+    },
+    {
+      "cells": [
+        "Exa Labs Inc.",
+        "Other Technology",
+        "San Francisco, CA",
+        "$464,101,170",
+        "2026-12-21"
+      ]
+    },
+    {
+      "cells": [
+        "SignSplit PBC",
+        "Other Technology",
+        "New York, NY",
+        "$400,000,000",
+        "2026-12-10"
+      ]
+    }
+  ],
+  "changes": {
+    "week_over_week_pct": -6
+  }
+}

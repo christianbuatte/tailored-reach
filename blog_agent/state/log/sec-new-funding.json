@@ -1,5 +1,12 @@
 [
   {
+    "date": "2027-01-01",
+    "new": 34,
+    "new_sqft": "$4,551,580,785 raised",
+    "largest": "Databricks, Inc. ($4,260,423,000, San Francisco, CA)",
+    "last_30": 745
+  },
+  {
     "date": "2026-12-31",
     "new": 60,
     "new_sqft": "$455,882,677 raised",

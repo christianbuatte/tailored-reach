@@ -1,5 +1,12 @@
 [
   {
+    "date": "2027-01-01",
+    "new": 7,
+    "new_sqft": "4 restaurants, 0 bars",
+    "largest": "Carmella's Pizza Parlor (Boerne)",
+    "last_30": 281
+  },
+  {
     "date": "2026-12-31",
     "new": 18,
     "new_sqft": "4 restaurants, 8 bars",

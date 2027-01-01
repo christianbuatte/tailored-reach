@@ -1,0 +1,387 @@
+{
+  "machine": "tx-new-bars",
+  "city": "Texas",
+  "record": "new liquor-license applications",
+  "run_date": "2027-01-01",
+  "source": [
+    "TABC Pending Original License Applications",
+    "https://data.texas.gov/d/mxm5-tdpj"
+  ],
+  "pipeline": {
+    "read": 595,
+    "kept": 375
+  },
+  "kind": "tabc",
+  "sample_cols": [
+    "Business",
+    "Type",
+    "City",
+    "Filed",
+    "Owner company"
+  ],
+  "samples_title": "Newest bar and restaurant applications",
+  "method": "applications for new licenses at a location that does not have one yet. Renewals, temporary event permits and transfers are left out, and the several license types one place files are rolled into one location. The state file only keeps applications still under review, so approved ones drop out and every count here is a minimum.",
+  "cta": [
+    "Get the full Texas list",
+    "Every new application with business name, address, license types and the owner's contact, delivered daily."
+  ],
+  "last_7_days": {
+    "from": "2026-12-25",
+    "to": "2027-01-01",
+    "count": 61,
+    "permits": 61,
+    "restaurants": 18,
+    "bars": 18,
+    "stores": 25,
+    "late_hours": 6,
+    "top_cities": [
+      [
+        "Houston",
+        7
+      ],
+      [
+        "Dallas",
+        5
+      ],
+      [
+        "Austin",
+        4
+      ],
+      [
+        "Denton",
+        3
+      ],
+      [
+        "Fort Worth",
+        2
+      ]
+    ],
+    "top_counties": [
+      [
+        "Dallas",
+        10
+      ],
+      [
+        "Harris",
+        7
+      ],
+      [
+        "Travis",
+        3
+      ],
+      [
+        "Denton",
+        3
+      ],
+      [
+        "Williamson",
+        2
+      ]
+    ],
+    "by_kind": [
+      [
+        "convenience or grocery store",
+        22
+      ],
+      [
+        "restaurant",
+        18
+      ],
+      [
+        "bar",
+        12
+      ],
+      [
+        "bar or cafe",
+        6
+      ],
+      [
+        "liquor store",
+        3
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        61
+      ],
+      [
+        "Restaurants",
+        18
+      ],
+      [
+        "Bars and cafes",
+        18
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        25
+      ],
+      [
+        "Asking for late hours",
+        6
+      ],
+      [
+        "Top cities",
+        "Houston (7), Dallas (5), Austin (4)"
+      ]
+    ],
+    "log": {
+      "new": 61,
+      "detail": "18 restaurants, 18 bars",
+      "largest": "Carmella's Pizza Parlor (Boerne)"
+    }
+  },
+  "last_30_days": {
+    "from": "2026-12-02",
+    "to": "2027-01-01",
+    "count": 281,
+    "permits": 281,
+    "restaurants": 103,
+    "bars": 69,
+    "stores": 109,
+    "late_hours": 34,
+    "top_cities": [
+      [
+        "Houston",
+        27
+      ],
+      [
+        "Dallas",
+        21
+      ],
+      [
+        "Austin",
+        16
+      ],
+      [
+        "San Antonio",
+        11
+      ],
+      [
+        "Fort Worth",
+        9
+      ]
+    ],
+    "top_counties": [
+      [
+        "Harris",
+        36
+      ],
+      [
+        "Dallas",
+        30
+      ],
+      [
+        "Travis",
+        22
+      ],
+      [
+        "Tarrant",
+        14
+      ],
+      [
+        "Bexar",
+        10
+      ]
+    ],
+    "by_kind": [
+      [
+        "restaurant",
+        103
+      ],
+      [
+        "convenience or grocery store",
+        86
+      ],
+      [
+        "bar",
+        36
+      ],
+      [
+        "bar or cafe",
+        33
+      ],
+      [
+        "liquor store",
+        23
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        281
+      ],
+      [
+        "Restaurants",
+        103
+      ],
+      [
+        "Bars and cafes",
+        69
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        109
+      ],
+      [
+        "Asking for late hours",
+        34
+      ],
+      [
+        "Top cities",
+        "Houston (27), Dallas (21), Austin (16)"
+      ]
+    ],
+    "log": {
+      "new": 281,
+      "detail": "103 restaurants, 69 bars",
+      "largest": "Carmella's Pizza Parlor (Boerne)"
+    }
+  },
+  "new_yesterday": {
+    "from": "2026-12-31",
+    "to": "2027-01-01",
+    "count": 7,
+    "permits": 7,
+    "restaurants": 4,
+    "bars": 0,
+    "stores": 3,
+    "late_hours": 0,
+    "top_cities": [
+      [
+        "Boerne",
+        1
+      ],
+      [
+        "Austin",
+        1
+      ],
+      [
+        "Killeen",
+        1
+      ],
+      [
+        "Lindale",
+        1
+      ],
+      [
+        "Houston",
+        1
+      ]
+    ],
+    "top_counties": [
+      [
+        "Kendall",
+        1
+      ],
+      [
+        "Williamson",
+        1
+      ],
+      [
+        "Bell",
+        1
+      ],
+      [
+        "Smith",
+        1
+      ],
+      [
+        "Harris",
+        1
+      ]
+    ],
+    "by_kind": [
+      [
+        "restaurant",
+        4
+      ],
+      [
+        "convenience or grocery store",
+        3
+      ]
+    ],
+    "rows": [
+      [
+        "New locations applying (still under review)",
+        7
+      ],
+      [
+        "Restaurants",
+        4
+      ],
+      [
+        "Bars and cafes",
+        0
+      ],
+      [
+        "Stores (beer, wine or liquor to go)",
+        3
+      ],
+      [
+        "Asking for late hours",
+        0
+      ],
+      [
+        "Top cities",
+        "Boerne (1), Austin (1), Killeen (1)"
+      ]
+    ],
+    "log": {
+      "new": 7,
+      "detail": "4 restaurants, 0 bars",
+      "largest": "Carmella's Pizza Parlor (Boerne)"
+    }
+  },
+  "samples": [
+    {
+      "cells": [
+        "Carmella's Pizza Parlor",
+        "restaurant",
+        "Boerne 78006",
+        "2026-12-31",
+        "28 Songs Brewing Company LLC"
+      ]
+    },
+    {
+      "cells": [
+        "Hilton Garden Inn - Austin Cedar Park Lakeline",
+        "restaurant",
+        "Austin 78717",
+        "2026-12-31",
+        "SCA Cedar Park Two, LP"
+      ]
+    },
+    {
+      "cells": [
+        "Peachez Urban Taco",
+        "restaurant",
+        "Houston 77004",
+        "2026-12-31",
+        "PUT Concession Company LLC"
+      ]
+    },
+    {
+      "cells": [
+        "TAQUERIA DON JULIO BAR & GRILL",
+        "restaurant",
+        "San Antonio 78253",
+        "2026-12-31",
+        "owner on file"
+      ]
+    },
+    {
+      "cells": [
+        "Edison & Patton",
+        "bar",
+        "Houston 77009",
+        "2026-12-30",
+        "The Edison Houston LLC"
+      ]
+    }
+  ],
+  "changes": {
+    "note": "no trend comparisons: approved applications leave the state file"
+  }
+}
